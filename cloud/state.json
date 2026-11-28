@@ -2,6 +2,30 @@
   "version": 1,
   "intel": [
     {
+      "source": "media-gkzhan",
+      "ext_id": "197910",
+      "title": "十起融资看具身智能：钱开始流向大脑、力感知与场景",
+      "url": "https://www.gkzhan.com/news/detail/197910.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-11-28T16:58:59.466Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "197911",
+      "title": "一只耐1000℃的消防狗，照出工业机器狗的真实门槛",
+      "url": "https://www.gkzhan.com/news/detail/197911.html",
+      "summary": "近日，一则视频引起广泛关注：机器狗冲入燃烧的建筑，撤出后仍能正常工作。据了解，这是11月25日发生在苏州市消防救援支队凤阳路特勤站的真实测试。这只机器狗由哈工大苏州高等研究院自主无人系统及智能装备团队和哈",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-11-28T16:58:59.466Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
       "source": "media-jc35",
       "ext_id": "96669",
       "title": "公告！工业和信息化部节能与综合利用司确定2026年度研究课题入选单位",
@@ -503,7 +527,7 @@
       "published_at": null,
       "fetched_at": "2026-11-27T15:15:44.194Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -515,7 +539,7 @@
       "published_at": null,
       "fetched_at": "2026-11-27T15:15:44.194Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -527,7 +551,7 @@
       "published_at": null,
       "fetched_at": "2026-11-27T15:15:44.194Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "zhihu-search",
@@ -587,7 +611,7 @@
       "published_at": null,
       "fetched_at": "2026-11-27T05:09:11.157Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -599,7 +623,7 @@
       "published_at": null,
       "fetched_at": "2026-11-27T05:09:11.157Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -731,7 +755,7 @@
       "published_at": null,
       "fetched_at": "2026-11-27T05:09:00.404Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-ofweek-im",
@@ -1967,7 +1991,7 @@
       "published_at": null,
       "fetched_at": "2026-11-24T13:57:38.066Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -2051,7 +2075,7 @@
       "published_at": null,
       "fetched_at": "2026-11-24T13:57:26.913Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -2339,7 +2363,7 @@
       "published_at": null,
       "fetched_at": "2026-11-24T13:56:47.625Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -13408,6 +13432,66 @@
   ],
   "articles": [
     {
+      "slug": "20261128-66dcf4",
+      "kind": "deep",
+      "title": "一句话新闻：2026年马扎克中国广州技术中心开放日精彩落幕",
+      "dek": "【产业观察】【机床商务网栏目一句话新闻】新闻一句话，遍布全天下。大家好，我是机床商务网的编辑蔚然。下面由我为大家播报今天的机床一句话新闻。请看主要内容：11月19-20日，",
+      "body_md": "> 栏目：产业观察 ｜ 来源：机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96622.html)\n\n## 核心观点\n1. 【机床商务网栏目一句话新闻】新闻一句话，遍布全天下。\n2. 大家好，我是机床商务网的编辑蔚然。\n3. 请看主要内容：11月19-20日，2026年马扎克中国广州技术中心开放日顺利举办。\n\n## 内容概要\n【机床商务网栏目一句话新闻】新闻一句话，遍布全天下。大家好，我是机床商务网的编辑蔚然。下面由我为大家播报今天的机床一句话新闻。请看主要内容：11月19-20日，2026年马扎克中国广州技术中心开放日顺利举办。本\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 相关案例（站内）\n- [一句话新闻：海天精工双五轴高速铣削中心BFH2030D顺利出运](article-231.html)\n- [匠心淬炼显真功 技能比武展风采 ——普什宁江公司2026年加工中心技能比赛圆满落幕](article-183.html)\n- [2026年了,AI智能体在制造业到底有没有真正落地?](article-257.html)\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：一句话新闻：2026年马扎克中国广州技术中心开放日精彩落幕](https://www.jc35.com/news/detail/96622.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96622.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-11-28T16:59:13.532Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96622.html\"]",
+      "source_ids": "[164]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-11-28T16:59:13.531Z",
+      "published_at": "2026-11-28T16:59:13.592Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261128-53b306",
+      "kind": "deep",
+      "title": "“灵心巧手×南京腾亚精工”签署战略合作协议",
+      "dek": "【落地说】11月13日，灵心巧手(北京)科技股份有限公司与南京腾亚精工科技股份有限公司正式签署《战略合作协议》。双方将围绕产业链上下游协同，在精密制造、供应链协同、联合技",
+      "body_md": "> 栏目：落地说 ｜ 来源：智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/197689.html)\n\n## 核心观点\n1. 11月13日，灵心巧手(北京)科技股份有限公司与南京腾亚精工科技股份有限公司正式签署《战略合作协议》。\n2. 双方将围绕产业链上下游协同，在精密制造、供应链协同、联合技术开发、场景应用与数据共建等方向，建立多层次、\n\n## 内容概要\n11月13日，灵心巧手(北京)科技股份有限公司与南京腾亚精工科技股份有限公司正式签署《战略合作协议》。双方将围绕产业链上下游协同，在精密制造、供应链协同、联合技术开发、场景应用与数据共建等方向，建立多层次、\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 相关案例（站内）\n- [无界动力与京东达成战略合作：多维度合作加速推动具身智能商业化落地](article-254.html)\n- [以端侧大算力赋能矿用机器人场景落地，辉羲智能与润科具能、榆林赛易达成战略合作](article-217.html)\n- [真实产线跑出规模化部署：它石智航携手安波福深化战略合作](article-174.html)\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：“灵心巧手×南京腾亚精工”签署战略合作协议](https://www.gkzhan.com/news/detail/197689.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/197689.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-11-28T16:59:13.530Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/197689.html\"]",
+      "source_ids": "[171]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-11-28T16:59:13.528Z",
+      "published_at": "2026-11-28T16:59:13.592Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261128-ec2296",
+      "kind": "deep",
+      "title": "液冷散热×亿级像素：海康机器人CH1050-10YM，开启高精检测液冷时代",
+      "dek": "【技术前沿】",
+      "body_md": "> 栏目：技术前沿 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202611/455006.html)\n\n## 核心观点\n1. 液冷散热×亿级像素：海康机器人CH1050-10YM，开启高精检测液冷时代\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 先界定适用边界：工况（温度/节拍/材质）、数据前提（有无历史样本）、部署条件（边缘算力/网络），任一项不满足就该先做小样验证。\n- 用自有数据做 POC，验收指标在开工前白纸黑字约定（检出率/误报率/节拍），避免「演示效果好、上线不稳定」。\n\n## 相关案例（站内）\n- [瞄准高危、高精度机器人协同作业，优必选联合项目拿下省科技进步一等奖](article-216.html)\n\n## 为什么制造业读者要关注\n技术是否成熟，不看 PPT 看产线上的稳定性。关注这类进展时，建议重点看它的适用边界：什么工况下有效，什么条件下会失效。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：液冷散热×亿级像素：海康机器人CH1050-10YM，开启高精检测液冷时代](https://www.gongkong.com/news/202611/455006.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202611/455006.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-11-28T16:59:13.528Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202611/455006.html\"]",
+      "source_ids": "[195]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-11-28T16:59:13.524Z",
+      "published_at": "2026-11-28T16:59:13.592Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261128",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-11-28：产业观察、展会动态、政策风向等 8 条动态",
+      "dek": "过去 48 小时 8 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 产业观察\n\n**1. 锐捷防火墙顺利通过泰尔实验室实测：威胁检测全开，性能依旧强劲**\n\n- 10月，维基百科、任天堂等网站集体下线；\n- PHP CVSS 9.2 预认证 RCE 漏洞（PHP2Shell）无需登录即可执行任意代码，覆盖 3300 万网站，补丁窗口只剩小时级；\n\n*关键数字：「（见原文）80亿」*\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202611/455171.html)\n\n**2. 一只耐1000℃的消防狗，照出工业机器狗的真实门槛**\n\n- 近日，一则视频引起广泛关注：机器狗冲入燃烧的建筑，撤出后仍能正常工作。\n- 据了解，这是11月25日发生在苏州市消防救援支队凤阳路特勤站的真实测试。\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/197911.html)\n\n## 展会动态\n\n**1. 茵梦达与黎明重工签署战略合作协议｜合作源自2019年**\n\n- 11月25日上午，bauma CHINA2026(中国国际工程机械、建材机械、矿山机械、工程车辆及设备博览会)现场，茵梦达(Innomotics)与黎明重工股份有限公司战略合作签约仪式在上海新国际博览中心E6.510展位举行。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202611/455170.html)\n\n**2. 瓦轴多规格工程机械轴承集中亮相上海宝马展**\n\n- 在2026上海宝马展上，瓦轴集团集中展出多规格、系列化工程机械轴承产品，全面展示了集团服务全球工程机械市场的雄厚实力，受到中外客户的广泛关注。\n- 本届展会，瓦轴集团重点推出多规格起重机械滑轮组轴承、盾构机械TB\n\n*来源：机床商务网* ｜ [🔗 原文](https://www.jc35.com/news/detail/96662.html)\n\n## 政策风向\n\n**1. 华脑安全唐再汐代表应急管理部重点实验室出席2026脑机接口“标准周”活动 详解创新应用与标准化实践**\n\n- 2026年11月25日，工业和信息化部脑机接口标准化技术委员会“标准周”暨全国信标委脑机接口分技术委员会“标准周”活动在武汉光谷开幕。\n- 工业和信息化部科技司副司长甘小斌，中国科学院院士、华中科技大学同济医学院名誉院长陈孝平，湖北省科学技术厅副厅长张镧，武汉东湖高新区党工委副书记、管委会主任余松等出席开幕式并致辞。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202611/455169.html)\n\n## 技术前沿\n\n**1. 十起融资看具身智能：钱开始流向大脑、力感知与场景**\n\n- 十起融资看具身智能：钱开始流向大脑、力感知与场景\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/197910.html)\n\n**2. AI机器人与工业自动化如何重塑2026年制造业？**\n\n- 人工智能与工业机器人技术的深度融合，正在推动制造业从传统自动化向智能化生产转型。\n- 随着机器视觉、智能控制、自主移动机器人、数字孪生和预测性维护等技术逐步成熟，工业机器人不再局限于执行预先设定的重复性操作\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/197828.html)\n\n## 落地说\n\n**1. 凝心聚力担使命 协同共进谱新篇——汉江机床开展《PMC 生产计划与物料控制》专题培训**\n\n- 【机床商务网栏目名企在线】为进一步夯实生产计划与物料管控能力，破解计划落地难题，推进精益管理走深走实。\n- 近日，由公司精益管理部组织策划的《PMC生产计划与物料控制》专题培训如期开讲。\n\n*来源：机床商务网* ｜ [🔗 原文](https://www.jc35.com/news/detail/96659.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-11-28T16:59:13.518Z*\n",
+      "source_urls": "[\"https://www.gongkong.com/news/202611/455171.html\",\"https://www.gongkong.com/news/202611/455170.html\",\"https://www.gongkong.com/news/202611/455169.html\",\"https://www.gkzhan.com/news/detail/197910.html\",\"https://www.gkzhan.com/news/detail/197911.html\",\"https://www.gkzhan.com/news/detail/197828.html\",\"https://www.jc35.com/news/detail/96662.html\",\"https://www.jc35.com/news/detail/96659.html\"]",
+      "source_ids": "[44,43,42,1270,1258,61,50,49]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-11-28T16:59:13.518Z",
+      "published_at": "2026-11-28T08:03:06.479Z",
+      "relevance": "ok"
+    },
+    {
       "slug": "20261128-fba1ba",
       "kind": "deep",
       "title": "海康机器人MV-HPS 1.0｜高效存图，专为海量小文件打造的存储方案",
@@ -13449,21 +13533,6 @@
       "score": 0,
       "status": "published",
       "created_at": "2026-11-28T08:03:06.375Z",
-      "published_at": "2026-11-28T08:03:06.479Z",
-      "relevance": "ok"
-    },
-    {
-      "slug": "manufacturing-daily-20261128",
-      "kind": "daily",
-      "title": "智能制造日报 | 2026-11-28：落地说、技术前沿、产业观察等 8 条动态",
-      "dek": "过去 48 小时 8 条智能制造相关动态",
-      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 落地说\n\n**1. 肉眼盯守变云端站岗,车间来了“新管家”**\n\n- 肉眼盯守变云端站岗,车间来了“新管家”\n\n*来源：知乎 · 3 分* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2109309612528817507)\n\n**2. 让生态协同成为智造生产力,华为与伙伴在宁波跑出AI落地加速度**\n\n- 让生态协同成为智造生产力,华为与伙伴在宁波跑出AI落地加速度\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2110030397543338696)\n\n**3. 华北工控嵌入式主板ATX-6171，助力边缘AI部署与多智能体协同**\n\n- 华北工控嵌入式主板ATX-6171，助力边缘AI部署与多智能体协同\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202611/455097.html)\n\n## 技术前沿\n\n**1. 华北工控EMB-4168：最高算力99 TOPS，专为边缘AI计算平台设计**\n\n- 华北工控EMB-4168：最高算力99 TOPS，专为边缘AI计算平台设计\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202611/455098.html)\n\n**2. 宇树王兴兴的2000万台机器人：制造账好算, 需求账难还**\n\n- 出品 | 何玺 排版 | 叶媛 11月26日，WISE2026大会。\n- 王兴兴给出一个判断：5到10年内，中国机器人产量有望超过汽车，年产量超过2000万台。\n\n*关键数字：「年产量超过2000万台」*\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-11/ART-201929-8420-30714004.html)\n\n**3. 具身智能出海公司索塔无界完成数千万元天使轮融资**\n\n- 具身智能出海公司索塔无界完成数千万元天使轮融资\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/197889.html)\n\n## 产业观察\n\n**1. SPS2026丨德国纽伦堡，CONTROLWAY科瑞与全球工业同行共话智造**\n\n- SPS2026丨德国纽伦堡，CONTROLWAY科瑞与全球工业同行共话智造\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202611/455094.html)\n\n**2. CITE2027四月将启幕：以AI之光，链接亚太电子新未来**\n\n- CITE2027四月将启幕：以AI之光，链接亚太电子新未来\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-11/ART-201900-8100-30713998.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-11-28T08:03:06.367Z*\n",
-      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2109309612528817507\",\"https://zhuanlan.zhihu.com/p/2110030397543338696\",\"https://www.gongkong.com/news/202611/455098.html\",\"https://www.gongkong.com/news/202611/455097.html\",\"https://www.gongkong.com/news/202611/455094.html\",\"https://www.ofweek.com/im/2026-11/ART-201929-8420-30714004.html\",\"https://www.ofweek.com/im/2026-11/ART-201900-8100-30713998.html\",\"https://www.gkzhan.com/news/detail/197889.html\"]",
-      "source_ids": "[1141,1121,74,73,72,8,7,1268]",
-      "generator": "template-v2-manufacturing",
-      "score": 3,
-      "status": "published",
-      "created_at": "2026-11-28T08:03:06.367Z",
       "published_at": "2026-11-28T08:03:06.479Z",
       "relevance": "ok"
     },
@@ -19109,13 +19178,13 @@
     }
   ],
   "stats": {
-    "intel": 1117,
-    "articles": 380,
-    "prevIntel": 1100,
-    "prevArticles": 376,
-    "dbIntelOk": 1117,
-    "dbArticlesOk": 380,
+    "intel": 1119,
+    "articles": 383,
+    "prevIntel": 1117,
+    "prevArticles": 380,
+    "dbIntelOk": 1119,
+    "dbArticlesOk": 383,
     "trimmedIntel": 0
   },
-  "updated_at": "2026-11-28T08:03:06.669Z"
+  "updated_at": "2026-11-28T16:59:13.797Z"
 }
