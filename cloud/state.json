@@ -203,7 +203,7 @@
       "published_at": null,
       "fetched_at": "2026-11-28T08:02:52.275Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -227,7 +227,7 @@
       "published_at": null,
       "fetched_at": "2026-11-28T08:02:52.275Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -239,7 +239,7 @@
       "published_at": null,
       "fetched_at": "2026-11-28T08:02:52.275Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "zhihu-search",
@@ -1439,7 +1439,7 @@
       "published_at": null,
       "fetched_at": "2026-11-25T08:52:12.343Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -1583,7 +1583,7 @@
       "published_at": null,
       "fetched_at": "2026-11-25T08:51:54.090Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -2351,7 +2351,7 @@
       "published_at": null,
       "fetched_at": "2026-11-24T13:56:47.625Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -13468,6 +13468,66 @@
   ],
   "articles": [
     {
+      "slug": "20261129-e1e7cb",
+      "kind": "deep",
+      "title": "美国IMTS2026考察报告（二）：从展会看机床技术发展趋势及展会观感",
+      "dek": "【展会动态】",
+      "body_md": "> 栏目：展会动态 ｜ 来源：机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96617.html)\n\n## 核心观点\n1. 美国IMTS2026考察报告（二）：从展会看机床技术发展趋势及展会观感\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 把发布信息转成采购清单线索：厂商集中发布的功能点，往往对应下一轮选型的必答项。\n- 对感兴趣型号记录公开参数与适配条件；展会热度不等于成熟度，要求厂商提供同工况案例。\n\n## 相关案例（站内）\n- [智能制造日报 | 2026-11-03：落地说、技术前沿等 5 条动态](article-260.html)\n- [一文读懂|《2026具身智能产业创新报告》发布](article-243.html)\n- [智能制造日报 | 2026-11-04：产业观察、落地说、技术前沿等 7 条动态](article-242.html)\n\n## 为什么制造业读者要关注\n展会和大会是行业风向的集中释放点。厂商集中发布什么，往往预示着下一轮采购清单里会出现什么。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：美国IMTS2026考察报告（二）：从展会看机床技术发展趋势及展会观感](https://www.jc35.com/news/detail/96617.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96617.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-11-29T21:51:03.571Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96617.html\"]",
+      "source_ids": "[120]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-11-29T21:51:03.569Z",
+      "published_at": "2026-11-29T21:51:04.543Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261129-65bdfe",
+      "kind": "deep",
+      "title": "西门子拟拓展系统级芯片验证产品组合",
+      "dek": "【落地说】西门子已签署对BrekerVerificationSystems公司的收购协议，该公司拥有独特的SoC级验证技术，此次收购将进一步拓展西门子EDAAI辅助验证解",
+      "body_md": "> 栏目：落地说 ｜ 来源：智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/197724.html)\n\n## 核心观点\n1. 西门子已签署对BrekerVerificationSystems公司的收购协议，该公司拥有独特的SoC级验证技术，此次收购将进一步拓展西门子EDAAI辅助验证解决方案，帮助半导体企业更快完成日益复杂的SoC架构验证工作。\n\n## 内容概要\n西门子已签署对BrekerVerificationSystems公司的收购协议，该公司拥有独特的SoC级验证技术，此次收购将进一步拓展西门子EDAAI辅助验证解决方案，帮助半导体企业更快完成日益复杂的SoC架构验证工作。交易完成后，此次\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：西门子拟拓展系统级芯片验证产品组合](https://www.gkzhan.com/news/detail/197724.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/197724.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-11-29T21:51:03.536Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/197724.html\"]",
+      "source_ids": "[132]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-11-29T21:51:03.534Z",
+      "published_at": "2026-11-29T21:51:04.543Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261129-c0d6a8",
+      "kind": "deep",
+      "title": "从5G工厂到TSN交换机，工业通信网络正在发生什么变化？",
+      "dek": "【落地说】",
+      "body_md": "> 栏目：落地说 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202611/454997.html)\n\n## 核心观点\n1. 从5G工厂到TSN交换机，工业通信网络正在发生什么变化？\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：从5G工厂到TSN交换机，工业通信网络正在发生什么变化？](https://www.gongkong.com/news/202611/454997.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202611/454997.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-11-29T21:51:03.507Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202611/454997.html\"]",
+      "source_ids": "[196]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-11-29T21:51:03.502Z",
+      "published_at": "2026-11-29T21:51:04.543Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261129",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-11-29：技术前沿等 3 条动态",
+      "dek": "过去 48 小时 3 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 技术前沿\n\n**1. 国产GPU进入放量期：推理先行，训练侧仍待验证**\n\n- 国产GPU已经走过“能不能做出产品”的阶段，进入规模化交付与收入兑现期。\n- 2026年前三季度，头部厂商收入普遍高速增长，盈利质量出现实质性改善，部分企业已进入持续盈利通道。\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/197904.html)\n\n**2. 人形机器人与具身智能训练场高质量发展倡议正式发布**\n\n- 11月25日，2026人形机器人开发者大会在北京亦庄顺利举办。\n- 会上举行了《人形机器人与具身智能训练场高质量发展倡议》(以下简称《倡议》)发布仪式。\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/197888.html)\n\n**3. 超40个机器人项目在2026亦庄具身智能嘉年华“秀绝活”**\n\n- 11月25日，E-BotDay2026人形机器人开发者大会暨具身智能嘉年华在北京亦庄举行。\n- 活动现场，40余支头部具身开发团队携一批脑洞满满的机器人项目集中亮相、同台路演，把前沿技术转化为看得见、摸得到的沉浸式人机互动体\n\n*关键数字：「BotDay2026人」*\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/197905.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-11-29T21:51:03.361Z*\n",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/197904.html\",\"https://www.gkzhan.com/news/detail/197888.html\",\"https://www.gkzhan.com/news/detail/197905.html\"]",
+      "source_ids": "[20,19,17]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-11-29T21:51:03.361Z",
+      "published_at": "2026-11-29T03:49:31.194Z",
+      "relevance": "ok"
+    },
+    {
       "slug": "20261129-e56ced",
       "kind": "deep",
       "title": "以考促学，以证赋能｜浙江模协模具工职业技能等级认定在浙江机电顺利开考",
@@ -13510,21 +13570,6 @@
       "status": "published",
       "created_at": "2026-11-29T13:33:15.533Z",
       "published_at": "2026-11-29T13:33:15.719Z",
-      "relevance": "ok"
-    },
-    {
-      "slug": "manufacturing-daily-20261129",
-      "kind": "daily",
-      "title": "智能制造日报 | 2026-11-29：技术前沿、产业观察、政策风向等 7 条动态",
-      "dek": "过去 48 小时 7 条智能制造相关动态",
-      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 技术前沿\n\n**1. 从智能制造装备到工业具身智能,力博无限加速布局通用机器人劳动力**\n\n- 从智能制造装备到工业具身智能,力博无限加速布局通用机器人劳动力\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2106413584662131016)\n\n**2. 万元人形机器人销量大增，产业规模化还要看B端能不能“干活”**\n\n- 万元人形机器人销量大增，产业规模化还要看B端能不能“干活”\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/197860.html)\n\n**3. 深海机器人：在万米海底，它们在替人类干什么活**\n\n- 深海机器人：在万米海底，它们在替人类干什么活\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/197859.html)\n\n## 产业观察\n\n**1. 工业连接器采购：UL、TÜV、CQC、CE、RoHS、REACH 怎么对应目标市场**\n\n- 工业连接器采购：UL、TÜV、CQC、CE、RoHS、REACH 怎么对应目标市场\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202611/455140.html)\n\n**2. 工业防水连接器接线方式怎么选？**\n\n- 工业防水连接器接线方式怎么选？\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202611/455132.html)\n\n## 政策风向\n\n**1. 深耕机械安全标准，护航智造设备合规出海 | 第十二届 CMRE 培训圆满收官！**\n\n- 深耕机械安全标准，护航智造设备合规出海 | 第十二届 CMRE 培训圆满收官！\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202611/455139.html)\n\n## 展会动态\n\n**1. 首批基于鸿蒙操作系统的工业关键产品检测试点成果发布**\n\n- 《首批基于鸿蒙操作系统的工业关键产品检测试点成果》在2026年11月25日召开的2026年工业信息安全大会上正式发布。\n- 该成果的发布标志着我国工业领域自主操作系统检测认证工作迈出关键一步，为筑牢工业控制系统安全底座\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/197867.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-11-29T13:33:15.520Z*\n",
-      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2106413584662131016\",\"https://www.gongkong.com/news/202611/455140.html\",\"https://www.gongkong.com/news/202611/455139.html\",\"https://www.gongkong.com/news/202611/455132.html\",\"https://www.gkzhan.com/news/detail/197860.html\",\"https://www.gkzhan.com/news/detail/197859.html\",\"https://www.gkzhan.com/news/detail/197867.html\"]",
-      "source_ids": "[1187,39,38,37,24,23,17]",
-      "generator": "template-v2-manufacturing",
-      "score": 0,
-      "status": "published",
-      "created_at": "2026-11-29T13:33:15.520Z",
-      "published_at": "2026-11-29T03:49:31.194Z",
       "relevance": "ok"
     },
     {
@@ -19365,12 +19410,12 @@
   ],
   "stats": {
     "intel": 1122,
-    "articles": 393,
-    "prevIntel": 1121,
-    "prevArticles": 390,
+    "articles": 396,
+    "prevIntel": 1122,
+    "prevArticles": 393,
     "dbIntelOk": 1122,
-    "dbArticlesOk": 393,
+    "dbArticlesOk": 396,
     "trimmedIntel": 0
   },
-  "updated_at": "2026-11-29T13:33:15.906Z"
+  "updated_at": "2026-11-29T21:51:05.275Z"
 }
