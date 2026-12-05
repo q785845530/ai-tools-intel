@@ -2,6 +2,18 @@
   "version": 1,
   "intel": [
     {
+      "source": "hn",
+      "ext_id": "50773852",
+      "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
+      "url": "https://news.ycombinator.com/item?id=50773852",
+      "summary": "I have been locked out of my Microsoft 365 tenant admin account for more than 72 hours now. I misconfigured an MFA setting and locked myself out.<p>It is impossible to talk to a human at Microsoft. When you call the technical support number, the robot refers you to some MS support site and then hangs up. No incantation (and I have tried many) gets you a different outcome. It&#x27;s the digital equivalent to calling 911 with a gunshot wound and the AI operator tells you to visit WebMD and then ha",
+      "points": 44,
+      "published_at": "2026-12-05T14:21:32Z",
+      "fetched_at": "2026-12-05T22:23:42.991Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
       "source": "zhihu-search",
       "ext_id": "2112524285856182770",
       "title": "Z Research|具身智能干不了活?全世界都在等一双手 - 知乎",
@@ -47,7 +59,7 @@
       "published_at": null,
       "fetched_at": "2026-12-04T15:03:36.774Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -191,7 +203,7 @@
       "published_at": null,
       "fetched_at": "2026-12-04T15:02:42.763Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "zhihu-search",
@@ -239,7 +251,7 @@
       "published_at": null,
       "fetched_at": "2026-12-04T06:07:05.450Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -395,7 +407,7 @@
       "published_at": null,
       "fetched_at": "2026-12-04T06:06:53.733Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -407,7 +419,7 @@
       "published_at": null,
       "fetched_at": "2026-12-04T06:06:53.733Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -419,7 +431,7 @@
       "published_at": null,
       "fetched_at": "2026-12-04T06:06:53.733Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -527,7 +539,7 @@
       "published_at": null,
       "fetched_at": "2026-12-04T06:06:17.885Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -539,7 +551,7 @@
       "published_at": null,
       "fetched_at": "2026-12-04T06:06:17.885Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -2351,7 +2363,7 @@
       "published_at": null,
       "fetched_at": "2026-11-30T03:32:59.562Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -4151,7 +4163,7 @@
       "published_at": null,
       "fetched_at": "2026-11-25T08:51:54.090Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -4943,7 +4955,7 @@
       "published_at": null,
       "fetched_at": "2026-11-24T13:56:47.625Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -16108,6 +16120,66 @@
   ],
   "articles": [
     {
+      "slug": "20261205-94d314",
+      "kind": "deep",
+      "title": "国之重器 机械华章——《中国机械工业发展史》新书发布会在京召开",
+      "dek": "【展会动态】【机床商务网栏目机床会议】2026年11月27日，由中国机械工业联合会(以下简称中国机械联)、机械工业出版社(以下简称机工社)共同举办的《中国机械工业发展史》(",
+      "body_md": "> 栏目：展会动态 ｜ 来源：机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96690.html)\n\n## 核心观点\n1. 【机床商务网栏目机床会议】2026年11月27日，由中国机械工业联合会(以下简称中国机械联)、机械工业出版社(以下简称机工社)共同举办的《中国机械工业发展史》(以下简称机械史)新书发布会在京隆重召开。\n\n## 内容概要\n【机床商务网栏目机床会议】2026年11月27日，由中国机械工业联合会(以下简称中国机械联)、机械工业出版社(以下简称机工社)共同举办的《中国机械工业发展史》(以下简称机械史)新书发布会在京隆重召开。政府有关部门工\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 把发布信息转成采购清单线索：厂商集中发布的功能点，往往对应下一轮选型的必答项。\n- 对感兴趣型号记录公开参数与适配条件；展会热度不等于成熟度，要求厂商提供同工况案例。\n\n## 为什么制造业读者要关注\n展会和大会是行业风向的集中释放点。厂商集中发布什么，往往预示着下一轮采购清单里会出现什么。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：国之重器 机械华章——《中国机械工业发展史》新书发布会在京召开](https://www.jc35.com/news/detail/96690.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96690.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-05T22:23:44.175Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96690.html\"]",
+      "source_ids": "[196]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-05T22:23:44.173Z",
+      "published_at": "2026-12-05T22:23:44.264Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261205-82a690",
+      "kind": "deep",
+      "title": "工业富联前三季度拟分红132.85亿元，连续五年推百亿级分红方案",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/197759.html)\n\n## 核心观点\n1. 工业富联前三季度拟分红132.85亿元，连续五年推百亿级分红方案\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 相关案例（站内）\n- [立讯精密三季报稳增：营收2850亿元、净利130亿元](article-211.html)\n- [埃斯顿2026年前三季度归母净利润大增1984.24%](article-272.html)\n- [市场信息｜前三季度我国船舶、能源及工程机械领域运行情况](article-227.html)\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：工业富联前三季度拟分红132.85亿元，连续五年推百亿级分红方案](https://www.gkzhan.com/news/detail/197759.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/197759.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-05T22:23:44.172Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/197759.html\"]",
+      "source_ids": "[346]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-05T22:23:44.170Z",
+      "published_at": "2026-12-05T22:23:44.264Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261205-2d08c7",
+      "kind": "deep",
+      "title": "算网融合，自主可控！兆越 MEC-2360 全能型工业边缘网关重磅发布",
+      "dek": "【技术前沿】",
+      "body_md": "> 栏目：技术前沿 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202611/454990.html)\n\n## 核心观点\n1. 算网融合，自主可控！兆越 MEC-2360 全能型工业边缘网关重磅发布\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 先界定适用边界：工况（温度/节拍/材质）、数据前提（有无历史样本）、部署条件（边缘算力/网络），任一项不满足就该先做小样验证。\n- 用自有数据做 POC，验收指标在开工前白纸黑字约定（检出率/误报率/节拍），避免「演示效果好、上线不稳定」。\n\n## 为什么制造业读者要关注\n技术是否成熟，不看 PPT 看产线上的稳定性。关注这类进展时，建议重点看它的适用边界：什么工况下有效，什么条件下会失效。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：算网融合，自主可控！兆越 MEC-2360 全能型工业边缘网关重磅发布](https://www.gongkong.com/news/202611/454990.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202611/454990.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-05T22:23:44.169Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202611/454990.html\"]",
+      "source_ids": "[412]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-05T22:23:44.164Z",
+      "published_at": "2026-12-05T22:23:44.264Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261205",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-05：产业观察、落地说、技术前沿等 8 条动态",
+      "dek": "过去 48 小时 8 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 产业观察\n\n**1. 工业防水连接器批量采购指南：如何判断交期与供应商履约能力？**\n\n- 工业防水连接器批量采购指南：如何判断交期与供应商履约能力？\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455421.html)\n\n**2. 深耕工业位移传感近十年，锐鹰传感冲刺科创板IPO！**\n\n- 今年来，国产工业高精度传感赛道掀起IPO热潮，继宜科股份冲击创业板、沃天科技冲刺科创板上市之后，又一家核心厂商向A股资本市场发起冲刺。\n- 证监会网站日前披露了《关于浙江锐鹰传感技术股份有限公司首次公开发行股票\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198166.html)\n\n**3. 一句话新闻：哈尔滨量具刃具厂入选国家工业遗产名单**\n\n- 【机床商务网栏目一句话新闻】新闻一句话，遍布全天下。\n- 大家好，我是机床商务网的编辑蔚然。\n\n*来源：机床商务网* ｜ [🔗 原文](https://www.jc35.com/news/detail/96729.html)\n\n## 落地说\n\n**1. 从原创设计到工业应用：凌科电气在2026高交会展现航空插头连接器创新力**\n\n- 从原创设计到工业应用：凌科电气在2026高交会展现航空插头连接器创新力\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455420.html)\n\n**2. 何小鹏给IRON定价了：超30万元，利润率可能在50%**\n\n- 小鹏集团董事长兼CEO何小鹏表示，小鹏人形机器人定价将超过30万元人民币(约4.5万美元)，利润率可能在50%左右。\n- 他同时预测，未来三到五年，机器人业务的利润有望超过汽车业务。\n\n*关键数字：「小鹏人形机器人定价将超过30万元」、「约4.5万」*\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198161.html)\n\n## 技术前沿\n\n**1. 参数从\"经验\"走向\"模型\"丨信捷&华为云智能焊接机器人项目进入验收**\n\n- 近日，信捷电气与华为云合作的智能焊接机器人项目完成开发、调试与阶段验证，正式进入验收环节。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455448.html)\n\n## 展会动态\n\n**1. 西门子新一代直流开关技术重磅亮相**\n\n- 新一代直流开关技术：SIRIUS3QC1接触器于2026SPS展会重磅亮相。\n- 随着全球工业加速向更高电气化、可再生能源集成以及重载直流架构转型，传统的机械式开关设备正面临严峻瓶颈--最突出的便是高电压下的触头磨损与电弧问\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198169.html)\n\n**2. 华中数控亮相DMP大湾区工博会，一同见证AI编程与现场加工**\n\n- 【机床商务网栏目企业参展】12月3—6日，2026DMP大湾区工业博览会在深圳国际会展中心（宝安）召开。\n- 华中数控以“五轴引领10代赋能”为参展主题，在14馆15D21展位集中展示华中10型智能数控系统、AI自动编程与现场加工\n\n*来源：机床商务网* ｜ [🔗 原文](https://www.jc35.com/news/detail/96738.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-05T22:23:44.156Z*\n",
+      "source_urls": "[\"https://www.gongkong.com/news/202612/455421.html\",\"https://www.gongkong.com/news/202612/455420.html\",\"https://www.gongkong.com/news/202612/455448.html\",\"https://www.gkzhan.com/news/detail/198161.html\",\"https://www.gkzhan.com/news/detail/198166.html\",\"https://www.gkzhan.com/news/detail/198169.html\",\"https://www.jc35.com/news/detail/96729.html\",\"https://www.jc35.com/news/detail/96738.html\"]",
+      "source_ids": "[45,44,16,35,34,33,20,4]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-05T22:23:44.156Z",
+      "published_at": "2026-12-05T04:29:34.374Z",
+      "relevance": "ok"
+    },
+    {
       "slug": "20261205-46a7be",
       "kind": "deep",
       "title": "【权威解读】11月份制造业采购经理指数有所回升",
@@ -16150,21 +16222,6 @@
       "status": "published",
       "created_at": "2026-12-05T14:30:44.034Z",
       "published_at": "2026-12-05T14:30:44.171Z",
-      "relevance": "ok"
-    },
-    {
-      "slug": "manufacturing-daily-20261205",
-      "kind": "daily",
-      "title": "智能制造日报 | 2026-12-05：技术前沿、产业观察、政策风向等 8 条动态",
-      "dek": "过去 48 小时 8 条智能制造相关动态",
-      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 技术前沿\n\n**1. Z Research|具身智能干不了活?全世界都在等一双手**\n\n- Z Research|具身智能干不了活?全世界都在等一双手\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2112524285856182770)\n\n**2. 新品发布 | 拓朗AC-25H42工控机：83 TOPS算力，把AI推理放进物理现场**\n\n- 新品发布 | 拓朗AC-25H42工控机：83 TOPS算力，把AI推理放进物理现场\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455423.html)\n\n## 产业观察\n\n**1. 央企All in AI:WAIC上国资委亮出60个场景、70个数据集,意味着什么?**\n\n- 央企All in AI:WAIC上国资委亮出60个场景、70个数据集,意味着什么?\n\n*来源：知乎* ｜ [🔗 原文](https://www.zhihu.com/question/2065425984912937296/answer/2112583322455091165)\n\n**2. 单臂液压机厂家排行｜钣金压装校直成型，支持自动化配套定制，靠谱厂商哪家强**\n\n- 单臂液压机厂家排行｜钣金压装校直成型，支持自动化配套定制，靠谱厂商哪家强\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455424.html)\n\n**3. 工业自动化设备怎么选航空插头连接器？以凌科电气LP12系列金属款为例**\n\n- 工业自动化设备怎么选航空插头连接器？以凌科电气LP12系列金属款为例\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455422.html)\n\n## 政策风向\n\n**1. 标准解决交付，RNV回答价值：具身智能竞争转向岗位价值核算**\n\n- 2026年11月，工信部5项人形机器人行业标准同步落地。\n- 根据工信部2026年第30号公告，这5项标准于2026年11月16日正式发布，由人形机器人与具身智能标准化技术委员会(MIIT/TC8)归口管理，均自发布之日起实施。\n\n*关键数字：「工信部5项」、「这5项」*\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198146.html)\n\n**2. 16个！2026年国家先进制造业集群名单公布**\n\n- 工业和信息化部关于公布2026年国家先进制造业集群名单的通知工信部规函〔2026〕394号有关省、自治区、直辖市及计划单列市工业和信息化主管部门：为深入贯彻党中央、国务院决策部署，落实全国先进制造业大会精神，工\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198175.html)\n\n**3. 工信部关于联合开展制造业中试验证需求征集工作**\n\n- 工业和信息化部等五部门办公厅关于联合开展制造业中试验证需求征集工作的通知工信厅联科函〔2026〕589号各省、自治区、直辖市及计划单列市、新疆生产建设兵团工业和信息化、科技、教育、国资委主管部门，中国科学院\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198173.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-05T14:30:44.020Z*\n",
-      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2112524285856182770\",\"https://www.zhihu.com/question/2065425984912937296/answer/2112583322455091165\",\"https://www.gongkong.com/news/202612/455424.html\",\"https://www.gongkong.com/news/202612/455423.html\",\"https://www.gongkong.com/news/202612/455422.html\",\"https://www.gkzhan.com/news/detail/198146.html\",\"https://www.gkzhan.com/news/detail/198175.html\",\"https://www.gkzhan.com/news/detail/198173.html\"]",
-      "source_ids": "[1410,1385,46,45,44,36,35,34]",
-      "generator": "template-v2-manufacturing",
-      "score": 0,
-      "status": "published",
-      "created_at": "2026-12-05T14:30:44.020Z",
-      "published_at": "2026-12-05T04:29:34.374Z",
       "relevance": "ok"
     },
     {
@@ -22574,13 +22631,13 @@
     }
   ],
   "stats": {
-    "intel": 1342,
-    "articles": 431,
-    "prevIntel": 1340,
-    "prevArticles": 428,
-    "dbIntelOk": 1342,
-    "dbArticlesOk": 431,
+    "intel": 1343,
+    "articles": 434,
+    "prevIntel": 1342,
+    "prevArticles": 431,
+    "dbIntelOk": 1343,
+    "dbArticlesOk": 434,
     "trimmedIntel": 0
   },
-  "updated_at": "2026-12-05T14:30:44.357Z"
+  "updated_at": "2026-12-05T22:23:44.447Z"
 }
