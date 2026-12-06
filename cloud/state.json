@@ -3,6 +3,54 @@
   "intel": [
     {
       "source": "hn",
+      "ext_id": "50763837",
+      "title": "Ask HN: Will we need gyms for our brains in the age of AI?",
+      "url": "https://news.ycombinator.com/item?id=50763837",
+      "summary": "When steam machine and electricity took over manual and physical work, it led to the industrial revolution. With reduced need for physical work, we had to find other ways to exercise our bodies and stay physically fit (gym, calisthenics etc.)<p>I have two young children and have been wondering about their future. For instance, I introduced my daughter to puzzles, and she gradually became able to complete 100-piece puzzles at the age of three. My intention was to help her develop her ability to f",
+      "points": 16,
+      "published_at": "2026-12-04T17:22:09Z",
+      "fetched_at": "2026-12-06T04:02:51.395Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198207",
+      "title": "走访百家工厂后，拓斯达锁定具身智能三大落地场景",
+      "url": "https://www.gkzhan.com/news/detail/198207.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-06T04:02:34.786Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2112837235821261849",
+      "title": "工业基础大模型:大模型进工厂,重塑智能制造 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2112837235821261849",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-06T04:01:28.713Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2112866559173706373",
+      "title": "中国人工智能产业观察周报 #002|从能跑到划算 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2112866559173706373",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-06T04:01:26.117Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "hn",
       "ext_id": "50773852",
       "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
       "url": "https://news.ycombinator.com/item?id=50773852",
@@ -167,7 +215,7 @@
       "published_at": null,
       "fetched_at": "2026-12-04T15:02:42.763Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -179,7 +227,7 @@
       "published_at": null,
       "fetched_at": "2026-12-04T15:02:42.763Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -191,7 +239,7 @@
       "published_at": null,
       "fetched_at": "2026-12-04T15:02:42.763Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -2351,7 +2399,7 @@
       "published_at": null,
       "fetched_at": "2026-11-30T03:32:59.562Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -4151,7 +4199,7 @@
       "published_at": null,
       "fetched_at": "2026-11-25T08:51:54.090Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -4943,7 +4991,7 @@
       "published_at": null,
       "fetched_at": "2026-11-24T13:56:47.625Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -16120,6 +16168,66 @@
   ],
   "articles": [
     {
+      "slug": "20261206-ade27a",
+      "kind": "deep",
+      "title": "2026年三季度国内工业机器人产量统计",
+      "dek": "【落地说】【机床商务网栏目机床上下游】工业机器人是广泛用于工业领域的多关节机械手或多自由度的机器装置，具有一定的自动性，可依靠自身的动力能源和控制能力实现各种工业加工制造",
+      "body_md": "> 栏目：落地说 ｜ 来源：机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96687.html)\n\n## 核心观点\n1. 【机床商务网栏目机床上下游】工业机器人是广泛用于工业领域的多关节机械手或多自由度的机器装置，具有一定的自动性，可依靠自身的动力能源和控制能力实现各种工业加工制造功能。\n2. 工业机器人被广泛应用于电子、物流、\n\n## 内容概要\n【机床商务网栏目机床上下游】工业机器人是广泛用于工业领域的多关节机械手或多自由度的机器装置，具有一定的自动性，可依靠自身的动力能源和控制能力实现各种工业加工制造功能。工业机器人被广泛应用于电子、物流、\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 相关案例（站内）\n- [埃斯顿2026年前三季度归母净利润大增1984.24%](article-275.html)\n- [从宇树、智元到特斯拉与Figure AI,2026具身智能机器人第一梯队出现了哪些新变化?](article-304.html)\n- [【数据统计】2026年1-9月造纸行业运行情况](article-203.html)\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：2026年三季度国内工业机器人产量统计](https://www.jc35.com/news/detail/96687.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96687.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-06T04:02:52.410Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96687.html\"]",
+      "source_ids": "[196]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-06T04:02:52.409Z",
+      "published_at": "2026-12-06T04:02:52.502Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261206-47fa0c",
+      "kind": "deep",
+      "title": "中联重科8大系列、60多款新能源、智能化装备闪耀上海宝马展",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/197757.html)\n\n## 核心观点\n1. 中联重科8大系列、60多款新能源、智能化装备闪耀上海宝马展\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：中联重科8大系列、60多款新能源、智能化装备闪耀上海宝马展](https://www.gkzhan.com/news/detail/197757.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/197757.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-06T04:02:52.408Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/197757.html\"]",
+      "source_ids": "[346]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-06T04:02:52.406Z",
+      "published_at": "2026-12-06T04:02:52.502Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261206-22129a",
+      "kind": "deep",
+      "title": "超级电容UL合规：告别锂电池认证路径，打通海外供应链",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202611/454986.html)\n\n## 核心观点\n1. 超级电容UL合规：告别锂电池认证路径，打通海外供应链\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：超级电容UL合规：告别锂电池认证路径，打通海外供应链](https://www.gongkong.com/news/202611/454986.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202611/454986.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-06T04:02:52.405Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202611/454986.html\"]",
+      "source_ids": "[412]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-06T04:02:52.401Z",
+      "published_at": "2026-12-06T04:02:52.502Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261206",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-06：落地说、产业观察、技术前沿等 6 条动态",
+      "dek": "过去 48 小时 6 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 落地说\n\n**1. 工业基础大模型:大模型进工厂,重塑智能制造**\n\n- 工业基础大模型:大模型进工厂,重塑智能制造\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2112837235821261849)\n\n**2. 走访百家工厂后，拓斯达锁定具身智能三大落地场景**\n\n- 走访百家工厂后，拓斯达锁定具身智能三大落地场景\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198207.html)\n\n## 产业观察\n\n**1. 中国人工智能产业观察周报 #002|从能跑到划算**\n\n- 中国人工智能产业观察周报 #002|从能跑到划算\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2112866559173706373)\n\n**2. 大尺寸PCB和液冷板如何检测内部缺陷？X-Ray检测设备选型指南**\n\n- 大尺寸PCB和液冷板如何检测内部缺陷？X-Ray检测设备选型指南\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455446.html)\n\n**3. 华北工控BIS-6960HG-A10TW：国产化海光C86-3G加持，算力扩展两不误**\n\n- 华北工控BIS-6960HG-A10TW：国产化海光C86-3G加持，算力扩展两不误\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455442.html)\n\n## 技术前沿\n\n**1. 机器人主控板如何实现多路视觉与本地AI?瑞迅科技RK3588/RK3576/RK3568解决方案**\n\n- 机器人主控板如何实现多路视觉与本地AI?瑞迅科技RK3588/RK3576/RK3568解决方案\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455444.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-06T04:02:52.395Z*\n",
+      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2112837235821261849\",\"https://zhuanlan.zhihu.com/p/2112866559173706373\",\"https://www.gongkong.com/news/202612/455446.html\",\"https://www.gongkong.com/news/202612/455444.html\",\"https://www.gongkong.com/news/202612/455442.html\",\"https://www.gkzhan.com/news/detail/198207.html\"]",
+      "source_ids": "[1374,1364,16,15,14,1508]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-06T04:02:52.395Z",
+      "published_at": "2026-12-06T04:02:52.502Z",
+      "relevance": "ok"
+    },
+    {
       "slug": "20261205-94d314",
       "kind": "deep",
       "title": "国之重器 机械华章——《中国机械工业发展史》新书发布会在京召开",
@@ -22631,13 +22739,13 @@
     }
   ],
   "stats": {
-    "intel": 1343,
-    "articles": 434,
-    "prevIntel": 1342,
-    "prevArticles": 431,
-    "dbIntelOk": 1343,
-    "dbArticlesOk": 434,
+    "intel": 1347,
+    "articles": 438,
+    "prevIntel": 1343,
+    "prevArticles": 434,
+    "dbIntelOk": 1347,
+    "dbArticlesOk": 438,
     "trimmedIntel": 0
   },
-  "updated_at": "2026-12-05T22:23:44.447Z"
+  "updated_at": "2026-12-06T04:02:52.791Z"
 }
