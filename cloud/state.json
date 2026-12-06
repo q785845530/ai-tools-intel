@@ -11,7 +11,7 @@
       "published_at": "2026-12-04T17:22:09Z",
       "fetched_at": "2026-12-06T04:02:51.395Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -59,7 +59,7 @@
       "published_at": "2026-12-05T14:21:32Z",
       "fetched_at": "2026-12-05T22:23:42.991Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "zhihu-search",
@@ -203,7 +203,7 @@
       "published_at": null,
       "fetched_at": "2026-12-04T15:02:42.763Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -2387,7 +2387,7 @@
       "published_at": null,
       "fetched_at": "2026-11-30T03:32:59.562Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -3695,7 +3695,7 @@
       "published_at": null,
       "fetched_at": "2026-11-26T12:51:33.841Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -4979,7 +4979,7 @@
       "published_at": null,
       "fetched_at": "2026-11-24T13:56:47.625Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -16168,6 +16168,66 @@
   ],
   "articles": [
     {
+      "slug": "20261206-6c95a1",
+      "kind": "deep",
+      "title": "浙江省通信管理局深入开展护航新型工业化网络安全专项行动",
+      "dek": "【政策风向】浙江省通信管理局紧扣护航新型工业化重点任务，聚焦“增强重点企业网络安全防护能力、提升重要系统网络安全水平、探索重点产业链网络安全赋能模式、深化工业领域网络安全创",
+      "body_md": "> 栏目：政策风向 ｜ 来源：机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96686.html)\n\n## 核心观点\n1. 浙江省通信管理局紧扣护航新型工业化重点任务，聚焦“增强重点企业网络安全防护能力、提升重要系统网络安全水平、探索重点产业链网络安全赋能模式、深化工业领域网络安全创新服务”四大方向，以分类分级管理为主线，\n\n## 内容概要\n浙江省通信管理局紧扣护航新型工业化重点任务，聚焦“增强重点企业网络安全防护能力、提升重要系统网络安全水平、探索重点产业链网络安全赋能模式、深化工业领域网络安全创新服务”四大方向，以分类分级管理为主线，\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 对照申报条件逐条自查：政策条目里「支持对象」「支持方式」「申报门槛」三段通常就是资格线，缺一项就不必投入准备成本。\n- 把资金/补贴条款换算成自己项目的投资回收期改善幅度，再决定值不值得走流程。\n\n## 相关案例（站内）\n- [新培育省级绿色工厂549家、绿色工业园区5家！浙江省这份名单公布→](article-324.html)\n\n## 为什么制造业读者要关注\n政策类信息往往决定未来 3—5 年的资金流向和改造优先级。对制造企业而言，早一步读懂导向，就早一步在项目立项和预算申报上占位。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：浙江省通信管理局深入开展护航新型工业化网络安全专项行动](https://www.jc35.com/news/detail/96686.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96686.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-06T13:42:13.086Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96686.html\"]",
+      "source_ids": "[199]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-06T13:42:13.084Z",
+      "published_at": "2026-12-06T13:42:13.188Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261206-4bfb0a",
+      "kind": "deep",
+      "title": "联想“东西南北中”智能制造布局进入“收获季”",
+      "dek": "【政策风向】数字产业已成为中国经济增长的动力板块。据工信部消息，今年前三季度我国数字产业实现收入32.41万亿元，同比增长14.8%。其中，制造业部分实现收入19.32万亿",
+      "body_md": "> 栏目：政策风向 ｜ 来源：智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/197792.html)\n\n## 核心观点\n1. 数字产业已成为中国经济增长的动力板块。\n2. 据工信部消息，今年前三季度我国数字产业实现收入32.41万亿元，同比增长14.8%。\n3. 其中，制造业部分实现收入19.32万亿元，同比增长20.5%。\n\n## 内容概要\n数字产业已成为中国经济增长的动力板块。据工信部消息，今年前三季度我国数字产业实现收入32.41万亿元，同比增长14.8%。其中，制造业部分实现收入19.32万亿元，同比增长20.5%。同期，我国智能算力规模达2592EFLOPS，\n\n## 实例分析\n**原文中的关键数字**\n- 「季度我国数字产业实现收入32.41万」——出自智能制造网的报道口径。套用到自己场景前，建议回原文核对它的统计边界（时间窗、样本范围、口径定义）。\n- 「同比增长14.8%」——出自智能制造网的报道口径。套用到自己场景前，建议回原文核对它的统计边界（时间窗、样本范围、口径定义）。\n- 「制造业部分实现收入19.32万」——出自智能制造网的报道口径。套用到自己场景前，建议回原文核对它的统计边界（时间窗、样本范围、口径定义）。\n\n**落到自己场景，可以这样做**\n- 对照申报条件逐条自查：政策条目里「支持对象」「支持方式」「申报门槛」三段通常就是资格线，缺一项就不必投入准备成本。\n- 把资金/补贴条款换算成自己项目的投资回收期改善幅度，再决定值不值得走流程。\n\n## 相关案例（站内）\n- [智能制造日报 | 2026-11-02：产业观察、落地说等 6 条动态](article-328.html)\n- [智能制造日报 | 2026-11-03：落地说、技术前沿等 5 条动态](article-305.html)\n- [关于2026年度智能制造系统解决方案“揭榜挂帅”项目的公示](article-290.html)\n\n## 为什么制造业读者要关注\n政策类信息往往决定未来 3—5 年的资金流向和改造优先级。对制造企业而言，早一步读懂导向，就早一步在项目立项和预算申报上占位。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：联想“东西南北中”智能制造布局进入“收获季”](https://www.gkzhan.com/news/detail/197792.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/197792.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-06T13:42:13.082Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/197792.html\"]",
+      "source_ids": "[308]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-06T13:42:13.080Z",
+      "published_at": "2026-12-06T13:42:13.188Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261206-f64692",
+      "kind": "deep",
+      "title": "物Link底牌大揭秘：不是算法炫才叫好平台，真正决定成败的是这6层底座",
+      "dek": "【技术前沿】",
+      "body_md": "> 栏目：技术前沿 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202611/454989.html)\n\n## 核心观点\n1. 物Link底牌大揭秘：不是算法炫才叫好平台，真正决定成败的是这6层底座\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 先界定适用边界：工况（温度/节拍/材质）、数据前提（有无历史样本）、部署条件（边缘算力/网络），任一项不满足就该先做小样验证。\n- 用自有数据做 POC，验收指标在开工前白纸黑字约定（检出率/误报率/节拍），避免「演示效果好、上线不稳定」。\n\n## 相关案例（站内）\n- [RLinf v0.4 正式发布!重塑真机强化学习工程与算法范式,加速具身智能在真实世界的规模化落地](article-253.html)\n- [当百年研磨技艺邂逅IO-Link：咖啡设备的数字化升级](article-226.html)\n\n## 为什么制造业读者要关注\n技术是否成熟，不看 PPT 看产线上的稳定性。关注这类进展时，建议重点看它的适用边界：什么工况下有效，什么条件下会失效。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：物Link底牌大揭秘：不是算法炫才叫好平台，真正决定成败的是这6层底座](https://www.gongkong.com/news/202611/454989.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202611/454989.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-06T13:42:13.079Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202611/454989.html\"]",
+      "source_ids": "[415]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-06T13:42:13.074Z",
+      "published_at": "2026-12-06T13:42:13.188Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261206",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-06：技术前沿、产业观察等 3 条动态",
+      "dek": "过去 48 小时 3 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 技术前沿\n\n**1. 德承工控DX-1300：AGV与移动机器人的紧凑型运算平台**\n\n- 德承工控DX-1300：AGV与移动机器人的紧凑型运算平台\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455440.html)\n\n## 产业观察\n\n**1. Ask HN: How do I reach a human being at Microsoft to fix a problem?**\n\n- I have been locked out of my Microsoft 365 tenant admin account for more than 72 hours now. I misconfigured an MFA setting and locked myself out.<p>It is impossible to talk to a human at Microsoft. When you call the technical support number, the robot refers you to some MS support site and then hangs up. No incantation (and I have tried many) gets you a different outcome. It&#x27;\n- s the digital equivalent to calling 911 with a gunshot wound and the AI operator tells you to visit WebMD and then ha\n\n*来源：Hacker News · 44 分* ｜ [🔗 原文](https://news.ycombinator.com/item?id=50773852)\n\n**2. Ask HN: Will we need gyms for our brains in the age of AI?**\n\n- When steam machine and electricity took over manual and physical work, it led to the industrial revolution. With reduced need for physical work, we had to find other ways to exercise our bodies and stay physically fit (gym, calisthenics etc.)<p>I have two young children and have been wondering about their future. For instance, I introduced my daughter to puzzles, and she gradually became able to complete 100-piece puzzles at the age of three. My intention was to help her develop her ability to f\n\n*来源：Hacker News · 16 分* ｜ [🔗 原文](https://news.ycombinator.com/item?id=50763837)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-06T13:42:13.067Z*\n",
+      "source_urls": "[\"https://www.gongkong.com/news/202612/455440.html\",\"https://news.ycombinator.com/item?id=50773852\",\"https://news.ycombinator.com/item?id=50763837\"]",
+      "source_ids": "[17,5,1]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-06T13:42:13.067Z",
+      "published_at": "2026-12-06T04:02:52.502Z",
+      "relevance": "ok"
+    },
+    {
       "slug": "20261206-ade27a",
       "kind": "deep",
       "title": "2026年三季度国内工业机器人产量统计",
@@ -16209,21 +16269,6 @@
       "score": 0,
       "status": "published",
       "created_at": "2026-12-06T04:02:52.401Z",
-      "published_at": "2026-12-06T04:02:52.502Z",
-      "relevance": "ok"
-    },
-    {
-      "slug": "manufacturing-daily-20261206",
-      "kind": "daily",
-      "title": "智能制造日报 | 2026-12-06：落地说、产业观察、技术前沿等 6 条动态",
-      "dek": "过去 48 小时 6 条智能制造相关动态",
-      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 落地说\n\n**1. 工业基础大模型:大模型进工厂,重塑智能制造**\n\n- 工业基础大模型:大模型进工厂,重塑智能制造\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2112837235821261849)\n\n**2. 走访百家工厂后，拓斯达锁定具身智能三大落地场景**\n\n- 走访百家工厂后，拓斯达锁定具身智能三大落地场景\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198207.html)\n\n## 产业观察\n\n**1. 中国人工智能产业观察周报 #002|从能跑到划算**\n\n- 中国人工智能产业观察周报 #002|从能跑到划算\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2112866559173706373)\n\n**2. 大尺寸PCB和液冷板如何检测内部缺陷？X-Ray检测设备选型指南**\n\n- 大尺寸PCB和液冷板如何检测内部缺陷？X-Ray检测设备选型指南\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455446.html)\n\n**3. 华北工控BIS-6960HG-A10TW：国产化海光C86-3G加持，算力扩展两不误**\n\n- 华北工控BIS-6960HG-A10TW：国产化海光C86-3G加持，算力扩展两不误\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455442.html)\n\n## 技术前沿\n\n**1. 机器人主控板如何实现多路视觉与本地AI?瑞迅科技RK3588/RK3576/RK3568解决方案**\n\n- 机器人主控板如何实现多路视觉与本地AI?瑞迅科技RK3588/RK3576/RK3568解决方案\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455444.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-06T04:02:52.395Z*\n",
-      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2112837235821261849\",\"https://zhuanlan.zhihu.com/p/2112866559173706373\",\"https://www.gongkong.com/news/202612/455446.html\",\"https://www.gongkong.com/news/202612/455444.html\",\"https://www.gongkong.com/news/202612/455442.html\",\"https://www.gkzhan.com/news/detail/198207.html\"]",
-      "source_ids": "[1374,1364,16,15,14,1508]",
-      "generator": "template-v2-manufacturing",
-      "score": 0,
-      "status": "published",
-      "created_at": "2026-12-06T04:02:52.395Z",
       "published_at": "2026-12-06T04:02:52.502Z",
       "relevance": "ok"
     },
@@ -22740,12 +22785,12 @@
   ],
   "stats": {
     "intel": 1347,
-    "articles": 438,
-    "prevIntel": 1343,
-    "prevArticles": 434,
+    "articles": 441,
+    "prevIntel": 1347,
+    "prevArticles": 438,
     "dbIntelOk": 1347,
-    "dbArticlesOk": 438,
+    "dbArticlesOk": 441,
     "trimmedIntel": 0
   },
-  "updated_at": "2026-12-06T04:02:52.791Z"
+  "updated_at": "2026-12-06T13:42:13.384Z"
 }
