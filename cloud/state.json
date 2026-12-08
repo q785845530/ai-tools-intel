@@ -2,6 +2,234 @@
   "version": 1,
   "intel": [
     {
+      "source": "media-gkzhan",
+      "ext_id": "198323",
+      "title": "港股上市仅五个月，珞石机器人再次启动A股辅导",
+      "url": "https://www.gkzhan.com/news/detail/198323.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-08T16:53:21.645Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198307",
+      "title": "辽宁省印发农业农村现代化“十五五”规划：加快推广智能拖拉机等优质农机",
+      "url": "https://www.gkzhan.com/news/detail/198307.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-08T16:53:21.645Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198310",
+      "title": "推进农机人工智能 助力高原特色农业机械化升级 校厅合作深化战略合作",
+      "url": "https://www.gkzhan.com/news/detail/198310.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-08T16:53:21.645Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198311",
+      "title": "《人工智能高质量数据集建设指南(2026年)》发布",
+      "url": "https://www.gkzhan.com/news/detail/198311.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-08T16:53:21.645Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198314",
+      "title": "山东省：全省产能储备履带式玉米收获机500台以上、移动式烘干机200台以上",
+      "url": "https://www.gkzhan.com/news/detail/198314.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-08T16:53:21.645Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198322",
+      "title": "从技术创新到实践：一批上市公司的工业AI落地答卷",
+      "url": "https://www.gkzhan.com/news/detail/198322.html",
+      "summary": "2026年以来，人工智能在工业场景的应用从技术验证加速转向规模化价值兑现。一批上市公司围绕工业大模型、具身智能、智能体、机器视觉等方向，在流程工业核心装置和离散制造柔性工序中，形成了可量化、可复制的落地成",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-08T16:53:21.645Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "455519",
+      "title": "从“建厂”到“建制”：中国制造企业出海，如何构建全球化经营的管理底座？",
+      "url": "https://www.gongkong.com/news/202612/455519.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-08T16:52:41.199Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "455518",
+      "title": "原厂方案＋本地落地：施耐德电气与众业达在工业园区光储充项目中的协同路径",
+      "url": "https://www.gongkong.com/news/202612/455518.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-08T16:52:41.199Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "455514",
+      "title": "森萨帕特【新品发布】颠覆无序抓取！AI赋能3D定位抓取系统",
+      "url": "https://www.gongkong.com/news/202612/455514.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-08T16:52:41.199Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "455521",
+      "title": "卡箍即测！SUC超声波流量传感器让管道改造零负担",
+      "url": "https://www.gongkong.com/news/202612/455521.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-08T16:52:41.199Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "455525",
+      "title": "制造业过站采集PDA怎么选？东集CRUISE2 5GC实测：5G+AI扫码+IP68",
+      "url": "https://www.gongkong.com/news/202612/455525.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-08T16:52:41.199Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "455526",
+      "title": "新品上市丨高精度大视野感知，线光谱共焦传感器SG3011重磅登场",
+      "url": "https://www.gongkong.com/news/202612/455526.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-08T16:52:41.199Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "455528",
+      "title": "为什么PROFINET是高端工业控制的 “标配语言”？",
+      "url": "https://www.gongkong.com/news/202612/455528.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-08T16:52:41.199Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "455529",
+      "title": "自主可控，“电”亮场站｜上海兆越闪耀2026新能源智慧场站大会",
+      "url": "https://www.gongkong.com/news/202612/455529.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-08T16:52:41.199Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "455530",
+      "title": "极海发布G32F464/463/462系列工业级高性能MCU：覆盖控制、传感与连接需求",
+      "url": "https://www.gongkong.com/news/202612/455530.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-08T16:52:41.199Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "455533",
+      "title": "破局脉动监测，夯实燃机测控——和利时HICPM智能·燃烧压力脉动监视系统多工况试车成功",
+      "url": "https://www.gongkong.com/news/202612/455533.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-08T16:52:41.199Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "455536",
+      "title": "深化流程工业开放生态合作——和利时与恩德斯豪斯签署战略合作框架协议",
+      "url": "https://www.gongkong.com/news/202612/455536.html",
+      "summary": "2026年12月3日，和利时与恩德斯豪斯（Endress Hauser）战略合作签约仪式在和利时集团北京基地举行。双方围绕OCS 2.0工业控制系统与NIICA生态的建设推广达成战略合作，正式签署战略合作框架协议。和利时集团联席总裁方垒、副总裁史洪源、流程工业产品管理中心总经理刘奋民、集团投资管理部总经理吴琼，恩德斯豪斯（中国）自动化有限公司总经理张运才、销售总监阮斌等双方领导出席活动。",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-08T16:52:41.199Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2113727109755675489",
+      "title": "赛意信息硬核亮相工业智能体产品联合发布活动,以“一条流水线,交付到产线”共话工业AI未来 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2113727109755675489",
+      "summary": "",
+      "points": 1,
+      "published_at": null,
+      "fetched_at": "2026-12-08T16:52:06.333Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2113766469561476806",
+      "title": "AI 政策研习 12|制造业如何用好人工智能?21 项任务、24 条行业路径与 29 步企业指南 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2113766469561476806",
+      "summary": "",
+      "points": 1,
+      "published_at": null,
+      "fetched_at": "2026-12-08T16:52:06.333Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
       "source": "media-jc35",
       "ext_id": "96753",
       "title": "一句话新闻：10月我国汽车整车出口情况简析",
@@ -323,7 +551,7 @@
       "published_at": null,
       "fetched_at": "2026-12-07T15:42:01.617Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-ofweek-im",
@@ -335,7 +563,7 @@
       "published_at": null,
       "fetched_at": "2026-12-07T15:42:01.617Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-ofweek-im",
@@ -3203,7 +3431,7 @@
       "published_at": null,
       "fetched_at": "2026-11-30T03:32:59.562Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -17008,6 +17236,66 @@
   ],
   "articles": [
     {
+      "slug": "20261208-990eb9",
+      "kind": "deep",
+      "title": "安徽省首批制造业中试平台，开始申报",
+      "dek": "【落地说】安徽省工业和信息化厅关于开展安徽省制造业中试平台(第一批)申报工作的通知各市工信局，有关单位：为贯彻落实《安徽省制造业中试平台建设实施方案》(皖政办秘〔2026",
+      "body_md": "> 栏目：落地说 ｜ 来源：机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96684.html)\n\n## 核心观点\n1. 安徽省工业和信息化厅关于开展安徽省制造业中试平台(第一批)申报工作的通知各市工信局，有关单位：为贯彻落实《安徽省制造业中试平台建设实施方案》(皖政办秘〔2026〕15号)，根据《安徽省制造业中试平台建设管理办法\n\n## 内容概要\n安徽省工业和信息化厅关于开展安徽省制造业中试平台(第一批)申报工作的通知各市工信局，有关单位：为贯彻落实《安徽省制造业中试平台建设实施方案》(皖政办秘〔2026〕15号)，根据《安徽省制造业中试平台建设管理办法\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 相关案例（站内）\n- [关于印发《海南省制造业中试平台管理办法》的通知](article-330.html)\n- [机械行业共享制造平台、共享制造工厂、共享检验检测资源服务平台首批资源发布](article-340.html)\n- [第三批工业和信息化部重点培育中试平台初步名单公示](article-257.html)\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：安徽省首批制造业中试平台，开始申报](https://www.jc35.com/news/detail/96684.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96684.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-08T16:53:35.667Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96684.html\"]",
+      "source_ids": "[267]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-08T16:53:35.665Z",
+      "published_at": "2026-12-08T16:53:35.789Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261208-c29ab8",
+      "kind": "deep",
+      "title": "卡箍即测！SUC超声波流量传感器让管道改造零负担",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：工控网 · 工控网 ｜ [打开原文](https://www.gongkong.com/news/202612/455521.html)\n\n## 核心观点\n1. 卡箍即测！SUC超声波流量传感器让管道改造零负担\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：卡箍即测！SUC超声波流量传感器让管道改造零负担](https://www.gongkong.com/news/202612/455521.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202612/455521.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-08T16:53:35.664Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202612/455521.html\"]",
+      "source_ids": "[1506]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-08T16:53:35.663Z",
+      "published_at": "2026-12-08T16:53:35.789Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261208-bf14e6",
+      "kind": "deep",
+      "title": "辽宁省印发农业农村现代化“十五五”规划：加快推广智能拖拉机等优质农机",
+      "dek": "【政策风向】",
+      "body_md": "> 栏目：政策风向 ｜ 来源：智能制造网 · 智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/198307.html)\n\n## 核心观点\n1. 辽宁省印发农业农村现代化“十五五”规划：加快推广智能拖拉机等优质农机\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 对照申报条件逐条自查：政策条目里「支持对象」「支持方式」「申报门槛」三段通常就是资格线，缺一项就不必投入准备成本。\n- 把资金/补贴条款换算成自己项目的投资回收期改善幅度，再决定值不值得走流程。\n\n## 为什么制造业读者要关注\n政策类信息往往决定未来 3—5 年的资金流向和改造优先级。对制造企业而言，早一步读懂导向，就早一步在项目立项和预算申报上占位。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：辽宁省印发农业农村现代化“十五五”规划：加快推广智能拖拉机等优质农机](https://www.gkzhan.com/news/detail/198307.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/198307.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-08T16:53:35.662Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/198307.html\"]",
+      "source_ids": "[1571]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-08T16:53:35.658Z",
+      "published_at": "2026-12-08T16:53:35.789Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261208",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-08：展会动态、政策风向、落地说等 8 条动态",
+      "dek": "过去 48 小时 8 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 展会动态\n\n**1. 赛意信息硬核亮相工业智能体产品联合发布活动,以“一条流水线,交付到产线”共话工业AI未来**\n\n- 赛意信息硬核亮相工业智能体产品联合发布活动,以“一条流水线,交付到产线”共话工业AI未来\n\n*来源：知乎 · 1 分* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2113727109755675489)\n\n**2. 森萨帕特【新品发布】颠覆无序抓取！AI赋能3D定位抓取系统**\n\n- 森萨帕特【新品发布】颠覆无序抓取！AI赋能3D定位抓取系统\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455514.html)\n\n## 政策风向\n\n**1. AI 政策研习 12|制造业如何用好人工智能?21 项任务、24 条行业路径与 29 步企业指南**\n\n- AI 政策研习 12|制造业如何用好人工智能?21 项任务、24 条行业路径与 29 步企业指南\n\n*来源：知乎 · 1 分* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2113766469561476806)\n\n## 落地说\n\n**1. 从“建厂”到“建制”：中国制造企业出海，如何构建全球化经营的管理底座？**\n\n- 从“建厂”到“建制”：中国制造企业出海，如何构建全球化经营的管理底座？\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455519.html)\n\n**2. 原厂方案＋本地落地：施耐德电气与众业达在工业园区光储充项目中的协同路径**\n\n- 原厂方案＋本地落地：施耐德电气与众业达在工业园区光储充项目中的协同路径\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455518.html)\n\n**3. 总投资4.5亿！三大智造项目，落户长沙！**\n\n- 维科网智能制造12月2日消息，12月1日浏阳经开区举办重点产业项目集中签约仪式，三个智能制造相关项目正式落地园区，合计总投资4.5亿元，项目全面达产后预计可实现年产值5.5亿元。\n\n*关键数字：「合计总投资4.5亿元」、「面达产后预计可实现年产值5.5亿元」*\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201900-8400-30715007.html)\n\n## 技术前沿\n\n**1. 优必选/宇树/智元等拿下68亿国网具身智能大单 VS 机器人日租跌破千元**\n\n- 摘要：优必选、云深处、宇树、智元等分食国网68亿集采大单，背后是刚性的电力运维预算。\n- 同日，人形机器人日租跌破千元、华强北九成档口撤场。\n\n*关键数字：「智元等分食国网68亿」*\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201900-8420-30715189.html)\n\n**2. 港股上市仅五个月，珞石机器人再次启动A股辅导**\n\n- 港股上市仅五个月，珞石机器人再次启动A股辅导\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198323.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-08T16:53:35.650Z*\n",
+      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2113727109755675489\",\"https://zhuanlan.zhihu.com/p/2113766469561476806\",\"https://www.gongkong.com/news/202612/455519.html\",\"https://www.gongkong.com/news/202612/455518.html\",\"https://www.gongkong.com/news/202612/455514.html\",\"https://www.ofweek.com/im/2026-12/ART-201900-8400-30715007.html\",\"https://www.ofweek.com/im/2026-12/ART-201900-8420-30715189.html\",\"https://www.gkzhan.com/news/detail/198323.html\"]",
+      "source_ids": "[1440,1438,1513,1512,1511,28,27,1584]",
+      "generator": "template-v2-manufacturing",
+      "score": 1,
+      "status": "published",
+      "created_at": "2026-12-08T16:53:35.650Z",
+      "published_at": "2026-12-08T05:10:46.569Z",
+      "relevance": "ok"
+    },
+    {
       "slug": "20261208-9d7997",
       "kind": "deep",
       "title": "智驭重工・盟动申城 | bauma CHINA 2026 现场直击，堡盟硬核感知科技全景亮相",
@@ -17049,21 +17337,6 @@
       "score": 0,
       "status": "published",
       "created_at": "2026-12-08T05:10:46.468Z",
-      "published_at": "2026-12-08T05:10:46.569Z",
-      "relevance": "ok"
-    },
-    {
-      "slug": "manufacturing-daily-20261208",
-      "kind": "daily",
-      "title": "智能制造日报 | 2026-12-08：技术前沿、产业观察、落地说等 8 条动态",
-      "dek": "过去 48 小时 8 条智能制造相关动态",
-      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 技术前沿\n\n**1. 如何看待目前VLA的具身智能技术?**\n\n- 如何看待目前VLA的具身智能技术?\n\n*来源：知乎* ｜ [🔗 原文](https://www.zhihu.com/question/1920708362489828723/answer/2113572808571740856)\n\n## 产业观察\n\n**1. 燃气发电点火件国产替代，用运行数据回答三个关键问题**\n\n- 机组点火系统的采购决策，说到底是四件事：稳定性（上了机组掉不掉链子）、成本（单价之外还有停机与库存的账）、工艺适配（件号和机组对不对得上）、售后响应（出了问题多快有人接）。\n- 这四条放在五年前，进口件几乎默认全占；\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455511.html)\n\n**2. ABB丨为什么选择AC500 V3系列高性能可编程逻辑控制器？**\n\n- 机器制造商和自动化团队面临着日益增长的需求：更多的数据、更高的速度、更严格的安全要求，以及在不增加复杂性的情况下集成运动和连接的需求。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455460.html)\n\n**3. 上海电气与ACWA共启全球能源合作新篇章**\n\n- 上海电气与ACWA共启全球能源合作新篇章\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198295.html)\n\n## 落地说\n\n**1. 全传科技丨MOSIONX滚珠螺杆 SFB螺帽，开启智能制造新章**\n\n- 在全球工业传动领域，台湾全球傳動科技股份有限公司自 1986 年创立以来，凭借卓越品质与持续创新，在机床、半导体、医疗、光伏、新能源等领域奠定坚实基础。\n- 面对 AI 技术迅猛发展及市场需求，全球傳動集团以战略眼光孵化全新高端品牌——MOSIONX，赋能智能制造，引领行业变革。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455512.html)\n\n**2. 宝信软件，再签两大智能工厂项目！**\n\n- 维科网智能制造12月4日消息，宝信软件近期与华友钴业深化战略合作，在浙江巴莫MOM项目顺利验收的基础上，成功签约广西时代汇能、浙江时代锂电一期两大智能工厂MOM项目，实现标杆方案在华友钴业跨生产基地复\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201900-8400-30715176.html)\n\n**3. 恩力动力×西门子，瞄准固态电池产业数字化！**\n\n- 2026年11月27日，北京恩力动力技术有限公司与西门子数字化工业软件（上海）有限公司在西门子南京工厂签署战略合作框架协议，双方核心管理及技术团队共同出席并见证签约。\n- 本次合作将固态电池前沿技术研发能\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201900-8400-30715006.html)\n\n## 政策风向\n\n**1. 总投资1.5亿！上海又一智造基地开工！**\n\n- 维科网智能制造12月3日消息，近日，上海安宇峰实业有限公司汽车开闭件智能制造基地项目开工仪式在佘北工业区产业社区举行。\n- 该项目总投资1.5亿元，总用地面积11563.84 平方米，规划打造集研发、生产\n\n*关键数字：「该项目总投资1.5亿元」*\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201900-8400-30715004.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-08T05:10:46.460Z*\n",
-      "source_urls": "[\"https://www.zhihu.com/question/1920708362489828723/answer/2113572808571740856\",\"https://www.gongkong.com/news/202612/455511.html\",\"https://www.gongkong.com/news/202612/455512.html\",\"https://www.gongkong.com/news/202612/455460.html\",\"https://www.ofweek.com/im/2026-12/ART-201900-8400-30715176.html\",\"https://www.ofweek.com/im/2026-12/ART-201900-8400-30715004.html\",\"https://www.ofweek.com/im/2026-12/ART-201900-8400-30715006.html\",\"https://www.gkzhan.com/news/detail/198295.html\"]",
-      "source_ids": "[1466,1483,1482,57,19,18,17,1572]",
-      "generator": "template-v2-manufacturing",
-      "score": 0,
-      "status": "published",
-      "created_at": "2026-12-08T05:10:46.460Z",
       "published_at": "2026-12-08T05:10:46.569Z",
       "relevance": "ok"
     },
@@ -23834,13 +24107,13 @@
     }
   ],
   "stats": {
-    "intel": 1417,
-    "articles": 455,
-    "prevIntel": 1405,
-    "prevArticles": 451,
-    "dbIntelOk": 1417,
-    "dbArticlesOk": 455,
+    "intel": 1436,
+    "articles": 458,
+    "prevIntel": 1417,
+    "prevArticles": 455,
+    "dbIntelOk": 1436,
+    "dbArticlesOk": 458,
     "trimmedIntel": 0
   },
-  "updated_at": "2026-12-08T05:10:46.742Z"
+  "updated_at": "2026-12-08T16:53:35.983Z"
 }
