@@ -2,6 +2,114 @@
   "version": 1,
   "intel": [
     {
+      "source": "media-jc35",
+      "ext_id": "96763",
+      "title": "《中小企业人工智能应用参考读本（2026年版）》印发（附解读）",
+      "url": "https://www.jc35.com/news/detail/96763.html",
+      "summary": "工业和信息化部近日印发《中小企业人工智能应用参考读本(2026年版)》，立足中小企业实际需求和实践基础，阐明人工智能应用价值，梳理中小企业应用人工智能的主要场景、实施路径和注意事项，为企业结合自身实际稳妥推",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-09T02:45:56.651Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-jc35",
+      "ext_id": "96764",
+      "title": "人形机器人商业化的两条路：工厂交付提速，服务场景成另一条验证线",
+      "url": "https://www.jc35.com/news/detail/96764.html",
+      "summary": "近日，在小鹏科技日上，IRON在没有人工遥控的情况下完成了中英文演讲和现场随机问答。何小鹏随后宣布，IRON将于2027年第一季度以导购身份进入小鹏门店实习，第二季度正式对外发布。把门店导购而非工厂产线作为人形机",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-09T02:45:56.651Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198361",
+      "title": "167天！中船镇柴焕新智能仓储，释放5422平方米",
+      "url": "https://www.gkzhan.com/news/detail/198361.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-09T02:45:44.376Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198332",
+      "title": "汽车与电池企业如何应对全球循环经济及材料合规挑战！",
+      "url": "https://www.gkzhan.com/news/detail/198332.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-09T02:45:44.376Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198339",
+      "title": "《上海市制造业中试平台 概念验证平台服务手册1.0版》发布",
+      "url": "https://www.gkzhan.com/news/detail/198339.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-09T02:45:44.376Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198345",
+      "title": "ASA造纸施胶剂自主供应加速，全球纸业化学品赛道格局重塑",
+      "url": "https://www.gkzhan.com/news/detail/198345.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-09T02:45:44.376Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198352",
+      "title": "五船命名，三船交付！恒力重工再创全球行业新纪录",
+      "url": "https://www.gkzhan.com/news/detail/198352.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-09T02:45:44.376Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2113941099622487888",
+      "title": "有没有哪位大佬科普一下什么是『具身智能』?怎么理解它? - 知乎",
+      "url": "https://www.zhihu.com/question/2019081690820157728/answer/2113941099622487888",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-09T02:44:35.084Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "zhihu-hot",
+      "ext_id": "2113639528821019280",
+      "title": "台积电、三星暂停部分中国大陆客户先进制程车规芯片项目，哪些车企受到的影响最大？买智能电车要等等吗？",
+      "url": "https://www.zhihu.com/question/2113639528821019280",
+      "summary": "多位汽车供应链人士告诉《晚点 Auto》，台积电、三星近期暂停了部分中国大陆客户的先进制程车规芯片项目。受影响的既有在研的新芯片，也有已经进入流片、封装或测试阶段的产品。 汽车自动驾驶芯片大多没有触及美国政府的管制红线。此前中国公司设计的智驾芯片、座舱芯片，哪怕用了 4 纳米、5 纳米先进制造工艺，满足一定条件也能经晶圆厂或封测厂核验交货。但随着美国商务部工业与安全局（BIS）11 月 19 日收紧芯片出口管制，中…",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-09T02:44:23.594Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
       "source": "media-gkzhan",
       "ext_id": "198323",
       "title": "港股上市仅五个月，珞石机器人再次启动A股辅导",
@@ -791,7 +899,7 @@
       "published_at": null,
       "fetched_at": "2026-12-07T15:41:48.582Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -803,7 +911,7 @@
       "published_at": null,
       "fetched_at": "2026-12-07T15:41:48.582Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "zhihu-search",
@@ -971,7 +1079,7 @@
       "published_at": null,
       "fetched_at": "2026-12-07T03:37:10.276Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -983,7 +1091,7 @@
       "published_at": null,
       "fetched_at": "2026-12-07T03:37:10.276Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -1043,7 +1151,7 @@
       "published_at": null,
       "fetched_at": "2026-12-07T03:36:29.337Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -5579,7 +5687,7 @@
       "published_at": null,
       "fetched_at": "2026-11-25T08:50:28.859Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -17236,6 +17344,66 @@
   ],
   "articles": [
     {
+      "slug": "20261209-99fc75",
+      "kind": "deep",
+      "title": "以塑致动 智速新程 | 易格斯智能工厂盛大开业，本地产能实现翻倍！",
+      "dek": "【落地说】",
+      "body_md": "> 栏目：落地说 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202611/455050.html)\n\n## 核心观点\n1. 以塑致动 智速新程 | 易格斯智能工厂盛大开业，本地产能实现翻倍！\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 相关案例（站内）\n- [智能制造时代,传统工厂如何实现数字化转型?](article-275.html)\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：以塑致动 智速新程 | 易格斯智能工厂盛大开业，本地产能实现翻倍！](https://www.gongkong.com/news/202611/455050.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202611/455050.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-09T02:45:59.396Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202611/455050.html\"]",
+      "source_ids": "[465]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-09T02:45:59.394Z",
+      "published_at": "2026-12-09T02:45:59.542Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261209-f81d52",
+      "kind": "deep",
+      "title": "167天！中船镇柴焕新智能仓储，释放5422平方米",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：智能制造网 · 智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/198361.html)\n\n## 核心观点\n1. 167天！中船镇柴焕新智能仓储，释放5422平方米\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：167天！中船镇柴焕新智能仓储，释放5422平方米](https://www.gkzhan.com/news/detail/198361.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/198361.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-09T02:45:59.393Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/198361.html\"]",
+      "source_ids": "[1601]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-09T02:45:59.392Z",
+      "published_at": "2026-12-09T02:45:59.542Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261209-d98dd2",
+      "kind": "deep",
+      "title": "《中小企业人工智能应用参考读本（2026年版）》印发（附解读）",
+      "dek": "【落地说】工业和信息化部近日印发《中小企业人工智能应用参考读本(2026年版)》，立足中小企业实际需求和实践基础，阐明人工智能应用价值，梳理中小企业应用人工智能的主要场景",
+      "body_md": "> 栏目：落地说 ｜ 来源：机床商务网 · 机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96763.html)\n\n## 核心观点\n1. 工业和信息化部近日印发《中小企业人工智能应用参考读本(2026年版)》，立足中小企业实际需求和实践基础，阐明人工智能应用价值，梳理中小企业应用人工智能的主要场景、实施路径和注意事项，为企业结合自身实际稳妥推\n\n## 内容概要\n工业和信息化部近日印发《中小企业人工智能应用参考读本(2026年版)》，立足中小企业实际需求和实践基础，阐明人工智能应用价值，梳理中小企业应用人工智能的主要场景、实施路径和注意事项，为企业结合自身实际稳妥推\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 相关案例（站内）\n- [2026年了,AI智能体在制造业到底有没有真正落地?](article-335.html)\n- [关于2026年度智能制造系统解决方案“揭榜挂帅”项目的公示](article-310.html)\n- [国务院办公厅发文：减缓人工智能应用就业替代影响](article-305.html)\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：《中小企业人工智能应用参考读本（2026年版）》印发（附解读）](https://www.jc35.com/news/detail/96763.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96763.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-09T02:45:59.390Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96763.html\"]",
+      "source_ids": "[1607]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-09T02:45:59.385Z",
+      "published_at": "2026-12-09T02:45:59.542Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261209",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-09：技术前沿、产业观察、展会动态等 8 条动态",
+      "dek": "过去 48 小时 8 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 技术前沿\n\n**1. 有没有哪位大佬科普一下什么是『具身智能』?怎么理解它?**\n\n- 有没有哪位大佬科普一下什么是『具身智能』?怎么理解它?\n\n*来源：知乎* ｜ [🔗 原文](https://www.zhihu.com/question/2019081690820157728/answer/2113941099622487888)\n\n**2. 机器人芯片浪潮：国产替代不是单颗 “大脑” 的竞赛**\n\n- 机器人正在成为半导体行业新的需求增长点。\n- 先看两个细节：官方定价29.9万元的宇树H2，基础算力是Inteli5/i7，高算力模组可选配英伟达Thor；\n\n*关键数字：「官方定价29.9万元」*\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198225.html)\n\n## 产业观察\n\n**1. 台积电、三星暂停部分中国大陆客户先进制程车规芯片项目，哪些车企受到的影响最大？买智能电车要等等吗？**\n\n- 多位汽车供应链人士告诉《晚点 Auto》，台积电、三星近期暂停了部分中国大陆客户的先进制程车规芯片项目。\n- 此前中国公司设计的智驾芯片、座舱芯片，哪怕用了 4 纳米、5 纳米先进制造工艺，满足一定条件也能经晶圆厂或封测厂核验交货。\n\n*来源：知乎热榜* ｜ [🔗 原文](https://www.zhihu.com/question/2113639528821019280)\n\n**2. 罗克韦尔自动化：以链动全局视角，助力OEM企业从产品出海走向能力出海**\n\n- 结合二十余年行业观察与业务实践，梁琦从出海竞争格局、合规要求升级、工业AI技术发展等维度，分析了当前装备制造企业出海的机遇与挑战，也进一步分享了罗克韦尔自动化围绕企业出海与产业升级的布局逻辑。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455505.html)\n\n**3. 向物理AI跃迁，纳芯微能否突破新的体系边界？**\n\n- 芯片构成了工业自动化设备运行的底层基础，这些是行业容易忽视的基底。\n- 而相比过去强调数字世界与现实世界之间的连接，我们在纳芯微2026年度媒体沟通会上，看到了纳芯微作为国产模拟芯片龙头所提出的新的定位--“物理AI时代的芯片筑基者，为“数字世界”与“现实世界”的连接提供芯片级解决方案”，这次定位更加突出AI与物理世界的交互，也将感知、控制、驱动、供电等能力纳入同一套战略框架。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455510.html)\n\n## 展会动态\n\n**1. ABB AbilityTM Automation Builder 2.9.1版本工程软件**\n\n- Automation Builder 2.9.1版本是ABB于2026年发布的一款全新的工程软件，它为PLC、安全、驱动、运动和控制面板提供了一个统一自动化平台，为整个自动化项目提供了一个工程环境。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455459.html)\n\n**2. 《上海市制造业中试平台 概念验证平台服务手册1.0版》发布**\n\n- 《上海市制造业中试平台 概念验证平台服务手册1.0版》发布\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198339.html)\n\n## 落地说\n\n**1. 均普智能携手西门子开启具身智能工业部署方案全球化产线验证**\n\n- 近日，由均普智能、智元创新和西门子三方联合开展的工业场景概念验证项目，在西门子德国安贝格工厂成功进行验收。\n- 西门子安贝格是全球标杆级工业4.0灯塔工厂，也是集研发与生产一体的数字化示范基地。\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198218.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-09T02:45:59.359Z*\n",
+      "source_urls": "[\"https://www.zhihu.com/question/2019081690820157728/answer/2113941099622487888\",\"https://www.zhihu.com/question/2113639528821019280\",\"https://www.gongkong.com/news/202612/455459.html\",\"https://www.gongkong.com/news/202612/455505.html\",\"https://www.gongkong.com/news/202612/455510.html\",\"https://www.gkzhan.com/news/detail/198339.html\",\"https://www.gkzhan.com/news/detail/198225.html\",\"https://www.gkzhan.com/news/detail/198218.html\"]",
+      "source_ids": "[1499,1449,87,67,66,1588,82,81]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-09T02:45:59.359Z",
+      "published_at": "2026-12-09T02:45:59.542Z",
+      "relevance": "ok"
+    },
+    {
       "slug": "20261208-990eb9",
       "kind": "deep",
       "title": "安徽省首批制造业中试平台，开始申报",
@@ -24107,13 +24275,13 @@
     }
   ],
   "stats": {
-    "intel": 1436,
-    "articles": 458,
-    "prevIntel": 1417,
-    "prevArticles": 455,
-    "dbIntelOk": 1436,
-    "dbArticlesOk": 458,
+    "intel": 1445,
+    "articles": 462,
+    "prevIntel": 1436,
+    "prevArticles": 458,
+    "dbIntelOk": 1445,
+    "dbArticlesOk": 462,
     "trimmedIntel": 0
   },
-  "updated_at": "2026-12-08T16:53:35.983Z"
+  "updated_at": "2026-12-09T02:45:59.715Z"
 }
