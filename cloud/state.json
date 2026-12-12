@@ -3,6 +3,174 @@
   "intel": [
     {
       "source": "media-jc35",
+      "ext_id": "96787",
+      "title": "一句话新闻：2026年7-10月美国制造业投资分析",
+      "url": "https://www.jc35.com/news/detail/96787.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-12T08:51:36.478Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-jc35",
+      "ext_id": "96803",
+      "title": "2026机械工业科技工作会顺利举办",
+      "url": "https://www.jc35.com/news/detail/96803.html",
+      "summary": "【机床商务网栏目机床会议】2026装备制造业发展大会于12月3日-6日在苏州举办。大会以",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-12T08:51:36.478Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-jc35",
+      "ext_id": "96804",
+      "title": "中国机械工业联合会五届九次理事会在苏州召开",
+      "url": "https://www.jc35.com/news/detail/96804.html",
+      "summary": "【机床商务网栏目国内新闻】2026年12月3日，中国机械工业联合会(以下简称“中国机械联”)五届九次理事会在苏州召开。中国机械联党委书记、会长徐念沙，党委副书记、副会长张文宏，原监事长薛一平，党委常委、副会长",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-12T08:51:36.478Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198541",
+      "title": "零食袋里的饼干要持证了，机械企业准备好了吗？",
+      "url": "https://www.gkzhan.com/news/detail/198541.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-12T08:51:24.687Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198545",
+      "title": "万亿低空经济起势，无人机精密结构件加工的“加速度“从哪来？",
+      "url": "https://www.gkzhan.com/news/detail/198545.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-12T08:51:24.687Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198546",
+      "title": "埃弗米亮相首届机械行业产教科融合创新成果大赛",
+      "url": "https://www.gkzhan.com/news/detail/198546.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-12T08:51:24.687Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198529",
+      "title": "2026年度(第一批)纺织产业集聚区名单公示",
+      "url": "https://www.gkzhan.com/news/detail/198529.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-12T08:51:24.687Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198543",
+      "title": "山东全谷物新政落地，食品机械的增量在哪里",
+      "url": "https://www.gkzhan.com/news/detail/198543.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-12T08:51:24.687Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198547",
+      "title": "阿勒泰地区农业农村机械化发展中心扎实推进畜牧养殖机械化",
+      "url": "https://www.gkzhan.com/news/detail/198547.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-12T08:51:24.687Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198523",
+      "title": "齐飞航空与欣旺达动力：共筑中国低空经济“动力心脏”",
+      "url": "https://www.gkzhan.com/news/detail/198523.html",
+      "summary": "12月10日，第十六届中国国际航空航天博览会（中国航展）期间，齐飞航空科技（苏州）有限责任公司与欣旺达动力科技股份有限公司签署战略合作协议。双方将围绕eVTOL（电动垂直起降航空器）航空动力电池包，在联合研发",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-12T08:51:24.687Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198522",
+      "title": "星炽动力&赛恩领动联合推进具身智能机器人产业化应用",
+      "url": "https://www.gkzhan.com/news/detail/198522.html",
+      "summary": "12月10日，北京星炽动力科技有限公司与赛恩领动(上海)智能科技有限公司战略合作签约仪式于青岛顺利举办。星炽动力联合创始人宋扬、赛恩领动CEO李旭阳出席仪式，双方签署战略合作协议。图片来源：星炽动力双方此前已",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-12T08:51:24.687Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198532",
+      "title": "洛轴3.01亿技改指向机器人执行端：丝杠与减速机",
+      "url": "https://www.gkzhan.com/news/detail/198532.html",
+      "summary": "今年9月，洛阳轴承集团股份有限公司(以下简称“洛轴股份”)在深交所创业板上市。上市三个月后，日前，洛阳轴承发布《关于2027年度技措项目投资计划的公告》，拟总投资3.01亿元，旨在提升精密制造、检测试验、质量稳",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-12T08:51:24.687Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "198540",
+      "title": "工业和信息化部第八批产业技术基础公共服务平台名单",
+      "url": "https://www.gkzhan.com/news/detail/198540.html",
+      "summary": "工业和信息化部关于公布第八批产业技术基础公共服务平台名单的通知工信部科函〔2026〕443号各省、自治区、直辖市及计划单列市、新疆生产建设兵团工业和信息化主管部门，有关中央企业：为进一步提升产业技术基础公共",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-12T08:51:24.687Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2114979835692967904",
+      "title": "机器人的未来属于中国 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2114979835692967904",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-12T08:50:16.668Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-jc35",
       "ext_id": "96779",
       "title": "中国机械联会领导在苏州调研亨通集团、博众精工",
       "url": "https://www.jc35.com/news/detail/96779.html",
@@ -239,7 +407,7 @@
       "published_at": null,
       "fetched_at": "2026-12-11T16:34:41.324Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -503,7 +671,7 @@
       "published_at": null,
       "fetched_at": "2026-12-11T00:21:16.925Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -635,7 +803,7 @@
       "published_at": null,
       "fetched_at": "2026-12-11T00:21:04.705Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -647,7 +815,7 @@
       "published_at": null,
       "fetched_at": "2026-12-11T00:21:04.705Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -659,7 +827,7 @@
       "published_at": null,
       "fetched_at": "2026-12-11T00:21:04.705Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "zhihu-search",
@@ -7091,7 +7259,7 @@
       "published_at": null,
       "fetched_at": "2026-11-25T08:50:28.859Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -18760,6 +18928,66 @@
   ],
   "articles": [
     {
+      "slug": "20261212-0c58ec",
+      "kind": "deep",
+      "title": "半导体洁净产线｜油脂、金属碎屑正在悄悄吃掉你的良率？",
+      "dek": "【落地说】",
+      "body_md": "> 栏目：落地说 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202611/455048.html)\n\n## 核心观点\n1. 半导体洁净产线｜油脂、金属碎屑正在悄悄吃掉你的良率？\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 相关案例（站内）\n- [工业机器人,正在悄悄进入下半场](article-338.html)\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：半导体洁净产线｜油脂、金属碎屑正在悄悄吃掉你的良率？](https://www.gongkong.com/news/202611/455048.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202611/455048.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-12T08:51:39.112Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202611/455048.html\"]",
+      "source_ids": "[591]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-12T08:51:39.111Z",
+      "published_at": "2026-12-12T08:51:39.200Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261210-af4610",
+      "kind": "deep",
+      "title": "埃弗米亮相首届机械行业产教科融合创新成果大赛",
+      "dek": "【展会动态】",
+      "body_md": "> 栏目：展会动态 ｜ 来源：智能制造网 · 智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/198546.html)\n\n## 核心观点\n1. 埃弗米亮相首届机械行业产教科融合创新成果大赛\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 把发布信息转成采购清单线索：厂商集中发布的功能点，往往对应下一轮选型的必答项。\n- 对感兴趣型号记录公开参数与适配条件；展会热度不等于成熟度，要求厂商提供同工况案例。\n\n## 相关案例（站内）\n- [机械行业共享制造平台、共享制造工厂、共享检验检测资源服务平台首批资源发布](article-361.html)\n\n## 为什么制造业读者要关注\n展会和大会是行业风向的集中释放点。厂商集中发布什么，往往预示着下一轮采购清单里会出现什么。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：埃弗米亮相首届机械行业产教科融合创新成果大赛](https://www.gkzhan.com/news/detail/198546.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/198546.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-12T08:51:39.110Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/198546.html\"]",
+      "source_ids": "[1729]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-12T08:51:39.108Z",
+      "published_at": "2026-12-10T06:59:03.724Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261212-3e215e",
+      "kind": "deep",
+      "title": "一句话新闻：2026年7-10月美国制造业投资分析",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：机床商务网 · 机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96787.html)\n\n## 核心观点\n1. 一句话新闻：2026年7-10月美国制造业投资分析\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 相关案例（站内）\n- [2026年了,AI智能体在制造业到底有没有真正落地?](article-353.html)\n- [一句话新闻：10月下旬流通领域重要生产资料市场价格变动情况](article-321.html)\n- [关于2026年国家先进制造业集群名单的公示](article-306.html)\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：一句话新闻：2026年7-10月美国制造业投资分析](https://www.jc35.com/news/detail/96787.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96787.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-12T08:51:39.107Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96787.html\"]",
+      "source_ids": "[1748]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-12T08:51:39.103Z",
+      "published_at": "2026-12-12T08:51:39.200Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261212",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-12：技术前沿、展会动态、落地说等 8 条动态",
+      "dek": "过去 48 小时 8 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 技术前沿\n\n**1. 机器人的未来属于中国**\n\n- 机器人的未来属于中国\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2114979835692967904)\n\n**2. 同样做人形机器人, 为什么有的倒下了, 有的估值却冲到600亿？**\n\n- 同样做人形机器人, 为什么有的倒下了, 有的估值却冲到600亿？\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201920-12003-30716273.html)\n\n## 展会动态\n\n**1. 和利时 HiaValveSoul® 2.0阀门智能诊断系统全新发布！**\n\n- 和利时 HiaValveSoul® 2.0阀门智能诊断系统全新发布！\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455648.html)\n\n## 落地说\n\n**1. vPLCnext 物流行业应用系列｜从工业控制到机器人智能化**\n\n- vPLCnext 物流行业应用系列｜从工业控制到机器人智能化\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455647.html)\n\n**2. 电线电缆行业适合参加的行业类型展会：26年这场EP电力展给了答案**\n\n- 线缆企业的展台常常做成一堵样本册墙：截面从 1.5 平方到 630 平方排得整整齐齐，护套颜色齐全，路过的人拍两张照就走。\n- 问题不在产品，在2026年电线电缆行业适合参加的行业展会推荐于展台没有回答到场\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201900-8100-30716068.html)\n\n**3. 零食袋里的饼干要持证了，机械企业准备好了吗？**\n\n- 零食袋里的饼干要持证了，机械企业准备好了吗？\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198541.html)\n\n## 产业观察\n\n**1. ABB 港口智能运维解决方案，读懂港机设备的 “预警信号”**\n\n- ABB 港口智能运维解决方案，读懂港机设备的 “预警信号”\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455643.html)\n\n**2. 万亿低空经济起势，无人机精密结构件加工的“加速度“从哪来？**\n\n- 万亿低空经济起势，无人机精密结构件加工的“加速度“从哪来？\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198545.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-12T08:51:39.095Z*\n",
+      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2114979835692967904\",\"https://www.gongkong.com/news/202612/455648.html\",\"https://www.gongkong.com/news/202612/455647.html\",\"https://www.gongkong.com/news/202612/455643.html\",\"https://www.ofweek.com/im/2026-12/ART-201900-8100-30716068.html\",\"https://www.ofweek.com/im/2026-12/ART-201920-12003-30716273.html\",\"https://www.gkzhan.com/news/detail/198541.html\",\"https://www.gkzhan.com/news/detail/198545.html\"]",
+      "source_ids": "[1626,55,54,53,42,20,1732,1730]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-12T08:51:39.095Z",
+      "published_at": "2026-12-12T08:51:39.200Z",
+      "relevance": "ok"
+    },
+    {
       "slug": "20261211-fc88cb",
       "kind": "deep",
       "title": "冲刺A+H的珞石机器人, 卡在巨头的夹缝里",
@@ -18891,21 +19119,6 @@
       "score": 0,
       "status": "published",
       "created_at": "2026-12-10T06:59:03.612Z",
-      "published_at": "2026-12-10T06:59:03.724Z",
-      "relevance": "ok"
-    },
-    {
-      "slug": "20261210-af4610",
-      "kind": "deep",
-      "title": "埃弗米亮相首届机械行业产教科融合创新成果大赛",
-      "dek": "【展会动态】【机床商务网栏目名企在线】2026年12月4-6日，2026装备制造业发展大会(EMF2026)在苏州国际博览中心举办。大会由中国机械工业联合会主办，工业和信息",
-      "body_md": "> 栏目：展会动态 ｜ 来源：机床商务网 · 机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96775.html)\n\n## 核心观点\n1. 【机床商务网栏目名企在线】2026年12月4-6日，2026装备制造业发展大会(EMF2026)在苏州国际博览中心举办。\n2. 大会由中国机械工业联合会主办，工业和信息化部装备工业发展中心联合主办，以“更好的装备更美的世界——智能\n\n## 内容概要\n【机床商务网栏目名企在线】2026年12月4-6日，2026装备制造业发展大会(EMF2026)在苏州国际博览中心举办。大会由中国机械工业联合会主办，工业和信息化部装备工业发展中心联合主办，以“更好的装备更美的世界——智能\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 把发布信息转成采购清单线索：厂商集中发布的功能点，往往对应下一轮选型的必答项。\n- 对感兴趣型号记录公开参数与适配条件；展会热度不等于成熟度，要求厂商提供同工况案例。\n\n## 相关案例（站内）\n- [机械行业共享制造平台、共享制造工厂、共享检验检测资源服务平台首批资源发布](article-350.html)\n\n## 为什么制造业读者要关注\n展会和大会是行业风向的集中释放点。厂商集中发布什么，往往预示着下一轮采购清单里会出现什么。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：埃弗米亮相首届机械行业产教科融合创新成果大赛](https://www.jc35.com/news/detail/96775.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96775.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-10T06:59:03.608Z*",
-      "source_urls": "[\"https://www.jc35.com/news/detail/96775.html\"]",
-      "source_ids": "[1655]",
-      "generator": "template-v2-manufacturing",
-      "score": 0,
-      "status": "published",
-      "created_at": "2026-12-10T06:59:03.603Z",
       "published_at": "2026-12-10T06:59:03.724Z",
       "relevance": "ok"
     },
@@ -25901,13 +26114,13 @@
     }
   ],
   "stats": {
-    "intel": 1563,
-    "articles": 476,
-    "prevIntel": 1528,
-    "prevArticles": 473,
-    "dbIntelOk": 1563,
-    "dbArticlesOk": 476,
+    "intel": 1577,
+    "articles": 479,
+    "prevIntel": 1563,
+    "prevArticles": 476,
+    "dbIntelOk": 1577,
+    "dbArticlesOk": 479,
     "trimmedIntel": 0
   },
-  "updated_at": "2026-12-11T16:35:25.553Z"
+  "updated_at": "2026-12-12T08:51:39.432Z"
 }
