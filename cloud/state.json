@@ -2,6 +2,42 @@
   "version": 1,
   "intel": [
     {
+      "source": "media-gkzhan",
+      "ext_id": "198552",
+      "title": "奥普光电拟投资7亿元建设高端装备智能制造园区项目",
+      "url": "https://www.gkzhan.com/news/detail/198552.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-13T16:12:22.329Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2115412956615807825",
+      "title": "中国人工智能产业观察周报 #003|从试点到排班 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2115412956615807825",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-13T16:11:20.240Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2115140998548543420",
+      "title": "三份大样本打脸:仅约 10% 工厂把 AI 跑上产线,FDA 已发首封警告信 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2115140998548543420",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-13T16:11:15.832Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
       "source": "zhihu-search",
       "ext_id": "2115360697983025569",
       "title": "安费诺、宝马如何用虚拟样本训练工业质检AI? - 知乎",
@@ -311,7 +347,7 @@
       "published_at": null,
       "fetched_at": "2026-12-11T16:35:11.546Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -335,7 +371,7 @@
       "published_at": null,
       "fetched_at": "2026-12-11T16:35:11.546Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -515,7 +551,7 @@
       "published_at": null,
       "fetched_at": "2026-12-11T16:32:30.457Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -527,7 +563,7 @@
       "published_at": null,
       "fetched_at": "2026-12-11T16:32:30.457Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -539,7 +575,7 @@
       "published_at": null,
       "fetched_at": "2026-12-11T16:32:30.457Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -4499,7 +4535,7 @@
       "published_at": null,
       "fetched_at": "2026-12-01T07:02:22.273Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -6179,7 +6215,7 @@
       "published_at": null,
       "fetched_at": "2026-11-27T05:09:00.404Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -7247,7 +7283,7 @@
       "published_at": null,
       "fetched_at": "2026-11-25T08:50:28.859Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -18940,6 +18976,66 @@
   ],
   "articles": [
     {
+      "slug": "20261213-e2afe0",
+      "kind": "deep",
+      "title": "中国机械联领导出席2026增材制造大会",
+      "dek": "【展会动态】11月26日，2026增材制造大会在四川泸州开幕。本届大会以“增材启新智造未来”为主题，由工业和信息化部装备工业发展中心、四川省经济和信息化厅、泸州市人民政府共",
+      "body_md": "> 栏目：展会动态 ｜ 来源：机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96706.html)\n\n## 核心观点\n1. 11月26日，2026增材制造大会在四川泸州开幕。\n2. 本届大会以“增材启新智造未来”为主题，由工业和信息化部装备工业发展中心、四川省经济和信息化厅、泸州市人民政府共同主办。\n3. 大会汇聚政府部门、行业组织、高校科研院所\n\n## 内容概要\n11月26日，2026增材制造大会在四川泸州开幕。本届大会以“增材启新智造未来”为主题，由工业和信息化部装备工业发展中心、四川省经济和信息化厅、泸州市人民政府共同主办。大会汇聚政府部门、行业组织、高校科研院所\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 把发布信息转成采购清单线索：厂商集中发布的功能点，往往对应下一轮选型的必答项。\n- 对感兴趣型号记录公开参数与适配条件；展会热度不等于成熟度，要求厂商提供同工况案例。\n\n## 相关案例（站内）\n- [获国家级认可｜纵苇科技入选工信部2026年度智能制造“揭榜挂帅”项目](article-484.html)\n- [智能制造日报 | 2026-11-02：产业观察、落地说等 6 条动态](article-373.html)\n- [2026年了,AI智能体在制造业到底有没有真正落地?](article-360.html)\n\n## 为什么制造业读者要关注\n展会和大会是行业风向的集中释放点。厂商集中发布什么，往往预示着下一轮采购清单里会出现什么。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：中国机械联领导出席2026增材制造大会](https://www.jc35.com/news/detail/96706.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96706.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-13T16:12:37.270Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96706.html\"]",
+      "source_ids": "[375]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-13T16:12:37.269Z",
+      "published_at": "2026-12-13T16:12:37.326Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261213-a17cca",
+      "kind": "deep",
+      "title": "智能补能合作！华为乾崑联手宁德时代巧克力换电",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/197816.html)\n\n## 核心观点\n1. 智能补能合作！华为乾崑联手宁德时代巧克力换电\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：智能补能合作！华为乾崑联手宁德时代巧克力换电](https://www.gkzhan.com/news/detail/197816.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/197816.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-13T16:12:37.268Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/197816.html\"]",
+      "source_ids": "[515]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-13T16:12:37.266Z",
+      "published_at": "2026-12-13T16:12:37.326Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261213-b0f1f4",
+      "kind": "deep",
+      "title": "获国家级认可｜纵苇科技入选工信部2026年度智能制造“揭榜挂帅”项目",
+      "dek": "【政策风向】",
+      "body_md": "> 栏目：政策风向 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202611/455039.html)\n\n## 核心观点\n1. 获国家级认可｜纵苇科技入选工信部2026年度智能制造“揭榜挂帅”项目\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 对照申报条件逐条自查：政策条目里「支持对象」「支持方式」「申报门槛」三段通常就是资格线，缺一项就不必投入准备成本。\n- 把资金/补贴条款换算成自己项目的投资回收期改善幅度，再决定值不值得走流程。\n\n## 相关案例（站内）\n- [关于2026年度智能制造系统解决方案“揭榜挂帅”项目的公示](article-335.html)\n- [智能制造日报 | 2026-11-02：产业观察、落地说等 6 条动态](article-373.html)\n- [2026年了,AI智能体在制造业到底有没有真正落地?](article-360.html)\n\n## 为什么制造业读者要关注\n政策类信息往往决定未来 3—5 年的资金流向和改造优先级。对制造企业而言，早一步读懂导向，就早一步在项目立项和预算申报上占位。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：获国家级认可｜纵苇科技入选工信部2026年度智能制造“揭榜挂帅”项目](https://www.gongkong.com/news/202611/455039.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202611/455039.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-13T16:12:37.265Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202611/455039.html\"]",
+      "source_ids": "[604]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-13T16:12:37.262Z",
+      "published_at": "2026-12-13T16:12:37.326Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261213",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-13：政策风向、落地说、产业观察等 8 条动态",
+      "dek": "过去 48 小时 8 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 政策风向\n\n**1. 中国人工智能产业观察周报 #003|从试点到排班**\n\n- 中国人工智能产业观察周报 #003|从试点到排班\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2115412956615807825)\n\n**2. 工信部组织开展工业互联网平台培育培优工作**\n\n- 工信部组织开展工业互联网平台培育培优工作\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198502.html)\n\n## 落地说\n\n**1. 三份大样本打脸:仅约 10% 工厂把 AI 跑上产线,FDA 已发首封警告信**\n\n- 三份大样本打脸:仅约 10% 工厂把 AI 跑上产线,FDA 已发首封警告信\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2115140998548543420)\n\n**2. 1.5亿元！智谱独揽天津Token工厂订单**\n\n- 12月10日消息，800万元的差价，终究是没能帮北京华夏易联拿到天津那座词元工厂。\n- 在12月8日挂出的中标候选人公示里，北京华夏易联报价14160万元，是三家里面最低的，排第三，最终拿下综合评审第一的是北京智谱华章，\n\n*关键数字：「（见原文）800万元」、「北京华夏易联报价14160万元」*\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198464.html)\n\n## 产业观察\n\n**1. 宏集CORVINA工业物联网云平台**\n\n- 宏集CORVINA工业物联网云平台\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455685.html)\n\n**2. 宏集Berghof DC-Pi 工业AI显示控制器**\n\n- 宏集Berghof DC-Pi 工业AI显示控制器\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455682.html)\n\n**3. 奥普光电拟投资7亿元建设高端装备智能制造园区项目**\n\n- 奥普光电拟投资7亿元建设高端装备智能制造园区项目\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198552.html)\n\n## 技术前沿\n\n**1. 全阵容登陆德国VISION 2026！海康机器人以视觉创新连接全球智造**\n\n- 全阵容登陆德国VISION 2026！海康机器人以视觉创新连接全球智造\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455678.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-13T16:12:37.256Z*\n",
+      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2115412956615807825\",\"https://zhuanlan.zhihu.com/p/2115140998548543420\",\"https://www.gongkong.com/news/202612/455685.html\",\"https://www.gongkong.com/news/202612/455682.html\",\"https://www.gongkong.com/news/202612/455678.html\",\"https://www.gkzhan.com/news/detail/198552.html\",\"https://www.gkzhan.com/news/detail/198464.html\",\"https://www.gkzhan.com/news/detail/198502.html\"]",
+      "source_ids": "[1619,1601,45,44,43,1744,28,26]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-13T16:12:37.256Z",
+      "published_at": "2026-12-13T01:19:32.516Z",
+      "relevance": "ok"
+    },
+    {
       "slug": "20261213-e253b0",
       "kind": "deep",
       "title": "豪赌人形机器人！马斯克悄悄买下德国百年机床老厂",
@@ -18981,21 +19077,6 @@
       "score": 0,
       "status": "published",
       "created_at": "2026-12-13T01:19:32.393Z",
-      "published_at": "2026-12-13T01:19:32.516Z",
-      "relevance": "ok"
-    },
-    {
-      "slug": "manufacturing-daily-20261213",
-      "kind": "daily",
-      "title": "智能制造日报 | 2026-12-13：技术前沿、产业观察、落地说等 8 条动态",
-      "dek": "过去 48 小时 8 条智能制造相关动态",
-      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 技术前沿\n\n**1. 安费诺、宝马如何用虚拟样本训练工业质检AI?**\n\n- 安费诺、宝马如何用虚拟样本训练工业质检AI?\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2115360697983025569)\n\n**2. 宏集mightyZAP 12Df 微型线性伺服执行器**\n\n- 宏集 mightyZAP 12Df 是微型线性伺服执行器，集成电机、减速机构、驱动与位置传感器，可把旋转运动转为精准直线运动，适配机器人末端、仿生机构等精密自动化场景。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455688.html)\n\n## 产业观察\n\n**1. 面向高压冲洗环境！IEI推出SWBOX-ASL不锈钢IP69K无风扇嵌入式计算机**\n\n- 整机IP69K防护、SUS304不锈钢机身、丰富M12工业接口，为食品加工、制药及化工等严苛工业环境提供可靠的嵌入式计算平台。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455689.html)\n\n**2. 图尔克 新品速递 | 单向检测的电感式单双张传感器**\n\n- 图尔克 新品速递 | 单向检测的电感式单双张传感器\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455686.html)\n\n**3. 王兴兴看好太空算力，但规模商用还隔着四道坎**\n\n- 12月10日，在杭州举办的国际人工智能开放创新会议上，宇树科技创始人、董事长兼首席执行官王兴兴表示，个人非常看好太空算力。\n- 在他看来，太空算力解决的问题不只是“算力”本身，最大的意义在于“能让人类文明真正变\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198466.html)\n\n## 落地说\n\n**1. 海外等两年、中国三周交货：变压器订单排到2027年**\n\n- “变压器”这个长期处于制造业边缘的传统电力设备，2026年却成了全球贸易清单上跑得最快的工业品之一！\n- 中国电力企业联合会秘书长郝英杰给出的判断是：我国已构建起垂直整合、高效协同的变压器产业集群，产能约占全球\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198505.html)\n\n**2. 工信部组织开展“智赋万企”人工智能赋能中小企业全国行活动**\n\n- 日前，工业和信息化部印发通知，组织开展“智赋万企”人工智能赋能中小企业全国行活动。\n- 开展企业需求诊断、促进服务供需适配、深化应用场景指引、开展人才技能培训、加强高质量数据供给、培育人工智能企业等六项内容\n\n*来源：机床商务网* ｜ [🔗 原文](https://www.jc35.com/news/detail/96792.html)\n\n## 政策风向\n\n**1. 我国标准物质总量突破2万项 计量基础支撑能力持续跃升**\n\n- 标准物质是开展化学分析、生物检测、食品安全等检测活动必不可少的“标尺”与“砝码”。\n- 2026年前10个月，我国共批准发布国家标准物质1028项，累计批准发布国家标准物质突破2万项，国际计量互认能力稳居国际第一梯队\n\n*关键数字：「国共批准发布国家标准物质1028项」、「批准发布国家标准物质突破2万」*\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198455.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-13T01:19:32.378Z*\n",
-      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2115360697983025569\",\"https://www.gongkong.com/news/202612/455689.html\",\"https://www.gongkong.com/news/202612/455688.html\",\"https://www.gongkong.com/news/202612/455686.html\",\"https://www.gkzhan.com/news/detail/198505.html\",\"https://www.gkzhan.com/news/detail/198455.html\",\"https://www.gkzhan.com/news/detail/198466.html\",\"https://www.jc35.com/news/detail/96792.html\"]",
-      "source_ids": "[1618,47,46,45,30,29,28,19]",
-      "generator": "template-v2-manufacturing",
-      "score": 0,
-      "status": "published",
-      "created_at": "2026-12-13T01:19:32.378Z",
       "published_at": "2026-12-13T01:19:32.516Z",
       "relevance": "ok"
     },
@@ -26186,13 +26267,13 @@
     }
   ],
   "stats": {
-    "intel": 1578,
-    "articles": 483,
-    "prevIntel": 1577,
-    "prevArticles": 479,
-    "dbIntelOk": 1578,
-    "dbArticlesOk": 483,
+    "intel": 1581,
+    "articles": 486,
+    "prevIntel": 1578,
+    "prevArticles": 483,
+    "dbIntelOk": 1581,
+    "dbArticlesOk": 486,
     "trimmedIntel": 0
   },
-  "updated_at": "2026-12-13T01:19:32.709Z"
+  "updated_at": "2026-12-13T16:12:37.570Z"
 }
