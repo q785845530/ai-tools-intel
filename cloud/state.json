@@ -2,6 +2,30 @@
   "version": 1,
   "intel": [
     {
+      "source": "media-gongkong",
+      "ext_id": "455893",
+      "title": "AI PLC新品尝鲜 | 零点DE系列现货开售！抢先体验新一代通用工业AI控制平台",
+      "url": "https://www.gongkong.com/news/202612/455893.html",
+      "summary": "PLC管控制、边缘盒子管AI，两边通过通讯进行数据交互。DE系列AI PLC实现把推理收进控制器本体，推理结果PLC程序直接获取。",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-17T16:42:01.031Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2117005105010692397",
+      "title": "2026火山杯Agent创新大赛收官,111家企业探索AI业务落地 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2117005105010692397",
+      "summary": "",
+      "points": 1,
+      "published_at": null,
+      "fetched_at": "2026-12-17T16:41:32.864Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
       "source": "media-jc35",
       "ext_id": "96861",
       "title": "八秩积淀 科创答卷 | 《上海机床厂科技创新成果手册》正式发布",
@@ -839,7 +863,7 @@
       "published_at": null,
       "fetched_at": "2026-12-16T12:33:09.067Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-ofweek-im",
@@ -1187,7 +1211,7 @@
       "published_at": null,
       "fetched_at": "2026-12-16T00:32:02.305Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -1199,7 +1223,7 @@
       "published_at": null,
       "fetched_at": "2026-12-16T00:32:02.305Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -1211,7 +1235,7 @@
       "published_at": null,
       "fetched_at": "2026-12-16T00:32:02.305Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-ofweek-im",
@@ -1439,7 +1463,7 @@
       "published_at": null,
       "fetched_at": "2026-12-16T00:31:26.513Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -1451,7 +1475,7 @@
       "published_at": null,
       "fetched_at": "2026-12-16T00:31:26.513Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "hn",
@@ -6851,7 +6875,7 @@
       "published_at": null,
       "fetched_at": "2026-12-01T07:02:22.273Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -8027,7 +8051,7 @@
       "published_at": null,
       "fetched_at": "2026-11-28T08:02:52.275Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -9587,7 +9611,7 @@
       "published_at": null,
       "fetched_at": "2026-11-25T08:50:28.859Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -21316,6 +21340,66 @@
   ],
   "articles": [
     {
+      "slug": "20261217-43e3f6",
+      "kind": "deep",
+      "title": "国家数据局综合司关于向社会公开征求《关于完善数据规则 赋能人工智能创新发展的若干意见》(公开征求意见稿)意见的公告",
+      "dek": "【落地说】为深入贯彻党中央、国务院关于推动人工智能发展的决策部署，推动数据要素赋能人工智能创新发展，我们研究形成了《关于完善数据规则赋能人工智能创新发展的若干意见》(公开",
+      "body_md": "> 栏目：落地说 ｜ 来源：机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96702.html)\n\n## 核心观点\n1. 为深入贯彻党中央、国务院关于推动人工智能发展的决策部署，推动数据要素赋能人工智能创新发展，我们研究形成了《关于完善数据规则赋能人工智能创新发展的若干意见》(公开征求意见稿)，现向社会公开征求意见。\n\n## 内容概要\n为深入贯彻党中央、国务院关于推动人工智能发展的决策部署，推动数据要素赋能人工智能创新发展，我们研究形成了《关于完善数据规则赋能人工智能创新发展的若干意见》(公开征求意见稿)，现向社会公开征求意见。此次征\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 相关案例（站内）\n- [多重力量共振：人工智能加速发展的底层逻辑与未来路径](article-268.html)\n- [双双入选！格创东智两项工业AI成果获选湖北省人工智能典型应用场景](article-400.html)\n- [《泸州市深入实施“人工智能 ”行动方案》印发](article-364.html)\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：国家数据局综合司关于向社会公开征求《关于完善数据规则 赋能人工智能创新发展的若干](https://www.jc35.com/news/detail/96702.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96702.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-17T16:42:56.734Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96702.html\"]",
+      "source_ids": "[571]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-17T16:42:56.731Z",
+      "published_at": "2026-12-17T16:42:56.838Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261217-1085e8",
+      "kind": "deep",
+      "title": "E-Bot Day 2026人形机器人开发者大会暨具身智能嘉年华在北京亦庄举办",
+      "dek": "【技术前沿】",
+      "body_md": "> 栏目：技术前沿 ｜ 来源：智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/197908.html)\n\n## 核心观点\n1. E-Bot Day 2026人形机器人开发者大会暨具身智能嘉年华在北京亦庄举办\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 先界定适用边界：工况（温度/节拍/材质）、数据前提（有无历史样本）、部署条件（边缘算力/网络），任一项不满足就该先做小样验证。\n- 用自有数据做 POC，验收指标在开工前白纸黑字约定（检出率/误报率/节拍），避免「演示效果好、上线不稳定」。\n\n## 相关案例（站内）\n- [从宇树、智元到特斯拉与Figure AI,2026具身智能机器人第一梯队出现了哪些新变化?](article-379.html)\n- [6台人形机器人开始“造机器人”:舍弗勒太仓工厂把具身智能带进制造闭环](article-322.html)\n- [一文读懂|《2026具身智能产业创新报告》发布](article-359.html)\n\n## 为什么制造业读者要关注\n技术是否成熟，不看 PPT 看产线上的稳定性。关注这类进展时，建议重点看它的适用边界：什么工况下有效，什么条件下会失效。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：E-Bot Day 2026人形机器人开发者大会暨具身智能嘉年华在北京亦庄举办](https://www.gkzhan.com/news/detail/197908.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/197908.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-17T16:42:56.730Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/197908.html\"]",
+      "source_ids": "[669]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-17T16:42:56.728Z",
+      "published_at": "2026-12-17T16:42:56.838Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261217-9bd0c2",
+      "kind": "deep",
+      "title": "【意法半导体博客】协作机器人时代，工厂为何越来越以人为中心？",
+      "dek": "【落地说】",
+      "body_md": "> 栏目：落地说 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202611/455040.html)\n\n## 核心观点\n1. 【意法半导体博客】协作机器人时代，工厂为何越来越以人为中心？\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 相关案例（站内）\n- [意法半导体STM32H7P微控制器集数字信号处理、边缘AI与实时控制于一体，满足工业应用的严苛要求](article-294.html)\n- [领益智造联手润泽，又一机器人“超级工厂”落地衡阳！](article-385.html)\n- [航空插头的EMI屏蔽选型：360°屏蔽结构在医疗、机器人、数据中心的应用](article-367.html)\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：【意法半导体博客】协作机器人时代，工厂为何越来越以人为中心？](https://www.gongkong.com/news/202611/455040.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202611/455040.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-17T16:42:56.727Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202611/455040.html\"]",
+      "source_ids": "[799]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-17T16:42:56.722Z",
+      "published_at": "2026-12-17T16:42:56.838Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261217",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-17：落地说、技术前沿、展会动态等 8 条动态",
+      "dek": "过去 48 小时 8 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 落地说\n\n**1. 2026火山杯Agent创新大赛收官,111家企业探索AI业务落地**\n\n- 2026火山杯Agent创新大赛收官,111家企业探索AI业务落地\n\n*来源：知乎 · 1 分* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2117005105010692397)\n\n**2. 2027 行业展望：制造业的速度差，藏在量产之前**\n\n- 一项软件功能提前开发完成，却在整机联调时发现散热余量不够；\n- 但对制造企业来说，真正有意义的速度，是产品从设计走到稳定量产用了多久，而不是某个团队提前完成了多少任务。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455806.html)\n\n**3. 48项典型案例创新成果发布 勾勒汽车装备自主创新版图**\n\n- 48项典型案例创新成果发布 勾勒汽车装备自主创新版图\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198656.html)\n\n## 技术前沿\n\n**1. AI PLC新品尝鲜 | 零点DE系列现货开售！抢先体验新一代通用工业AI控制平台**\n\n- PLC管控制、边缘盒子管AI，两边通过通讯进行数据交互。\n- DE系列AI PLC实现把推理收进控制器本体，推理结果PLC程序直接获取。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455893.html)\n\n## 展会动态\n\n**1. GPU，上新！海光信息重磅发布新一代加速芯片深算四号（DCU-4G）**\n\n- GPU，上新！海光信息重磅发布新一代加速芯片深算四号（DCU-4G）\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455804.html)\n\n## 产业观察\n\n**1. 8亿！托璞勒AI智能装备项目，在遂宁开工！**\n\n- 8亿！托璞勒AI智能装备项目，在遂宁开工！\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201900-8400-30716915.html)\n\n**2. 近317万元！清华大学微弱电磁场传感器中标公告**\n\n- 一、项目编号：清采招第20260651号(招标文件编号：清采招第20260651号)二、项目名称：清华大学微弱电磁场传感器三、中标(成交)信息供应商名称：东方精仪(北京)科技有限公司供应商地址：北京市丰台区郭公庄中街20号院\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198641.html)\n\n## 政策风向\n\n**1. 工信部党组会议定调2027年智能制造部署方向**\n\n- 2026年12月11日，工业和信息化部召开党组会议，传达学习中央经济工作会议精神，研究贯彻落实举措。\n- 会议在部署2027年经济工作时提出，以深入实施“十五五”系列规划为主线，着力促增长、优结构、强动能、稳企业、防风\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198647.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-17T16:42:56.712Z*\n",
+      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2117005105010692397\",\"https://www.gongkong.com/news/202612/455893.html\",\"https://www.gongkong.com/news/202612/455806.html\",\"https://www.gongkong.com/news/202612/455804.html\",\"https://www.ofweek.com/im/2026-12/ART-201900-8400-30716915.html\",\"https://www.gkzhan.com/news/detail/198647.html\",\"https://www.gkzhan.com/news/detail/198641.html\",\"https://www.gkzhan.com/news/detail/198656.html\"]",
+      "source_ids": "[1798,1853,121,120,70,101,100,99]",
+      "generator": "template-v2-manufacturing",
+      "score": 1,
+      "status": "published",
+      "created_at": "2026-12-17T16:42:56.712Z",
+      "published_at": "2026-12-17T02:33:19.180Z",
+      "relevance": "ok"
+    },
+    {
       "slug": "20261217-27a06f",
       "kind": "deep",
       "title": "虚拟PLC技术沙龙 - 武汉站·菲尼克斯电气×华中科技大学",
@@ -21358,21 +21442,6 @@
       "status": "published",
       "created_at": "2026-12-17T10:05:31.546Z",
       "published_at": "2026-12-17T10:05:31.608Z",
-      "relevance": "ok"
-    },
-    {
-      "slug": "manufacturing-daily-20261217",
-      "kind": "daily",
-      "title": "智能制造日报 | 2026-12-17：落地说、技术前沿、产业观察等 8 条动态",
-      "dek": "过去 48 小时 8 条智能制造相关动态",
-      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 落地说\n\n**1. 工厂数字化转型,应该先做数据采集还是先上自动化设备?**\n\n- 工厂数字化转型,应该先做数据采集还是先上自动化设备?\n\n*来源：知乎 · 1 分* ｜ [🔗 原文](https://www.zhihu.com/question/2115118267429806804/answer/2116834842650465830)\n\n**2. 2026年了,AI智能体在制造业到底有没有真正落地?**\n\n- 2026年了,AI智能体在制造业到底有没有真正落地?\n\n*来源：知乎* ｜ [🔗 原文](https://www.zhihu.com/question/2031303046278402525/answer/2116935813070169513)\n\n**3. 6000亿美元承诺背后，苹果为何先搬Mac mini？**\n\n- 作者 | 孙宁郁 编辑 | 王以沫 苹果将一条电脑生产线搬回了美国，却没有选择最赚钱的iPhone。\n- 12月15日，苹果宣布，得克萨斯州休斯顿工厂已开始出货Mac mini，首批产品将于下周交付美国客\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201930-12003-30717005.html)\n\n## 技术前沿\n\n**1. 把“老师傅”的手艺装进机器人:启智通用技术底座的逻辑**\n\n- 把“老师傅”的手艺装进机器人:启智通用技术底座的逻辑\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2116943277178017328)\n\n**2. 海康机器人五年IPO折戟, 胡扬忠的“合伙人故事”如何圆场？**\n\n- 2022年12月下旬，曾是“海康系”资本版图想象力最饱满的时刻。\n- 当年的12月26日，海康威视股东大会放行海康机器人分拆至创业板上市的议案；\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201926-12003-30717141.html)\n\n## 产业观察\n\n**1. 晶圆缺陷反复漏检，问题究竟出在哪？**\n\n- 晶圆缺陷反复漏检，问题究竟出在哪？\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455866.html)\n\n**2. 皮尔磁：2027设备进入欧洲前，机械法规合规的4个关键自查项**\n\n- 皮尔磁：2027设备进入欧洲前，机械法规合规的4个关键自查项\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455870.html)\n\n**3. 皮尔磁：英国认可欧盟《机械法规》要求，英欧机械合规进一步协调**\n\n- 皮尔磁：英国认可欧盟《机械法规》要求，英欧机械合规进一步协调\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455871.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-17T10:05:31.539Z*\n",
-      "source_urls": "[\"https://www.zhihu.com/question/2115118267429806804/answer/2116834842650465830\",\"https://zhuanlan.zhihu.com/p/2116943277178017328\",\"https://www.zhihu.com/question/2031303046278402525/answer/2116935813070169513\",\"https://www.gongkong.com/news/202612/455866.html\",\"https://www.gongkong.com/news/202612/455870.html\",\"https://www.gongkong.com/news/202612/455871.html\",\"https://www.ofweek.com/im/2026-12/ART-201926-12003-30717141.html\",\"https://www.ofweek.com/im/2026-12/ART-201930-12003-30717005.html\"]",
-      "source_ids": "[1802,1803,1763,1839,1837,1836,1847,39]",
-      "generator": "template-v2-manufacturing",
-      "score": 1,
-      "status": "published",
-      "created_at": "2026-12-17T10:05:31.539Z",
-      "published_at": "2026-12-17T02:33:19.180Z",
       "relevance": "ok"
     },
     {
@@ -28952,13 +29021,13 @@
     }
   ],
   "stats": {
-    "intel": 1776,
-    "articles": 509,
-    "prevIntel": 1742,
-    "prevArticles": 506,
-    "dbIntelOk": 1776,
-    "dbArticlesOk": 509,
+    "intel": 1778,
+    "articles": 512,
+    "prevIntel": 1776,
+    "prevArticles": 509,
+    "dbIntelOk": 1778,
+    "dbArticlesOk": 512,
     "trimmedIntel": 0
   },
-  "updated_at": "2026-12-17T10:05:31.860Z"
+  "updated_at": "2026-12-17T16:42:57.056Z"
 }
