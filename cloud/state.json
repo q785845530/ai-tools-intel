@@ -359,7 +359,7 @@
       "published_at": null,
       "fetched_at": "2026-12-18T08:28:20.429Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -611,7 +611,7 @@
       "published_at": null,
       "fetched_at": "2026-12-17T10:05:28.915Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -923,7 +923,7 @@
       "published_at": null,
       "fetched_at": "2026-12-17T10:04:40.197Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -935,7 +935,7 @@
       "published_at": null,
       "fetched_at": "2026-12-17T10:04:40.197Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -947,7 +947,7 @@
       "published_at": null,
       "fetched_at": "2026-12-17T10:04:40.197Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "zhihu-search",
@@ -1043,7 +1043,7 @@
       "published_at": null,
       "fetched_at": "2026-12-17T02:33:05.421Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -1055,7 +1055,7 @@
       "published_at": null,
       "fetched_at": "2026-12-17T02:33:05.421Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -1067,7 +1067,7 @@
       "published_at": null,
       "fetched_at": "2026-12-17T02:33:05.421Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -6911,7 +6911,7 @@
       "published_at": null,
       "fetched_at": "2026-12-02T04:41:13.383Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -8567,7 +8567,7 @@
       "published_at": null,
       "fetched_at": "2026-11-28T08:02:52.275Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -10127,7 +10127,7 @@
       "published_at": null,
       "fetched_at": "2026-11-25T08:50:28.859Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -21892,6 +21892,66 @@
   ],
   "articles": [
     {
+      "slug": "20261218-a5592f",
+      "kind": "deep",
+      "title": "连续8年上榜！昊志机电再获广东省制造业500强 以硬核实力诠释昊志智造，安心可靠！",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96709.html)\n\n## 核心观点\n1. 连续8年上榜！昊志机电再获广东省制造业500强 以硬核实力诠释昊志智造，安心可靠！\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 相关案例（站内）\n- [中标5.01亿元！广东省域第六个大型网侧储能项目](article-527.html)\n- [关于印发《海南省制造业中试平台管理办法》的通知](article-400.html)\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：连续8年上榜！昊志机电再获广东省制造业500强 以硬核实力诠释昊志智造，安心可靠](https://www.jc35.com/news/detail/96709.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96709.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-18T20:38:01.516Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96709.html\"]",
+      "source_ids": "[576]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-18T20:38:01.515Z",
+      "published_at": "2026-12-18T20:38:01.594Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261218-28c0aa",
+      "kind": "deep",
+      "title": "中标5.01亿元！广东省域第六个大型网侧储能项目",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/197890.html)\n\n## 核心观点\n1. 中标5.01亿元！广东省域第六个大型网侧储能项目\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：中标5.01亿元！广东省域第六个大型网侧储能项目](https://www.gkzhan.com/news/detail/197890.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/197890.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-18T20:38:01.514Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/197890.html\"]",
+      "source_ids": "[714]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-18T20:38:01.513Z",
+      "published_at": "2026-12-18T20:38:01.594Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261218-156fa6",
+      "kind": "deep",
+      "title": "伺服液压机哪家专业？深耕精密压装优质厂家推荐",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202611/455037.html)\n\n## 核心观点\n1. 伺服液压机哪家专业？深耕精密压装优质厂家推荐\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：伺服液压机哪家专业？深耕精密压装优质厂家推荐](https://www.gongkong.com/news/202611/455037.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202611/455037.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-18T20:38:01.512Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202611/455037.html\"]",
+      "source_ids": "[844]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-18T20:38:01.508Z",
+      "published_at": "2026-12-18T20:38:01.594Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261218",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-18：落地说、技术前沿、产业观察等 8 条动态",
+      "dek": "过去 48 小时 8 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 落地说\n\n**1. 第六镜工业登高作业安全管理解决方案：AI视觉与智能安全带融合监管**\n\n- 针对工业车间固定登高与临时登高作业中的安全监管难题，第六镜科技推出AI登高作业安全管理方案，通过AI视觉识别与智能安全带传感器融合，实现安全带穿戴识别、挂钩状态检测、现场异常预警及违章记录追溯，助力企业构建智能化登高作业安全管理体系。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455891.html)\n\n**2. 华北工控ATX-6171：36 TOPS算力+灵活I/O扩展，支持交通巡查无人机应用**\n\n- 华北工控ATX-6171：36 TOPS算力+灵活I/O扩展，支持交通巡查无人机应用\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455887.html)\n\n**3. 2026年度上海市先进级智能工厂拟入选名单公示**\n\n- 2026年度上海市先进级智能工厂拟入选名单公示\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198716.html)\n\n## 技术前沿\n\n**1. 海康机器人吴永海谈AI热潮：技术是入场券，产品落地才是核心壁垒**\n\n- 海康机器人副总裁吴永海在近期一次访谈中谈及AI及具身智能热潮，较少使用宏观表述，谈得较多的还是客户、产品与交付环节。\n- 其长期负责移动机器人业务，浙大博士毕业后从工程师起步，既经历过技术从实验室走向成熟的过程，也见到部分技术方向未能形成足够规模的业务，因此在判断产业机会时较为审慎，较少把某种技术的出现直接等同于产业机会。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455889.html)\n\n## 产业观察\n\n**1. 巨轮智能两连板，被爆已欠薪半年**\n\n- 作者：见微 出品:#市值财经 近期，多名自称巨轮智能员工的网友在社交平台发帖讨薪，称公司拖欠工资半年、社保自7月起断缴，厂区机床正被陆续处置搬走。\n- 同期三季报显示，公司账面货币资金仅剩1244.87万元\n\n*关键数字：「公司账面货币资金仅剩1244.87万元」*\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201929-12003-30717378.html)\n\n**2. 100MW/200MWh！协鑫单县独立储能电站项目开工**\n\n- 100MW/200MWh！协鑫单县独立储能电站项目开工\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198729.html)\n\n**3. 马斯克的“天地算力”的牌局，才刚铺开**\n\n- 马斯克的“天地算力”的牌局，才刚铺开\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198725.html)\n\n## 展会动态\n\n**1. AI与工业母机创新发展会议在苏州举行**\n\n- 【机床商务网栏目机床会议】2026装备制造业发展大会于12月3日-6日在苏州举办。\n\n*来源：机床商务网* ｜ [🔗 原文](https://www.jc35.com/news/detail/96863.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-18T20:38:01.495Z*\n",
+      "source_urls": "[\"https://www.gongkong.com/news/202612/455891.html\",\"https://www.gongkong.com/news/202612/455889.html\",\"https://www.gongkong.com/news/202612/455887.html\",\"https://www.ofweek.com/im/2026-12/ART-201929-12003-30717378.html\",\"https://www.gkzhan.com/news/detail/198716.html\",\"https://www.gkzhan.com/news/detail/198729.html\",\"https://www.gkzhan.com/news/detail/198725.html\",\"https://www.jc35.com/news/detail/96863.html\"]",
+      "source_ids": "[79,78,77,30,89,88,87,51]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-18T20:38:01.495Z",
+      "published_at": "2026-12-18T01:33:45.690Z",
+      "relevance": "ok"
+    },
+    {
       "slug": "20261218-eeb890",
       "kind": "deep",
       "title": "欧盟临时配额落地, 中国车企在欧竞争才刚刚开始",
@@ -21934,21 +21994,6 @@
       "status": "published",
       "created_at": "2026-12-18T15:52:11.084Z",
       "published_at": "2026-12-18T15:52:11.220Z",
-      "relevance": "ok"
-    },
-    {
-      "slug": "manufacturing-daily-20261218",
-      "kind": "daily",
-      "title": "智能制造日报 | 2026-12-18：落地说、产业观察、技术前沿等 8 条动态",
-      "dek": "过去 48 小时 8 条智能制造相关动态",
-      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 落地说\n\n**1. 2026 年了,AI 智能体在制造业到底有没有真正落地**\n\n- 2026 年了,AI 智能体在制造业到底有没有真正落地\n\n*来源：知乎 · 1 分* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2117349418424873625)\n\n**2. 给千万片触控屏产线装上“数字大脑”,中国电信AI+物联网助力湖南中小企业数字化转型**\n\n- 给千万片触控屏产线装上“数字大脑”,中国电信AI+物联网助力湖南中小企业数字化转型\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2117305471354913892)\n\n**3. 高速彩扫进入73kHz时代！度申16K真彩线阵相机破解高速检测三重矛盾**\n\n- 在PCB/FPC、锂电卷材、半导体封测、卷筒印刷、金属箔材、光学薄膜等高速产线上，彩色线扫检测正同时面对三重挤压：一是物料越跑越快，对相机连续采集帧率的要求不断提高；\n- 三是16K彩色图像数据量激增，传输带宽、存储与后端算力被同步拉高。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455926.html)\n\n## 产业观察\n\n**1. ​德承工控DA-1200：IIoT 数据采集网关的高性价比**\n\n- ​德承工控DA-1200：IIoT 数据采集网关的高性价比\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455922.html)\n\n**2. Agent时代，研祥智能以国产化平台护航行业网络安全**\n\n- Agent时代，研祥智能以国产化平台护航行业网络安全\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455924.html)\n\n## 技术前沿\n\n**1. 清华系机器人创业图鉴: 从造身体到造大脑，41家公司谁是下一个独角兽（上篇）**\n\n- 在这两年的具身智能热潮里，清华的存在感强得夸张，15日又有两家清华系的企业传出融资。\n- 写在前面：一组数字看懂清华系机器人41 家清华系机器人企业，覆盖四条赛\n\n*关键数字：「一组数字看懂清华系机器人41家」*\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201927-8420-30717408.html)\n\n**2. 清华系机器人创业图鉴（下）: 灵巧手、大脑与触觉的 18 家**\n\n- 接上篇，写在前面：这组数字看懂另外 18 家 先看几个数字，给本篇定个坐标（截至 2026 年 12 月，依据公开报道整理）： 18 家分三条赛道：造脑 8 家、造手 6 家、造感官 4 家。\n\n*关键数字：「（见原文）18家」、「（见原文）8家」*\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201927-8420-30717407.html)\n\n## 政策风向\n\n**1. 人形机器人要量产, 先补至少100项标准课**\n\n- AI 与机器人产业观察 · 2026.12.18 12月18日，工信部官网公开《国家人形机器人产业标准体系建设指南（2026版）》。\n- 这份由九部门联合印发的文件提出：到2028年，建成系统科学、协调配套\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201920-8480-30717405.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-18T15:52:11.073Z*\n",
-      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2117349418424873625\",\"https://zhuanlan.zhihu.com/p/2117305471354913892\",\"https://www.gongkong.com/news/202612/455922.html\",\"https://www.gongkong.com/news/202612/455924.html\",\"https://www.gongkong.com/news/202612/455926.html\",\"https://www.ofweek.com/im/2026-12/ART-201927-8420-30717408.html\",\"https://www.ofweek.com/im/2026-12/ART-201927-8420-30717407.html\",\"https://www.ofweek.com/im/2026-12/ART-201920-8480-30717405.html\"]",
-      "source_ids": "[1834,1867,1893,1892,1891,1920,1919,1918]",
-      "generator": "template-v2-manufacturing",
-      "score": 1,
-      "status": "published",
-      "created_at": "2026-12-18T15:52:11.073Z",
-      "published_at": "2026-12-18T01:33:45.690Z",
       "relevance": "ok"
     },
     {
@@ -29769,12 +29814,12 @@
   ],
   "stats": {
     "intel": 1824,
-    "articles": 525,
-    "prevIntel": 1813,
-    "prevArticles": 522,
+    "articles": 528,
+    "prevIntel": 1824,
+    "prevArticles": 525,
     "dbIntelOk": 1824,
-    "dbArticlesOk": 525,
+    "dbArticlesOk": 528,
     "trimmedIntel": 0
   },
-  "updated_at": "2026-12-18T15:52:11.460Z"
+  "updated_at": "2026-12-18T20:38:01.749Z"
 }
