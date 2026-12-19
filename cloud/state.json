@@ -599,7 +599,7 @@
       "published_at": null,
       "fetched_at": "2026-12-17T10:05:28.915Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -707,7 +707,7 @@
       "published_at": null,
       "fetched_at": "2026-12-17T10:05:16.691Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -719,7 +719,7 @@
       "published_at": null,
       "fetched_at": "2026-12-17T10:05:16.691Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -731,7 +731,7 @@
       "published_at": null,
       "fetched_at": "2026-12-17T10:05:16.691Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-ofweek-im",
@@ -887,7 +887,7 @@
       "published_at": null,
       "fetched_at": "2026-12-17T10:04:40.197Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -899,7 +899,7 @@
       "published_at": null,
       "fetched_at": "2026-12-17T10:04:40.197Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -911,7 +911,7 @@
       "published_at": null,
       "fetched_at": "2026-12-17T10:04:40.197Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -1007,7 +1007,7 @@
       "published_at": null,
       "fetched_at": "2026-12-17T02:33:16.394Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -6899,7 +6899,7 @@
       "published_at": null,
       "fetched_at": "2026-12-02T04:41:13.383Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -8303,7 +8303,7 @@
       "published_at": null,
       "fetched_at": "2026-11-30T03:32:48.308Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-ofweek-im",
@@ -9827,7 +9827,7 @@
       "published_at": null,
       "fetched_at": "2026-11-25T19:25:50.084Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "zhihu-search",
@@ -21892,6 +21892,66 @@
   ],
   "articles": [
     {
+      "slug": "20261219-c5540d",
+      "kind": "deep",
+      "title": "五十载匠心传承，智启制造新篇｜WIMEX2026全球合作伙伴开放日暨巍亚数控机床50周年庆典圆满举行",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96695.html)\n\n## 核心观点\n1. 五十载匠心传承，智启制造新篇｜WIMEX2026全球合作伙伴开放日暨巍亚数控机床50周年庆典圆满举行\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 相关案例（站内）\n- [一句话新闻：巍亚数控机床举办庆典活动](article-306.html)\n- [匠心淬炼显真功 技能比武展风采 ——普什宁江公司2026年加工中心技能比赛圆满落幕](article-331.html)\n- [智能制造日报 | 2026-12-19：展会动态、落地说、产业观察等 8 条动态](article-529.html)\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：五十载匠心传承，智启制造新篇｜WIMEX2026全球合作伙伴开放日暨巍亚数控机床](https://www.jc35.com/news/detail/96695.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96695.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-19T00:41:16.745Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96695.html\"]",
+      "source_ids": "[575]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-19T00:41:16.743Z",
+      "published_at": "2026-12-19T00:41:16.839Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261219-d491cc",
+      "kind": "deep",
+      "title": "我国智能SAR卫星成功入轨 太空算力再进一步",
+      "dek": "【产业观察】11月29日11时53分，我国在太原卫星发射中心使用长征六号丙运载火箭，成功将中科卫星12星、13星等4颗卫星送入预定轨道。其中，两颗由银河航天承担研制的智能S",
+      "body_md": "> 栏目：产业观察 ｜ 来源：智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/197947.html)\n\n## 核心观点\n1. 11月29日11时53分，我国在太原卫星发射中心使用长征六号丙运载火箭，成功将中科卫星12星、13星等4颗卫星送入预定轨道。\n2. 其中，两颗由银河航天承担研制的智能SAR卫星，单星搭载超过200TOPS星载异构算力单元，具备在轨\n\n## 内容概要\n11月29日11时53分，我国在太原卫星发射中心使用长征六号丙运载火箭，成功将中科卫星12星、13星等4颗卫星送入预定轨道。其中，两颗由银河航天承担研制的智能SAR卫星，单星搭载超过200TOPS星载异构算力单元，具备在轨\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：我国智能SAR卫星成功入轨 太空算力再进一步](https://www.gkzhan.com/news/detail/197947.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/197947.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-19T00:41:16.742Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/197947.html\"]",
+      "source_ids": "[692]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-19T00:41:16.740Z",
+      "published_at": "2026-12-19T00:41:16.839Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261219-08c204",
+      "kind": "deep",
+      "title": "工业设备背后的交互之变，HMI升级迎来新课题",
+      "dek": "【产业观察】​2025年，中国HMI市场规模约56亿元，同比增长5.7%。市场规模稳步增长，竞争却愈发集中，前三家厂商合计占比达到47.5%。随着设备功能不断丰富，HMI如",
+      "body_md": "> 栏目：产业观察 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202611/455063.html)\n\n## 核心观点\n1. ​2025年，中国HMI市场规模约56亿元，同比增长5.7%。\n2. 市场规模稳步增长，竞争却愈发集中，前三家厂商合计占比达到47.5%。\n3. 随着设备功能不断丰富，HMI如何兼顾当下应用与未来扩展已成为重要课题。\n\n## 内容概要\n​2025年，中国HMI市场规模约56亿元，同比增长5.7%。市场规模稳步增长，竞争却愈发集中，前三家厂商合计占比达到47.5%。随着设备功能不断丰富，HMI如何兼顾当下应用与未来扩展已成为重要课题。西门子SIMATIC HMI Unified面板以原生Web技术为基础，在画面开发、多点触控、远程访问和应用扩展等方面全面升级，提供面向未来的可视化方案。\n\n## 实例分析\n**原文中的关键数字**\n- 「中国HMI市场规模约56亿元」——出自工控网的报道口径。套用到自己场景前，建议回原文核对它的统计边界（时间窗、样本范围、口径定义）。\n- 「同比增长5.7%」——出自工控网的报道口径。套用到自己场景前，建议回原文核对它的统计边界（时间窗、样本范围、口径定义）。\n- 「前三家厂商合计占比达到47.5%」——出自工控网的报道口径。套用到自己场景前，建议回原文核对它的统计边界（时间窗、样本范围、口径定义）。\n\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：工业设备背后的交互之变，HMI升级迎来新课题](https://www.gongkong.com/news/202611/455063.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202611/455063.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-19T00:41:16.739Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202611/455063.html\"]",
+      "source_ids": "[819]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-19T00:41:16.734Z",
+      "published_at": "2026-12-19T00:41:16.839Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261219",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-19：展会动态、落地说、产业观察等 8 条动态",
+      "dek": "过去 48 小时 8 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 展会动态\n\n**1. 锐鹰传感受邀参加2026全球智能物流大会｜物流全套传感解决方案全景展示**\n\n- 锐鹰传感受邀参加2026全球智能物流大会｜物流全套传感解决方案全景展示\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455888.html)\n\n## 落地说\n\n**1. 华北工控PPC-3315QN：专为工业HMI应用设计的工业级触控平板电脑**\n\n- 华北工控PPC-3315QN：专为工业HMI应用设计的工业级触控平板电脑\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455886.html)\n\n**2. 福龙马携手华为云发布全新一代环卫机器人**\n\n- 12月16日，环卫龙头企业福龙马集团与华为云联合研制的新一代智能环卫机器人SD22正式对外发售。\n- 该产品面向复杂城市环卫场景，在感知能力、作业效率、安全管控、运营管理及规模部署等维度实现全面升级，标志着双方正加\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198739.html)\n\n**3. 平台筑基 生态聚力 | 上海机床厂四大科创举措集中落地 搭建全链条创新体系**\n\n- 【机床商务网栏目名企在线】在公司建厂80周年成果展暨科技创新大会上，企业中试验证平台揭牌、智创研究院揭牌、产学研合作签约、工业母机技术委员会专家聘任四项仪式相继举行，共同搭建起企业全链条创新体系。\n\n*来源：机床商务网* ｜ [🔗 原文](https://www.jc35.com/news/detail/96862.html)\n\n## 产业观察\n\n**1. 交通信号灯联网联控：华北工控BIS-6960P-A10TW增强AI性能、丰富I/O、宽温宽压**\n\n- 交通信号灯联网联控：华北工控BIS-6960P-A10TW增强AI性能、丰富I/O、宽温宽压\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455885.html)\n\n**2. 峨眉山市夯实基底 推动农业农村现代化取得新进展**\n\n- 峨眉山市夯实基底 推动农业农村现代化取得新进展\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198771.html)\n\n**3. 一句话新闻：1—11月份社会消费品零售总额增长1.0%**\n\n- 【机床商务网栏目一句话新闻】新闻一句话，遍布全天下。\n- 请看主要内容：1—11月份，社会消费品零售总额460560亿元，同比增长1.0%。\n\n*关键数字：「社会消费品零售总额460560亿元」、「同比增长1.0%」*\n\n*来源：机床商务网* ｜ [🔗 原文](https://www.jc35.com/news/detail/96855.html)\n\n## 技术前沿\n\n**1. 全球首例！中科硅纪灵巧手智能体创吉尼斯世界纪录！**\n\n- 2026年12月16日，中国北京。\n- 中科硅纪顺利完成「多指灵巧手机器人一小时内取放包装产品最多次数」吉尼斯世界纪录™挑战，经吉尼斯官方认证官现场核验，最终有效取放数量达846次，成功率97.35%，挑战圆满成功并获颁认\n\n*关键数字：「成功率97.35%」*\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198748.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-19T00:41:16.723Z*\n",
+      "source_urls": "[\"https://www.gongkong.com/news/202612/455888.html\",\"https://www.gongkong.com/news/202612/455886.html\",\"https://www.gongkong.com/news/202612/455885.html\",\"https://www.gkzhan.com/news/detail/198748.html\",\"https://www.gkzhan.com/news/detail/198739.html\",\"https://www.gkzhan.com/news/detail/198771.html\",\"https://www.jc35.com/news/detail/96855.html\",\"https://www.jc35.com/news/detail/96862.html\"]",
+      "source_ids": "[76,75,74,61,60,59,84,50]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-19T00:41:16.723Z",
+      "published_at": "2026-12-19T00:41:16.839Z",
+      "relevance": "ok"
+    },
+    {
       "slug": "20261218-a5592f",
       "kind": "deep",
       "title": "连续8年上榜！昊志机电再获广东省制造业500强 以硬核实力诠释昊志智造，安心可靠！",
@@ -29814,12 +29874,12 @@
   ],
   "stats": {
     "intel": 1824,
-    "articles": 528,
+    "articles": 532,
     "prevIntel": 1824,
-    "prevArticles": 525,
+    "prevArticles": 528,
     "dbIntelOk": 1824,
-    "dbArticlesOk": 528,
+    "dbArticlesOk": 532,
     "trimmedIntel": 0
   },
-  "updated_at": "2026-12-18T20:38:01.749Z"
+  "updated_at": "2026-12-19T00:41:17.059Z"
 }
