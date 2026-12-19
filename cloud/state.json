@@ -2,6 +2,18 @@
   "version": 1,
   "intel": [
     {
+      "source": "zhihu-search",
+      "ext_id": "2117691920315053828",
+      "title": "2026年了,AI智能体在制造业到底有没有真正落地? - 知乎",
+      "url": "https://www.zhihu.com/question/2031303046278402525/answer/2117691920315053828",
+      "summary": "",
+      "points": 1,
+      "published_at": null,
+      "fetched_at": "2026-12-19T13:22:42.581Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
       "source": "media-gkzhan",
       "ext_id": "198837",
       "title": "AI与工业母机创新发展会议在苏州举行",
@@ -191,7 +203,7 @@
       "published_at": null,
       "fetched_at": "2026-12-18T08:28:57.389Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -311,7 +323,7 @@
       "published_at": null,
       "fetched_at": "2026-12-18T08:28:45.363Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -323,7 +335,7 @@
       "published_at": null,
       "fetched_at": "2026-12-18T08:28:45.363Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -335,7 +347,7 @@
       "published_at": null,
       "fetched_at": "2026-12-18T08:28:45.363Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-ofweek-im",
@@ -491,7 +503,7 @@
       "published_at": null,
       "fetched_at": "2026-12-18T08:28:03.406Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -503,7 +515,7 @@
       "published_at": null,
       "fetched_at": "2026-12-18T08:28:03.406Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -515,7 +527,7 @@
       "published_at": null,
       "fetched_at": "2026-12-18T08:28:03.406Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "zhihu-search",
@@ -5519,7 +5531,7 @@
       "published_at": null,
       "fetched_at": "2026-12-07T03:37:22.009Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -8303,7 +8315,7 @@
       "published_at": null,
       "fetched_at": "2026-11-30T03:32:48.308Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -9827,7 +9839,7 @@
       "published_at": null,
       "fetched_at": "2026-11-25T19:25:50.084Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -21916,6 +21928,66 @@
   ],
   "articles": [
     {
+      "slug": "20261219-ecb44b",
+      "kind": "deep",
+      "title": "工业和信息化部中小企业局关于印发《中小企业人工智能应用参考读本（2026年版）》的通知",
+      "dek": "【落地说】工业和信息化部中小企业局关于印发《中小企业人工智能应用参考读本(2026年版)》的通知工企业函〔2026〕383号各省、自治区、直辖市及计划单列市、新疆生产建设",
+      "body_md": "> 栏目：落地说 ｜ 来源：机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96741.html)\n\n## 核心观点\n1. 工业和信息化部中小企业局关于印发《中小企业人工智能应用参考读本(2026年版)》的通知工企业函〔2026〕383号各省、自治区、直辖市及计划单列市、新疆生产建设兵团中小企业主管部门：为贯彻落实党中央、国务院关于促\n\n## 内容概要\n工业和信息化部中小企业局关于印发《中小企业人工智能应用参考读本(2026年版)》的通知工企业函〔2026〕383号各省、自治区、直辖市及计划单列市、新疆生产建设兵团中小企业主管部门：为贯彻落实党中央、国务院关于促\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 相关案例（站内）\n- [关于2026年度智能制造系统解决方案“揭榜挂帅”项目的公示](article-387.html)\n- [第三批工业和信息化部重点培育中试平台初步名单公示](article-337.html)\n- [双双入选！格创东智两项工业AI成果获选湖北省人工智能典型应用场景](article-426.html)\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：工业和信息化部中小企业局关于印发《中小企业人工智能应用参考读本（2026年版）》](https://www.jc35.com/news/detail/96741.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96741.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-19T13:24:03.815Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96741.html\"]",
+      "source_ids": "[460]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-19T13:24:03.813Z",
+      "published_at": "2026-12-19T13:24:03.920Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261219-2793eb",
+      "kind": "deep",
+      "title": "5000张英伟达GPU！微盟4.3亿元算力采购计划出炉",
+      "dek": "【落地说】11月29日消息，微盟集团发布公告称，旗下全资附属公司微盟智算分别与英迈电子、上海赋欣签署GPU算力设备采购协议，将分批采购高性能推理GPU及配套算力设备，合计",
+      "body_md": "> 栏目：落地说 ｜ 来源：智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/197953.html)\n\n## 核心观点\n1. 11月29日消息，微盟集团发布公告称，旗下全资附属公司微盟智算分别与英迈电子、上海赋欣签署GPU算力设备采购协议，将分批采购高性能推理GPU及配套算力设备，合计购入5000张英伟达RTXPRO5500BlackwellGPU，协议总金额\n\n## 内容概要\n11月29日消息，微盟集团发布公告称，旗下全资附属公司微盟智算分别与英迈电子、上海赋欣签署GPU算力设备采购协议，将分批采购高性能推理GPU及配套算力设备，合计购入5000张英伟达RTXPRO5500BlackwellGPU，协议总金额\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：5000张英伟达GPU！微盟4.3亿元算力采购计划出炉](https://www.gkzhan.com/news/detail/197953.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/197953.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-19T13:24:03.812Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/197953.html\"]",
+      "source_ids": "[692]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-19T13:24:03.810Z",
+      "published_at": "2026-12-19T13:24:03.920Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261219-0862ae",
+      "kind": "deep",
+      "title": "全国首条超百公里纯氢长输管道启运——和利时控制系统护航绿氢\"大动脉\"",
+      "dek": "【产业观察】会议宣布，全国首条超百公里纯氢长输管道——达茂旗至包头市区195公里氢气长输管道正式启运。和利时为全流程自动化监控、安全联锁保护及全线智慧管控提供一体化解决方案",
+      "body_md": "> 栏目：产业观察 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202611/455070.html)\n\n## 核心观点\n1. 会议宣布，全国首条超百公里纯氢长输管道——达茂旗至包头市区195公里氢气长输管道正式启运。\n2. 和利时为全流程自动化监控、安全联锁保护及全线智慧管控提供一体化解决方案，全面支撑包头山北山南的绿氢“大动脉”安全投运。\n\n## 内容概要\n会议宣布，全国首条超百公里纯氢长输管道——达茂旗至包头市区195公里氢气长输管道正式启运。和利时为全流程自动化监控、安全联锁保护及全线智慧管控提供一体化解决方案，全面支撑包头山北山南的绿氢“大动脉”安全投运。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：全国首条超百公里纯氢长输管道启运——和利时控制系统护航绿氢\"大动脉\"](https://www.gongkong.com/news/202611/455070.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202611/455070.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-19T13:24:03.808Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202611/455070.html\"]",
+      "source_ids": "[819]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-19T13:24:03.803Z",
+      "published_at": "2026-12-19T13:24:03.920Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261219",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-19：落地说、政策风向、产业观察等 8 条动态",
+      "dek": "过去 48 小时 8 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 落地说\n\n**1. 2026年了,AI智能体在制造业到底有没有真正落地?**\n\n- 2026年了,AI智能体在制造业到底有没有真正落地?\n\n*来源：知乎 · 1 分* ｜ [🔗 原文](https://www.zhihu.com/question/2031303046278402525/answer/2117691920315053828)\n\n**2. 案例分享｜触想外嵌式工业显示器助力医疗物资智能分拣**\n\n- 触想 TPC150-M2810 为 15 寸外嵌显示器，超薄边框适配机柜，多接口灵活对接主机，宽温宽压、抗干扰，支持 7×24h 运行，可定制，适配医疗自动化设备触控显示。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455918.html)\n\n**3. DeepSeek，又投了一家“具身大脑”公司**\n\n- 理格万物(北京)科技有限公司近期完成工商变更，新增杭州深度求索人工智能基础技术研究有限公司、深圳逐际动力企业管理有限公司为在册股东，注册资本同步由100万元增至109.09万元。\n- 据悉，本轮为理格万物首轮融资，由M\n\n*关键数字：「注册资本同步由100万元」、「增至109.09万元」*\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198800.html)\n\n## 政策风向\n\n**1. ​非标 PLC 控制柜成套验收：交付前六大技术核验要点**\n\n- 非标 PLC 控制柜成套属于定制化电气集成产品，项目经常出现厂内联调正常、到现场后信号漂移、跳闸、设备死机等隐性故障，很多问题来自成套设计、布线布局、出厂品控环节。\n- 本文梳理电气工程师、采购人员在验收非标 PLC 控制柜、筛选成套供应商时可对照核查的六大技术维度，包括电气安全距离、出厂检验规范、强弱电隔离与接地、线缆母排匹配、柜体温控设计、交付技术资料规范；\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455916.html)\n\n**2. 九部门印发重磅文件 明确人形机器人标准四大主攻方向**\n\n- 12月18日，工业和信息化部、中央网信办、国家发展改革委等九部门印发《国家人形机器人产业标准体系建设指南(2026版)》(简称《建设指南》)。\n- 《建设指南》提出，到2028年，建成系统科学、协调配套的人形机器人产业标准\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198818.html)\n\n## 产业观察\n\n**1. 重磅上市！研华首款工业级Wi-Fi 7 AP EKI-6333BE-4GD**\n\n- 重磅上市！研华首款工业级Wi-Fi 7 AP EKI-6333BE-4GD\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455917.html)\n\n## 技术前沿\n\n**1. 7种关键半导体技术：推动下一代AI芯片性能升级**\n\n- 人工智能模型规模持续扩大，训练与推理任务对计算能力、数据吞吐量和能源效率提出了更高要求。\n- 传统依靠晶体管尺寸缩小提升芯片性能的方式，正在受到物理结构、功耗密度、散热能力以及制造成本等多重因素的制约。\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198788.html)\n\n## 展会动态\n\n**1. 一句话新闻：上海机床厂建厂80周年成果展暨科技创新大会举行**\n\n- 一句话新闻：上海机床厂建厂80周年成果展暨科技创新大会举行\n\n*来源：机床商务网* ｜ [🔗 原文](https://www.jc35.com/news/detail/96867.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-19T13:24:03.791Z*\n",
+      "source_urls": "[\"https://www.zhihu.com/question/2031303046278402525/answer/2117691920315053828\",\"https://www.gongkong.com/news/202612/455918.html\",\"https://www.gongkong.com/news/202612/455916.html\",\"https://www.gongkong.com/news/202612/455917.html\",\"https://www.gkzhan.com/news/detail/198818.html\",\"https://www.gkzhan.com/news/detail/198788.html\",\"https://www.gkzhan.com/news/detail/198800.html\",\"https://www.jc35.com/news/detail/96867.html\"]",
+      "source_ids": "[1851,43,42,41,28,27,26,16]",
+      "generator": "template-v2-manufacturing",
+      "score": 1,
+      "status": "published",
+      "created_at": "2026-12-19T13:24:03.791Z",
+      "published_at": "2026-12-19T00:41:16.839Z",
+      "relevance": "ok"
+    },
+    {
       "slug": "20261219-b15ac2",
       "kind": "deep",
       "title": "《北京市高精尖产业数据高质量发展行动计划（2026—2028年）》印发",
@@ -21958,21 +22030,6 @@
       "status": "published",
       "created_at": "2026-12-19T06:28:38.572Z",
       "published_at": "2026-12-19T06:28:39.213Z",
-      "relevance": "ok"
-    },
-    {
-      "slug": "manufacturing-daily-20261219",
-      "kind": "daily",
-      "title": "智能制造日报 | 2026-12-19：技术前沿、展会动态、产业观察等 8 条动态",
-      "dek": "过去 48 小时 8 条智能制造相关动态",
-      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 技术前沿\n\n**1. 从“概率”到“确定”:工业AI大模型的能力边界与可信化路径**\n\n- 从“概率”到“确定”:工业AI大模型的能力边界与可信化路径\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2117586026851989184)\n\n**2. 钛虎机器人发布行星关节模组 PG 系列，直击人形机器人承重关节痛点**\n\n- 钛虎机器人发布行星关节模组 PG 系列，直击人形机器人承重关节痛点\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455882.html)\n\n## 展会动态\n\n**1. 圆满收官｜精密驱动赋能高端医疗！大族电机亮相2026深圳国际医疗器械展览会**\n\n- 圆满收官｜精密驱动赋能高端医疗！大族电机亮相2026深圳国际医疗器械展览会\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455884.html)\n\n**2. AI与工业母机创新发展会议在苏州举行**\n\n- AI与工业母机创新发展会议在苏州举行\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198837.html)\n\n## 产业观察\n\n**1. 告别繁琐标定与外部集成：看 Gocator 如何实现2D+3D与AI的一站式检测！**\n\n- 告别繁琐标定与外部集成：看 Gocator 如何实现2D+3D与AI的一站式检测！\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455883.html)\n\n**2. 政企学研集智献策，赋能食品产业高质量发展**\n\n- 政企学研集智献策，赋能食品产业高质量发展\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198768.html)\n\n## 政策风向\n\n**1. 答复|关于支持黔东南州从江县“十五五”规划特色食品产业发展的建议**\n\n- 答复|关于支持黔东南州从江县“十五五”规划特色食品产业发展的建议\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198765.html)\n\n## 落地说\n\n**1. 武重集团召开2026年度领导班子及领导人员综合测评暨“一报告两评议”会议**\n\n- 【机床商务网栏目名企在线】12月17日，武重集团召开2026年度领导班子及领导人员综合测评暨“一报告两评议”会议。\n- 武重集团领导班子成员、外部董事、部分中层领导人员、职工代表参加会议，集团公司委派华中长江光电相\n\n*来源：机床商务网* ｜ [🔗 原文](https://www.jc35.com/news/detail/96868.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-19T06:28:38.562Z*\n",
-      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2117586026851989184\",\"https://www.gongkong.com/news/202612/455884.html\",\"https://www.gongkong.com/news/202612/455883.html\",\"https://www.gongkong.com/news/202612/455882.html\",\"https://www.gkzhan.com/news/detail/198837.html\",\"https://www.gkzhan.com/news/detail/198768.html\",\"https://www.gkzhan.com/news/detail/198765.html\",\"https://www.jc35.com/news/detail/96868.html\"]",
-      "source_ids": "[1855,73,72,71,1974,58,57,15]",
-      "generator": "template-v2-manufacturing",
-      "score": 0,
-      "status": "published",
-      "created_at": "2026-12-19T06:28:38.562Z",
-      "published_at": "2026-12-19T00:41:16.839Z",
       "relevance": "ok"
     },
     {
@@ -29942,13 +29999,13 @@
     }
   ],
   "stats": {
-    "intel": 1826,
-    "articles": 535,
-    "prevIntel": 1824,
-    "prevArticles": 532,
-    "dbIntelOk": 1826,
-    "dbArticlesOk": 535,
+    "intel": 1827,
+    "articles": 538,
+    "prevIntel": 1826,
+    "prevArticles": 535,
+    "dbIntelOk": 1827,
+    "dbArticlesOk": 538,
     "trimmedIntel": 0
   },
-  "updated_at": "2026-12-19T06:28:39.401Z"
+  "updated_at": "2026-12-19T13:24:04.237Z"
 }
