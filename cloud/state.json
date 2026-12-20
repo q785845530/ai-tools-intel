@@ -3,6 +3,18 @@
   "intel": [
     {
       "source": "zhihu-search",
+      "ext_id": "2117003660672624026",
+      "title": "2026火山杯Agent创新大赛收官,111家企业探索AI业务落地 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2117003660672624026",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-20T23:40:58.447Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "zhihu-search",
       "ext_id": "2118071471037796713",
       "title": "GPT越强,具身智能越要死磕“90分” - 知乎",
       "url": "https://zhuanlan.zhihu.com/p/2118071471037796713",
@@ -22000,6 +22012,21 @@
   ],
   "articles": [
     {
+      "slug": "20261220-e0f925",
+      "kind": "deep",
+      "title": "2026火山杯Agent创新大赛收官,111家企业探索AI业务落地",
+      "dek": "【落地说】",
+      "body_md": "> 栏目：落地说 ｜ 来源：知乎 · 雷科技 ｜ [打开原文](https://zhuanlan.zhihu.com/p/2117003660672624026)\n\n## 核心观点\n1. 2026火山杯Agent创新大赛收官,111家企业探索AI业务落地\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 相关案例（站内）\n- [行云创新：AI CAD/CAE设计仿真一体化平台，多Agent串起设计仿真闭环](article-316.html)\n- [智能制造日报 | 2026-11-02：产业观察、落地说等 6 条动态](article-443.html)\n- [2026年了,AI智能体在制造业到底有没有真正落地?](article-430.html)\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：2026火山杯Agent创新大赛收官,111家企业探索AI业务落地](https://zhuanlan.zhihu.com/p/2117003660672624026)\n\n原始地址（可复制/可点击）：https://zhuanlan.zhihu.com/p/2117003660672624026\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-20T23:42:12.451Z*",
+      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2117003660672624026\"]",
+      "source_ids": "[1857]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-20T23:42:12.446Z",
+      "published_at": "2026-12-20T23:42:12.545Z",
+      "relevance": "ok"
+    },
+    {
       "slug": "20261220-ba4b22",
       "kind": "deep",
       "title": "【数据发布】2026年11月份居民消费价格同比上涨0.6%",
@@ -30296,13 +30323,13 @@
     }
   ],
   "stats": {
-    "intel": 1833,
-    "articles": 553,
+    "intel": 1834,
+    "articles": 554,
     "prevIntel": 1833,
-    "prevArticles": 550,
-    "dbIntelOk": 1833,
-    "dbArticlesOk": 553,
+    "prevArticles": 553,
+    "dbIntelOk": 1834,
+    "dbArticlesOk": 554,
     "trimmedIntel": 0
   },
-  "updated_at": "2026-12-20T20:11:15.057Z"
+  "updated_at": "2026-12-20T23:42:12.698Z"
 }
