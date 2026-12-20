@@ -3,6 +3,30 @@
   "intel": [
     {
       "source": "media-gkzhan",
+      "ext_id": "198842",
+      "title": "山西省：谷黍精量播种、玉米复合型收获等7种创新农机装备样机已开始田间试验",
+      "url": "https://www.gkzhan.com/news/detail/198842.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-20T08:23:31.731Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2117961266107098389",
+      "title": "中国人工智能产业观察周报 #004|从质检到履约 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2117961266107098389",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-20T08:22:21.745Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
       "ext_id": "198839",
       "title": "从关节模组到灵巧手｜塞拉尼斯助力具身智能机器人全链路创新",
       "url": "https://www.gkzhan.com/news/detail/198839.html",
@@ -21964,6 +21988,21 @@
   ],
   "articles": [
     {
+      "slug": "20261220-b0b4c2",
+      "kind": "deep",
+      "title": "中国人工智能产业观察周报 #004|从质检到履约",
+      "dek": "【技术前沿】",
+      "body_md": "> 栏目：技术前沿 ｜ 来源：知乎 · ppip ｜ [打开原文](https://zhuanlan.zhihu.com/p/2117961266107098389)\n\n## 核心观点\n1. 中国人工智能产业观察周报 #004|从质检到履约\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 先界定适用边界：工况（温度/节拍/材质）、数据前提（有无历史样本）、部署条件（边缘算力/网络），任一项不满足就该先做小样验证。\n- 用自有数据做 POC，验收指标在开工前白纸黑字约定（检出率/误报率/节拍），避免「演示效果好、上线不稳定」。\n\n## 相关案例（站内）\n- [智能制造日报 | 2026-11-04：产业观察、落地说、技术前沿等 7 条动态](article-397.html)\n- [智能制造日报 | 2026-11-02：产业观察、落地说等 6 条动态](article-438.html)\n- [智能制造日报 | 2026-11-05：政策风向、产业观察等 3 条动态](article-368.html)\n\n## 为什么制造业读者要关注\n技术是否成熟，不看 PPT 看产线上的稳定性。关注这类进展时，建议重点看它的适用边界：什么工况下有效，什么条件下会失效。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：中国人工智能产业观察周报 #004|从质检到履约](https://zhuanlan.zhihu.com/p/2117961266107098389)\n\n原始地址（可复制/可点击）：https://zhuanlan.zhihu.com/p/2117961266107098389\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-20T08:23:45.719Z*",
+      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2117961266107098389\"]",
+      "source_ids": "[1871]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-20T08:23:45.714Z",
+      "published_at": "2026-12-20T08:23:45.776Z",
+      "relevance": "ok"
+    },
+    {
       "slug": "20261220-b006d4",
       "kind": "deep",
       "title": "【每日科创】井松智能：利润表在收缩，资产负债表在蓄力",
@@ -30185,13 +30224,13 @@
     }
   ],
   "stats": {
-    "intel": 1830,
-    "articles": 548,
-    "prevIntel": 1828,
-    "prevArticles": 544,
-    "dbIntelOk": 1830,
-    "dbArticlesOk": 548,
+    "intel": 1832,
+    "articles": 549,
+    "prevIntel": 1830,
+    "prevArticles": 548,
+    "dbIntelOk": 1832,
+    "dbArticlesOk": 549,
     "trimmedIntel": 0
   },
-  "updated_at": "2026-12-20T02:00:44.315Z"
+  "updated_at": "2026-12-20T08:23:46.072Z"
 }
