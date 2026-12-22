@@ -2,6 +2,42 @@
   "version": 1,
   "intel": [
     {
+      "source": "zhihu-search",
+      "ext_id": "2118787960887850982",
+      "title": "新质智造 | AI+工业互联网赋能南通装备制造行业转型升级 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2118787960887850982",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-22T19:27:19.230Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2118843378083313540",
+      "title": "OpenAI 向企业开放新模型 GPT-Ada,该模型的工业场景落地价值有多大? - 知乎",
+      "url": "https://www.zhihu.com/question/2118534330460943114/answer/2118843378083313540",
+      "summary": "",
+      "points": 1,
+      "published_at": null,
+      "fetched_at": "2026-12-22T19:27:14.361Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "zhihu-hot",
+      "ext_id": "2115228937928307967",
+      "title": "美国MATCH法案对中芯国际的国内市场与产线稳定运行会构成什么实际影响？",
+      "url": "https://www.zhihu.com/question/2115228937928307967",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-22T19:27:10.821Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
       "source": "media-jc35",
       "ext_id": "96893",
       "title": "工业软件集成验证学科与技术中心技术委员会正式成立",
@@ -587,7 +623,7 @@
       "published_at": null,
       "fetched_at": "2026-12-22T03:58:58.733Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -815,7 +851,7 @@
       "published_at": null,
       "fetched_at": "2026-12-21T15:45:50.846Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -827,7 +863,7 @@
       "published_at": null,
       "fetched_at": "2026-12-21T15:45:50.846Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -839,7 +875,7 @@
       "published_at": null,
       "fetched_at": "2026-12-21T15:45:50.846Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -983,7 +1019,7 @@
       "published_at": null,
       "fetched_at": "2026-12-21T05:54:10.044Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -4415,7 +4451,7 @@
       "published_at": null,
       "fetched_at": "2026-12-11T16:35:22.776Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -9443,7 +9479,7 @@
       "published_at": null,
       "fetched_at": "2026-11-30T03:32:48.308Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -10739,7 +10775,7 @@
       "published_at": null,
       "fetched_at": "2026-11-26T12:50:49.915Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -23128,6 +23164,66 @@
   ],
   "articles": [
     {
+      "slug": "20261222-82ad56",
+      "kind": "deep",
+      "title": "中机质协走进昊志机电——昊志智造 安心可靠",
+      "dek": "【落地说】【机床商务网栏目名企在线】12月5日，2026年第十一届全国机械工业可靠性技术应用交流(研讨)大会暨第六届国家智能装备先进制造业集群创新发展大会“粤装行”标杆企",
+      "body_md": "> 栏目：落地说 ｜ 来源：机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96790.html)\n\n## 核心观点\n1. 【机床商务网栏目名企在线】12月5日，2026年第十一届全国机械工业可靠性技术应用交流(研讨)大会暨第六届国家智能装备先进制造业集群创新发展大会“粤装行”标杆企业现场学习交流活动，在昊志机电广州总部举行。\n\n## 内容概要\n【机床商务网栏目名企在线】12月5日，2026年第十一届全国机械工业可靠性技术应用交流(研讨)大会暨第六届国家智能装备先进制造业集群创新发展大会“粤装行”标杆企业现场学习交流活动，在昊志机电广州总部举行。中国\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：中机质协走进昊志机电——昊志智造 安心可靠](https://www.jc35.com/news/detail/96790.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96790.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-22T19:28:22.173Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96790.html\"]",
+      "source_ids": "[368]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-22T19:28:22.172Z",
+      "published_at": "2026-12-22T19:28:22.310Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261222-36cb2c",
+      "kind": "deep",
+      "title": "数智赋能 融合创新 探索船海产业新业态——第二届船舶工业数智化创新技术交流大会在江苏泰兴举办",
+      "dek": "【展会动态】",
+      "body_md": "> 栏目：展会动态 ｜ 来源：智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/197934.html)\n\n## 核心观点\n1. 数智赋能 融合创新 探索船海产业新业态——第二届船舶工业数智化创新技术交流大会在江苏泰兴举办\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 把发布信息转成采购清单线索：厂商集中发布的功能点，往往对应下一轮选型的必答项。\n- 对感兴趣型号记录公开参数与适配条件；展会热度不等于成熟度，要求厂商提供同工况案例。\n\n## 相关案例（站内）\n- [第二届海洋装备未来技术大会在上海长兴岛举行](article-406.html)\n- [大雄云AI OS建材行业数智化解决方案:赋能建材企业从规模赚钱走向管理赚钱](article-435.html)\n- [第十四届中国医药生物技术大会在珠海金湾圆满落幕](article-397.html)\n\n## 为什么制造业读者要关注\n展会和大会是行业风向的集中释放点。厂商集中发布什么，往往预示着下一轮采购清单里会出现什么。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：数智赋能 融合创新 探索船海产业新业态——第二届船舶工业数智化创新技术交流大会在](https://www.gkzhan.com/news/detail/197934.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/197934.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-22T19:28:22.171Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/197934.html\"]",
+      "source_ids": "[787]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-22T19:28:22.169Z",
+      "published_at": "2026-12-22T19:28:22.310Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261222-a6bdfc",
+      "kind": "deep",
+      "title": "以场景定义芯片，安路科技夯实国产FPGA产品竞争力",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202611/455073.html)\n\n## 核心观点\n1. 以场景定义芯片，安路科技夯实国产FPGA产品竞争力\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：以场景定义芯片，安路科技夯实国产FPGA产品竞争力](https://www.gongkong.com/news/202611/455073.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202611/455073.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-22T19:28:22.167Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202611/455073.html\"]",
+      "source_ids": "[895]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-22T19:28:22.163Z",
+      "published_at": "2026-12-22T19:28:22.310Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261222",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-22：落地说、产业观察、政策风向等 8 条动态",
+      "dek": "过去 48 小时 8 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 落地说\n\n**1. OpenAI 向企业开放新模型 GPT-Ada,该模型的工业场景落地价值有多大?**\n\n- OpenAI 向企业开放新模型 GPT-Ada,该模型的工业场景落地价值有多大?\n\n*来源：知乎 · 1 分* ｜ [🔗 原文](https://www.zhihu.com/question/2118534330460943114/answer/2118843378083313540)\n\n**2. 美国MATCH法案对中芯国际的国内市场与产线稳定运行会构成什么实际影响？**\n\n- 美国MATCH法案对中芯国际的国内市场与产线稳定运行会构成什么实际影响？\n\n*来源：知乎热榜* ｜ [🔗 原文](https://www.zhihu.com/question/2115228937928307967)\n\n**3. 口碑折弯成型液压机厂家推荐榜单，金属吊耳压型折弯、拉伸成型、自动化产线实力厂家选购指南**\n\n- 口碑折弯成型液压机厂家推荐榜单，金属吊耳压型折弯、拉伸成型、自动化产线实力厂家选购指南\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455979.html)\n\n## 产业观察\n\n**1. 新质智造 | AI+工业互联网赋能南通装备制造行业转型升级**\n\n- 新质智造 | AI+工业互联网赋能南通装备制造行业转型升级\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2118787960887850982)\n\n**2. 光芯片行业扩产提速，格创东智以光芯片CIM支撑规模化量产**\n\n- 光芯片行业扩产提速，格创东智以光芯片CIM支撑规模化量产\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455972.html)\n\n**3. 深耕感知，双誉加冕｜锐鹰传感以国产高端传感之力，助力仓储物流行业全面国产化**\n\n- 深耕感知，双誉加冕｜锐鹰传感以国产高端传感之力，助力仓储物流行业全面国产化\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455973.html)\n\n## 政策风向\n\n**1. 获7600万欧元支持！西门子牵头27家机构，攻坚下一代AI工厂！**\n\n- “德国的工业AI路线：从“下”往“上”找” 维科网智能制造12月21日消息，德国联邦经济与能源部近期公布一项工业AI专项资助，由西门子牵头的CoRteX-Industrial研究联盟获得约7600万欧\n\n*关键数字：「trial研究联盟获得约7600万」*\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201900-8130-30717795.html)\n\n## 技术前沿\n\n**1. 速腾聚创卡位机器人零部件：与曦元签模组供货框架协议**\n\n- 日前，速腾聚创发布公告称，该公司已与深圳市曦元机器人有限公司签订《产品及服务框架协议》，由速腾聚创集团向曦元供应具身机器人动力模组、感知模组及相关工程服务，并可按约定承接委托制造、测试验证及采购等业务\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198856.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-22T19:28:22.142Z*\n",
+      "source_urls": "[\"https://www.zhihu.com/question/2118534330460943114/answer/2118843378083313540\",\"https://zhuanlan.zhihu.com/p/2118787960887850982\",\"https://www.zhihu.com/question/2115228937928307967\",\"https://www.gongkong.com/news/202612/455979.html\",\"https://www.gongkong.com/news/202612/455972.html\",\"https://www.gongkong.com/news/202612/455973.html\",\"https://www.ofweek.com/im/2026-12/ART-201900-8130-30717795.html\",\"https://www.gkzhan.com/news/detail/198856.html\"]",
+      "source_ids": "[1965,1987,1935,70,69,68,49,82]",
+      "generator": "template-v2-manufacturing",
+      "score": 1,
+      "status": "published",
+      "created_at": "2026-12-22T19:28:22.142Z",
+      "published_at": "2026-12-22T03:59:29.280Z",
+      "relevance": "ok"
+    },
+    {
       "slug": "20261222-c480d7",
       "kind": "deep",
       "title": "出货量之后, 机器人开始计算“有效工时”",
@@ -23170,21 +23266,6 @@
       "status": "published",
       "created_at": "2026-12-22T11:47:15.530Z",
       "published_at": "2026-12-22T11:47:15.645Z",
-      "relevance": "ok"
-    },
-    {
-      "slug": "manufacturing-daily-20261222",
-      "kind": "daily",
-      "title": "智能制造日报 | 2026-12-22：产业观察、技术前沿、落地说等 8 条动态",
-      "dek": "过去 48 小时 8 条智能制造相关动态",
-      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 产业观察\n\n**1. 李开复预判2027AI趋势:不做 AI 转型的企业将大批出局**\n\n- 李开复预判2027AI趋势:不做 AI 转型的企业将大批出局\n\n*来源：知乎 · 4 分* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2118713495491499743)\n\n**2. 实力加冕，智驱发声｜大族电机双线闪耀行业盛会，载誉并进赋能高端装备国产化**\n\n- 实力加冕，智驱发声｜大族电机双线闪耀行业盛会，载誉并进赋能高端装备国产化\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455996.html)\n\n**3. 能力硬核，优势拉满！一套产品给出多行业生产运维的智慧解法**\n\n- 能力硬核，优势拉满！一套产品给出多行业生产运维的智慧解法\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/455997.html)\n\n## 技术前沿\n\n**1. 2027年智能机器人与具身智能国际会议(IREAI 2027)**\n\n- 2027年智能机器人与具身智能国际会议(IREAI 2027)\n\n*来源：知乎 · 1 分* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2106407274461786229)\n\n**2. 【港股打新】优艾智合机器人,全球工业移动操作机器人第一,打新值不值得参与?**\n\n- 【港股打新】优艾智合机器人,全球工业移动操作机器人第一,打新值不值得参与?\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2118750876152222892)\n\n## 落地说\n\n**1. 新料号上线不用提前蹲在产线上调试，看东集SEV400视觉传感器如何让汽车检测线大幅提效**\n\n- 新料号上线不用提前蹲在产线上调试，看东集SEV400视觉传感器如何让汽车检测线大幅提效\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456004.html)\n\n**2. 德国汽车业的“纠结”: 保工厂还是保能力？**\n\n- 德国汽车业的“纠结”: 保工厂还是保能力？\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201929-8420-30717744.html)\n\n**3. 当“行业冥灯”贾老板梭哈入场, 车企造人的泡沫也该出清了！**\n\n- 车企造机器人看起来很美好，比如供应链与数据复用、自带工厂和门店场景，以及高科技新兴赛道进一步抬高企业估值等。\n- 但是，这个憧憬可能在2027年迎来幻灭。\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201930-8420-30717858.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-22T11:47:15.519Z*\n",
-      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2118713495491499743\",\"https://zhuanlan.zhihu.com/p/2106407274461786229\",\"https://zhuanlan.zhihu.com/p/2118750876152222892\",\"https://www.gongkong.com/news/202612/455996.html\",\"https://www.gongkong.com/news/202612/455997.html\",\"https://www.gongkong.com/news/202612/456004.html\",\"https://www.ofweek.com/im/2026-12/ART-201929-8420-30717744.html\",\"https://www.ofweek.com/im/2026-12/ART-201930-8420-30717858.html\"]",
-      "source_ids": "[1919,1968,1963,1993,1991,1985,2009,2006]",
-      "generator": "template-v2-manufacturing",
-      "score": 4,
-      "status": "published",
-      "created_at": "2026-12-22T11:47:15.519Z",
-      "published_at": "2026-12-22T03:59:29.280Z",
       "relevance": "ok"
     },
     {
@@ -31694,13 +31775,13 @@
     }
   ],
   "stats": {
-    "intel": 1927,
-    "articles": 571,
-    "prevIntel": 1898,
-    "prevArticles": 568,
-    "dbIntelOk": 1927,
-    "dbArticlesOk": 571,
+    "intel": 1930,
+    "articles": 574,
+    "prevIntel": 1927,
+    "prevArticles": 571,
+    "dbIntelOk": 1930,
+    "dbArticlesOk": 574,
     "trimmedIntel": 0
   },
-  "updated_at": "2026-12-22T11:47:15.914Z"
+  "updated_at": "2026-12-22T19:28:22.702Z"
 }
