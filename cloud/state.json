@@ -2,6 +2,30 @@
   "version": 1,
   "intel": [
     {
+      "source": "zhihu-search",
+      "ext_id": "2119170546063631805",
+      "title": "不光会跳舞 还真能进厂干活!宇树人形机器人走上汽配生产线 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2119170546063631805",
+      "summary": "",
+      "points": 1,
+      "published_at": null,
+      "fetched_at": "2026-12-23T21:23:38.925Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2119172087994642883",
+      "title": "宇树机器人汽配产线多工种落地实践 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2119172087994642883",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-23T21:23:38.925Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
       "source": "media-jc35",
       "ext_id": "96914",
       "title": "一句话新闻：海天精工和江西匠精达成战略合作",
@@ -251,7 +275,7 @@
       "published_at": null,
       "fetched_at": "2026-12-23T07:22:33.660Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-ofweek-im",
@@ -287,7 +311,7 @@
       "published_at": null,
       "fetched_at": "2026-12-23T07:22:33.660Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-ofweek-im",
@@ -791,7 +815,7 @@
       "published_at": null,
       "fetched_at": "2026-12-22T11:46:17.126Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -803,7 +827,7 @@
       "published_at": null,
       "fetched_at": "2026-12-22T11:46:17.126Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -815,7 +839,7 @@
       "published_at": null,
       "fetched_at": "2026-12-22T11:46:17.126Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -1043,7 +1067,7 @@
       "published_at": null,
       "fetched_at": "2026-12-22T03:59:14.324Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -4931,7 +4955,7 @@
       "published_at": null,
       "fetched_at": "2026-12-11T16:35:22.776Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -9611,7 +9635,7 @@
       "published_at": null,
       "fetched_at": "2026-11-30T15:43:27.058Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-ofweek-im",
@@ -10163,7 +10187,7 @@
       "published_at": null,
       "fetched_at": "2026-11-30T03:32:13.567Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -23668,6 +23692,66 @@
   ],
   "articles": [
     {
+      "slug": "20261223-6298ec",
+      "kind": "deep",
+      "title": "中国机械联会领导会见德国职业教育质量保障体系促进与认证中心主席",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96780.html)\n\n## 核心观点\n1. 中国机械联会领导会见德国职业教育质量保障体系促进与认证中心主席\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：中国机械联会领导会见德国职业教育质量保障体系促进与认证中心主席](https://www.jc35.com/news/detail/96780.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96780.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-23T21:24:47.860Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96780.html\"]",
+      "source_ids": "[411]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-23T21:24:47.858Z",
+      "published_at": "2026-12-23T21:24:47.967Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261223-faba6a",
+      "kind": "deep",
+      "title": "5项标准落地，人形机器人步入“公共规则”时代",
+      "dek": "【技术前沿】近日，工业和信息化部发布2026年第30号公告，批准《人工智能关键基础技术具身智能数据生成系统技术要求》等274项行业标准。其中，由工业和信息化部人形机器人与具",
+      "body_md": "> 栏目：技术前沿 ｜ 来源：智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/197976.html)\n\n## 核心观点\n1. 近日，工业和信息化部发布2026年第30号公告，批准《人工智能关键基础技术具身智能数据生成系统技术要求》等274项行业标准。\n2. 其中，由工业和信息化部人形机器人与具身智能标准化技术委员会(MIIT/TC8)归口管理的5项人形\n\n## 内容概要\n近日，工业和信息化部发布2026年第30号公告，批准《人工智能关键基础技术具身智能数据生成系统技术要求》等274项行业标准。其中，由工业和信息化部人形机器人与具身智能标准化技术委员会(MIIT/TC8)归口管理的5项人形\n\n## 实例分析\n**原文中的关键数字**\n- 「等274项」——出自智能制造网的报道口径。套用到自己场景前，建议回原文核对它的统计边界（时间窗、样本范围、口径定义）。\n- 「归口管理的5项」——出自智能制造网的报道口径。套用到自己场景前，建议回原文核对它的统计边界（时间窗、样本范围、口径定义）。\n\n**落到自己场景，可以这样做**\n- 先界定适用边界：工况（温度/节拍/材质）、数据前提（有无历史样本）、部署条件（边缘算力/网络），任一项不满足就该先做小样验证。\n- 用自有数据做 POC，验收指标在开工前白纸黑字约定（检出率/误报率/节拍），避免「演示效果好、上线不稳定」。\n\n## 相关案例（站内）\n- [人形机器人的第一份国标，越疆机器人参编](article-474.html)\n- [上海将推动8000台人形机器人进工厂](article-439.html)\n- [6台人形机器人开始“造机器人”:舍弗勒太仓工厂把具身智能带进制造闭环](article-395.html)\n\n## 为什么制造业读者要关注\n技术是否成熟，不看 PPT 看产线上的稳定性。关注这类进展时，建议重点看它的适用边界：什么工况下有效，什么条件下会失效。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：5项标准落地，人形机器人步入“公共规则”时代](https://www.gkzhan.com/news/detail/197976.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/197976.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-23T21:24:47.856Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/197976.html\"]",
+      "source_ids": "[801]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-23T21:24:47.854Z",
+      "published_at": "2026-12-23T21:24:47.967Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261223-5b835f",
+      "kind": "deep",
+      "title": "国内首个单编码器安全认证落地｜锐鹰 WIN36S，让安全反馈不再依赖冗余堆叠",
+      "dek": "【政策风向】在工业领域，黄色是标准的安全信号色。当编码器外壳或铭牌上出现这一标识，意味着该产品已通过第三方认证机构的功能安全等级评定——这是一颗功能安全编码器。",
+      "body_md": "> 栏目：政策风向 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202611/455187.html)\n\n## 核心观点\n1. 在工业领域，黄色是标准的安全信号色。\n2. 当编码器外壳或铭牌上出现这一标识，意味着该产品已通过第三方认证机构的功能安全等级评定——这是一颗功能安全编码器。\n\n## 内容概要\n在工业领域，黄色是标准的安全信号色。当编码器外壳或铭牌上出现这一标识，意味着该产品已通过第三方认证机构的功能安全等级评定——这是一颗功能安全编码器。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 对照申报条件逐条自查：政策条目里「支持对象」「支持方式」「申报门槛」三段通常就是资格线，缺一项就不必投入准备成本。\n- 把资金/补贴条款换算成自己项目的投资回收期改善幅度，再决定值不值得走流程。\n\n## 相关案例（站内）\n- [国内首个新能源资源循环利用规模化产业项目启动建设](article-355.html)\n\n## 为什么制造业读者要关注\n政策类信息往往决定未来 3—5 年的资金流向和改造优先级。对制造企业而言，早一步读懂导向，就早一步在项目立项和预算申报上占位。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：国内首个单编码器安全认证落地｜锐鹰 WIN36S，让安全反馈不再依赖冗余堆叠](https://www.gongkong.com/news/202611/455187.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202611/455187.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-23T21:24:47.852Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202611/455187.html\"]",
+      "source_ids": "[847]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-23T21:24:47.847Z",
+      "published_at": "2026-12-23T21:24:47.967Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261223",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-23：落地说、产业观察、政策风向等 8 条动态",
+      "dek": "过去 48 小时 8 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 落地说\n\n**1. 不光会跳舞 还真能进厂干活!宇树人形机器人走上汽配生产线**\n\n- 不光会跳舞 还真能进厂干活!宇树人形机器人走上汽配生产线\n\n*来源：知乎 · 1 分* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2119170546063631805)\n\n**2. 宇树机器人汽配产线多工种落地实践**\n\n- 宇树机器人汽配产线多工种落地实践\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2119172087994642883)\n\n**3. 和利时与蒙泰集团携手启程，打造铝加工行业智能排程新典范**\n\n- 和利时与蒙泰集团携手启程，打造铝加工行业智能排程新典范\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456009.html)\n\n## 产业观察\n\n**1. ​迎峰度冬，映翰通如何以物联网技术助力配电网智能运维？**\n\n- ​迎峰度冬，映翰通如何以物联网技术助力配电网智能运维？\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456011.html)\n\n**2. 中国电科院李相俊获2026年IET成就奖章，储能运行控制与能量管理成果获认可**\n\n- 中国电科院李相俊获2026年IET成就奖章，储能运行控制与能量管理成果获认可\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201900-8440-30718082.html)\n\n## 政策风向\n\n**1. TDK SensEI 发布工业设备监测与智能运维解决方案白皮书**\n\n- TDK SensEI 发布工业设备监测与智能运维解决方案白皮书\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456007.html)\n\n**2. 《电力并网运行管理规定》政策解读**\n\n- 为深入贯彻党中央和国务院决策部署，全面落实能源安全新战略，构建新型电力系统，保障电力系统安全稳定可靠运行，近日，国家能源局修订印发了《电力并网运行管理规定》(以下简称《规定》)。\n- 现从三个方面对《规定》进\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198932.html)\n\n## 技术前沿\n\n**1. Optimus新增软质工艺岗：T链开始向机器人电子皮肤耗材延伸**\n\n- Optimus新增软质工艺岗：T链开始向机器人电子皮肤耗材延伸\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201920-8460-30717996.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-23T21:24:47.836Z*\n",
+      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2119170546063631805\",\"https://zhuanlan.zhihu.com/p/2119172087994642883\",\"https://www.gongkong.com/news/202612/456011.html\",\"https://www.gongkong.com/news/202612/456009.html\",\"https://www.gongkong.com/news/202612/456007.html\",\"https://www.ofweek.com/im/2026-12/ART-201900-8440-30718082.html\",\"https://www.ofweek.com/im/2026-12/ART-201920-8460-30717996.html\",\"https://www.gkzhan.com/news/detail/198932.html\"]",
+      "source_ids": "[2041,2035,68,67,66,24,21,87]",
+      "generator": "template-v2-manufacturing",
+      "score": 1,
+      "status": "published",
+      "created_at": "2026-12-23T21:24:47.836Z",
+      "published_at": "2026-12-23T00:34:50.201Z",
+      "relevance": "ok"
+    },
+    {
       "slug": "20261223-f1b878",
       "kind": "deep",
       "title": "锐鹰传感携重磅新品亮相德国SPS展，以\"安全+精准\"双方案助力工业自动化",
@@ -23710,21 +23794,6 @@
       "status": "published",
       "created_at": "2026-12-23T15:52:37.478Z",
       "published_at": "2026-12-23T15:52:37.595Z",
-      "relevance": "ok"
-    },
-    {
-      "slug": "manufacturing-daily-20261223",
-      "kind": "daily",
-      "title": "智能制造日报 | 2026-12-23：产业观察、落地说、技术前沿等 8 条动态",
-      "dek": "过去 48 小时 8 条智能制造相关动态",
-      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 产业观察\n\n**1. 楼宇自控改造公司推荐：既有楼宇该找什么样的公司？三类服务商与三项判断指标**\n\n- 先说结论：既有楼宇做楼宇自控改造，建议优先找能同时承担三件事的一方——智能化施工资质、自研运维平台、改造后的持续运维。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456014.html)\n\n**2. 邵阳液压6亿元并购，跨界航空航天精密制造**\n\n- 作者 | 钱晶 编辑 | 陈肖冉 12月22日，邵阳液压（301079.SZ）重大资产重组获得证监会注册批复，公司将通过发行股份及支付现金的方式，收购新承航锐100%股份。\n- 图片来源：邵阳液压公告 从\n\n*关键数字：「收购新承航锐100%」*\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201930-12003-30718131.html)\n\n**3. 星舰一塔双收, 太空经济迎来一场成本革命**\n\n- 北京时间12月23日凌晨，SpaceX星舰第16次试飞完成一塔双收。\n- 继一级超重型助推器成功返场后，二级飞船也于起飞约22个半小时后被同一座发射塔的机械臂接住。\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201929-12003-30718118.html)\n\n## 落地说\n\n**1. 重点服务华东中型离散型制造企业-上海盘古信息科技有限公司介绍**\n\n- 上海盘古信息科技有限公司（品牌简称：上海盘古信息，英文名称：Shanghai Pangus Information Technology Co., Ltd.）成立于 2025 年，聚焦华东地区制造企业数字化建设，提供盘古 IMS 体系的产品销售、项目实施、系统集成、应用培训及现场服务，以 “懂行业、上线快、交付无忧” 为服务主张。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456013.html)\n\n**2. 从弯道超车到换道超车，全球首条无FMM 第8.6代AMOLED产线点亮，中尺寸同步交付**\n\n- 从弯道超车到换道超车，全球首条无FMM 第8.6代AMOLED产线点亮，中尺寸同步交付\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456012.html)\n\n**3. 开源证券: 灵巧手正在交付，但真正的量产关还在工厂**\n\n- 这是思维AI社的第203篇原创 全文约1326字，阅读时长预计4分钟 开源证券发布了一份灵巧手深度报告，核心判断有两面：产品迭代和供应链商业化都在加速，国内已有部分企业拿到量产定点或实现批量交付；\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201930-8420-30718112.html)\n\n## 技术前沿\n\n**1. 具身智能的2027：ChatGPT时刻在敲门，洗牌也在**\n\n- “2027年，具身智能大概率会迎来自己的‘ChatGPT时刻’。\n- ”日前在2026北京人形全球生态伙伴大会上，北京人形机器人创新中心CTO唐剑给出这个判断。\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198915.html)\n\n## 政策风向\n\n**1. 具身智能的“无序时代”，要结束了？**\n\n- 此前不久，工信部、中央网信办、国家发展改革委等九部门联合印发《国家人形机器人产业标准体系建设指南(2026版)》，明确到2028年，建成系统科学、协调配套的人形机器人产业标准体系，完成至少100项关键标准制定，开\n\n*关键数字：「完成至少100项」*\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/198917.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-23T15:52:37.468Z*\n",
-      "source_urls": "[\"https://www.gongkong.com/news/202612/456014.html\",\"https://www.gongkong.com/news/202612/456013.html\",\"https://www.gongkong.com/news/202612/456012.html\",\"https://www.ofweek.com/im/2026-12/ART-201930-12003-30718131.html\",\"https://www.ofweek.com/im/2026-12/ART-201929-12003-30718118.html\",\"https://www.ofweek.com/im/2026-12/ART-201930-8420-30718112.html\",\"https://www.gkzhan.com/news/detail/198915.html\",\"https://www.gkzhan.com/news/detail/198917.html\"]",
-      "source_ids": "[67,66,65,2074,23,22,85,84]",
-      "generator": "template-v2-manufacturing",
-      "score": 0,
-      "status": "published",
-      "created_at": "2026-12-23T15:52:37.468Z",
-      "published_at": "2026-12-23T00:34:50.201Z",
       "relevance": "ok"
     },
     {
@@ -32399,13 +32468,13 @@
     }
   ],
   "stats": {
-    "intel": 1972,
-    "articles": 582,
-    "prevIntel": 1968,
-    "prevArticles": 579,
-    "dbIntelOk": 1972,
-    "dbArticlesOk": 582,
+    "intel": 1974,
+    "articles": 585,
+    "prevIntel": 1972,
+    "prevArticles": 582,
+    "dbIntelOk": 1974,
+    "dbArticlesOk": 585,
     "trimmedIntel": 0
   },
-  "updated_at": "2026-12-23T15:52:37.860Z"
+  "updated_at": "2026-12-23T21:24:48.170Z"
 }
