@@ -2,6 +2,222 @@
   "version": 1,
   "intel": [
     {
+      "source": "media-gkzhan",
+      "ext_id": "199037",
+      "title": "围绕泰国榴莲产业链智能化升级，麦麦科技集团拿下超亿元三年订单！",
+      "url": "https://www.gkzhan.com/news/detail/199037.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T02:45:21.255Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199039",
+      "title": "晓悟智能与中力股份达成战略合作，加速工业具身智能规模化落地",
+      "url": "https://www.gkzhan.com/news/detail/199039.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T02:45:21.255Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199028",
+      "title": "具身智能规模化前夜，别只盯着增长叙事了",
+      "url": "https://www.gkzhan.com/news/detail/199028.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T02:45:21.255Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199021",
+      "title": "人工智能赋能纺织工业高质量发展研究报告(2026年)",
+      "url": "https://www.gkzhan.com/news/detail/199021.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T02:45:21.255Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199022",
+      "title": "“低空智能及安全发展联合研究计划”正式启动",
+      "url": "https://www.gkzhan.com/news/detail/199022.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T02:45:21.255Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199038",
+      "title": "2026年浙江省人工智能应用服务商名单公布",
+      "url": "https://www.gkzhan.com/news/detail/199038.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T02:45:21.255Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "456032",
+      "title": "工业插头和家用插头到底差在哪？不只是“更结实”",
+      "url": "https://www.gongkong.com/news/202612/456032.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T02:44:44.211Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "456033",
+      "title": "蓝色工业插头是220V，红色工业插头是380V？颜色代码的底层逻辑",
+      "url": "https://www.gongkong.com/news/202612/456033.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T02:44:44.211Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "456034",
+      "title": "16A、32A、63A、125A：工业插座的电流台阶是怎么定的",
+      "url": "https://www.gongkong.com/news/202612/456034.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T02:44:44.211Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "456035",
+      "title": "工业插头3芯、4芯、5芯：极数选错，设备到了也接不上",
+      "url": "https://www.gongkong.com/news/202612/456035.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T02:44:44.211Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "456045",
+      "title": "老旧产线接入 IoT 温振监控与故障预警后，怎样自动衔接维修工单？",
+      "url": "https://www.gongkong.com/news/202612/456045.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T02:44:44.211Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "456046",
+      "title": "易番番ERP：面向国内进口工业品贸易的垂直化管理工具",
+      "url": "https://www.gongkong.com/news/202612/456046.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T02:44:44.211Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "456048",
+      "title": "口碑好的汽车底盘护板冲压液压机厂家推荐，护板拉伸翻边整形、自动化产线实力厂家选购指南",
+      "url": "https://www.gongkong.com/news/202612/456048.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T02:44:44.211Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "456049",
+      "title": "瑞讯科技接口、算力与定制底板匹配边界",
+      "url": "https://www.gongkong.com/news/202612/456049.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T02:44:44.211Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "456050",
+      "title": "工业自动化设备如何选择大电流连接器？从载流能力、温升控制到抗振锁紧",
+      "url": "https://www.gongkong.com/news/202612/456050.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T02:44:44.211Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "456053",
+      "title": "IP68/IPX9K工业防水连接器厂家如何选择？从六个维度评估航空插头供应商",
+      "url": "https://www.gongkong.com/news/202612/456053.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T02:44:44.211Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2119085852773048773",
+      "title": "基于NVIDIA Jetson Thor的具身智能机器人全栈参考设计落地 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2119085852773048773",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T02:44:25.939Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2119364373001024273",
+      "title": "新质智造 | AI+工业互联网赋能泉州石化化工行业数智跃升 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2119364373001024273",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T02:44:23.311Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
       "source": "zhihu-search",
       "ext_id": "2119170546063631805",
       "title": "不光会跳舞 还真能进厂干活!宇树人形机器人走上汽配生产线 - 知乎",
@@ -299,7 +515,7 @@
       "published_at": null,
       "fetched_at": "2026-12-23T07:22:33.660Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-ofweek-im",
@@ -323,7 +539,7 @@
       "published_at": null,
       "fetched_at": "2026-12-23T07:22:33.660Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-ofweek-im",
@@ -4799,7 +5015,7 @@
       "published_at": null,
       "fetched_at": "2026-12-12T08:51:36.478Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -23692,6 +23908,66 @@
   ],
   "articles": [
     {
+      "slug": "20261224-cae809",
+      "kind": "deep",
+      "title": "中国机械工业联合会五届九次理事会在苏州召开",
+      "dek": "【产业观察】【机床商务网栏目国内新闻】2026年12月3日，中国机械工业联合会(以下简称“中国机械联”)五届九次理事会在苏州召开。中国机械联党委书记、会长徐念沙，党委副书记",
+      "body_md": "> 栏目：产业观察 ｜ 来源：机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96804.html)\n\n## 核心观点\n1. 【机床商务网栏目国内新闻】2026年12月3日，中国机械工业联合会(以下简称“中国机械联”)五届九次理事会在苏州召开。\n2. 中国机械联党委书记、会长徐念沙，党委副书记、副会长张文宏，原监事长薛一平，党委常委、副会长\n\n## 内容概要\n【机床商务网栏目国内新闻】2026年12月3日，中国机械工业联合会(以下简称“中国机械联”)五届九次理事会在苏州召开。中国机械联党委书记、会长徐念沙，党委副书记、副会长张文宏，原监事长薛一平，党委常委、副会长\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：中国机械工业联合会五届九次理事会在苏州召开](https://www.jc35.com/news/detail/96804.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96804.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-24T02:45:38.060Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96804.html\"]",
+      "source_ids": "[400]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-24T02:45:38.059Z",
+      "published_at": "2026-12-24T02:45:38.144Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261224-0b0876",
+      "kind": "deep",
+      "title": "16A、32A、63A、125A：工业插座的电流台阶是怎么定的",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：工控网 · 工控网 ｜ [打开原文](https://www.gongkong.com/news/202612/456034.html)\n\n## 核心观点\n1. 16A、32A、63A、125A：工业插座的电流台阶是怎么定的\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：16A、32A、63A、125A：工业插座的电流台阶是怎么定的](https://www.gongkong.com/news/202612/456034.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202612/456034.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-24T02:45:38.057Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202612/456034.html\"]",
+      "source_ids": "[2066]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-24T02:45:38.055Z",
+      "published_at": "2026-12-24T02:45:38.144Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261224-98a3e2",
+      "kind": "deep",
+      "title": "围绕泰国榴莲产业链智能化升级，麦麦科技集团拿下超亿元三年订单！",
+      "dek": "【落地说】",
+      "body_md": "> 栏目：落地说 ｜ 来源：智能制造网 · 智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/199037.html)\n\n## 核心观点\n1. 围绕泰国榴莲产业链智能化升级，麦麦科技集团拿下超亿元三年订单！\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：围绕泰国榴莲产业链智能化升级，麦麦科技集团拿下超亿元三年订单！](https://www.gkzhan.com/news/detail/199037.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/199037.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-24T02:45:38.054Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/199037.html\"]",
+      "source_ids": "[2142]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-24T02:45:38.050Z",
+      "published_at": "2026-12-24T02:45:38.144Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261224",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-24：技术前沿、产业观察、落地说等 8 条动态",
+      "dek": "过去 48 小时 8 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 技术前沿\n\n**1. 基于NVIDIA Jetson Thor的具身智能机器人全栈参考设计落地**\n\n- 基于NVIDIA Jetson Thor的具身智能机器人全栈参考设计落地\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2119085852773048773)\n\n**2. 具身智能规模化前夜，别只盯着增长叙事了**\n\n- 具身智能规模化前夜，别只盯着增长叙事了\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199028.html)\n\n## 产业观察\n\n**1. 新质智造 | AI+工业互联网赋能泉州石化化工行业数智跃升**\n\n- 新质智造 | AI+工业互联网赋能泉州石化化工行业数智跃升\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2119364373001024273)\n\n**2. 工业插头和家用插头到底差在哪？不只是“更结实”**\n\n- 工业插头和家用插头到底差在哪？不只是“更结实”\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456032.html)\n\n**3. 蓝色工业插头是220V，红色工业插头是380V？颜色代码的底层逻辑**\n\n- 蓝色工业插头是220V，红色工业插头是380V？颜色代码的底层逻辑\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456033.html)\n\n## 落地说\n\n**1. 老旧产线接入 IoT 温振监控与故障预警后，怎样自动衔接维修工单？**\n\n- 老旧产线接入 IoT 温振监控与故障预警后，怎样自动衔接维修工单？\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456045.html)\n\n**2. 京东注资追觅：20亿元传闻背后，刘强东看中了什么？**\n\n- 作 者 | 青言了解更多金融信息 | BT财经数据通正文共计2537字，预计阅读时长9分钟 一度将商业版图扩张至汽车、手机等多个领域的追觅科技，如今迎来了来自京东的救援。\n- 12月22日，京东集团宣布决\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201930-12003-30718098.html)\n\n**3. 机器人零部件加工设备，高成长+高盈利的10家企业**\n\n- 机器人零部件加工设备，高成长+高盈利的10家企业\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201930-8420-30718051.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-24T02:45:38.040Z*\n",
+      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2119085852773048773\",\"https://zhuanlan.zhihu.com/p/2119364373001024273\",\"https://www.gongkong.com/news/202612/456032.html\",\"https://www.gongkong.com/news/202612/456033.html\",\"https://www.gongkong.com/news/202612/456045.html\",\"https://www.ofweek.com/im/2026-12/ART-201930-12003-30718098.html\",\"https://www.ofweek.com/im/2026-12/ART-201930-8420-30718051.html\",\"https://www.gkzhan.com/news/detail/199028.html\"]",
+      "source_ids": "[2038,2031,2068,2067,2059,27,25,2133]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-24T02:45:38.040Z",
+      "published_at": "2026-12-24T02:45:38.144Z",
+      "relevance": "ok"
+    },
+    {
       "slug": "20261223-6298ec",
       "kind": "deep",
       "title": "中国机械联会领导会见德国职业教育质量保障体系促进与认证中心主席",
@@ -32468,13 +32744,13 @@
     }
   ],
   "stats": {
-    "intel": 1974,
-    "articles": 585,
-    "prevIntel": 1972,
-    "prevArticles": 582,
-    "dbIntelOk": 1974,
-    "dbArticlesOk": 585,
+    "intel": 1992,
+    "articles": 589,
+    "prevIntel": 1974,
+    "prevArticles": 585,
+    "dbIntelOk": 1992,
+    "dbArticlesOk": 589,
     "trimmedIntel": 0
   },
-  "updated_at": "2026-12-23T21:24:48.170Z"
+  "updated_at": "2026-12-24T02:45:38.321Z"
 }
