@@ -2,6 +2,186 @@
   "version": 1,
   "intel": [
     {
+      "source": "media-jc35",
+      "ext_id": "96921",
+      "title": "12.5米超大型机床回转台直驱系统正式交付",
+      "url": "https://www.jc35.com/news/detail/96921.html",
+      "summary": "【机床商务网栏目名企在线】12月21日，由济南菲仕智能电驱技术有限公司研制的12.5米超大型车铣复合机床回转台直驱系统，在济南二机床D10车间顺利交付。菲仕技术公司董事长任文杰，济南二机床董事长卢庆亮、总经理冯",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T10:40:35.057Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199074",
+      "title": "驰库能源、国元证券、中联基金三方联合发力网侧储能！",
+      "url": "https://www.gkzhan.com/news/detail/199074.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T10:40:17.953Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199082",
+      "title": "行之途完成Pre-A轮融资，加速配送机器人在社区场景下的商业化应用",
+      "url": "https://www.gkzhan.com/news/detail/199082.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T10:40:17.953Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199040",
+      "title": "太空算力产业图谱全景呈现我国太空算力全产业链发展格局",
+      "url": "https://www.gkzhan.com/news/detail/199040.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T10:40:17.953Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199049",
+      "title": "标准共建、生态协同、应用突破，国产算力迎来体系化创新",
+      "url": "https://www.gkzhan.com/news/detail/199049.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T10:40:17.953Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199057",
+      "title": "生物制造高性能分离纯化装备创新任务揭榜挂帅入围揭榜单位公示",
+      "url": "https://www.gkzhan.com/news/detail/199057.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T10:40:17.953Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199033",
+      "title": "1.09亿收购！新迅达切入红外光电传感赛道",
+      "url": "https://www.gkzhan.com/news/detail/199033.html",
+      "summary": "12月21日晚间，新迅达(300518)发布对外投资收购公告，公司计划通过增资+受让老股组合方式，取得北京英孚瑞半导体科技有限公司控制权，交易合计对价约1.09亿元。交易落地后，标的将纳入上市公司合并报表，助力公司完",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T10:40:17.953Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199031",
+      "title": "宇树G1-D双臂人形机器人汽配产线多工种落地实践",
+      "url": "https://www.gkzhan.com/news/detail/199031.html",
+      "summary": "前段时间，宇树科技成功将G1-D双臂人形机器人部署到汽配工厂，承担汽车零部件生产中的多任务多个工件上料与下料作业。客户作为汽车座舱内饰件供应商，产品覆盖乘用车座椅、头枕、扶手等多个品类。在零部件生产现场，",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T10:40:17.953Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199056",
+      "title": "让机器人读懂三维图纸，焜傲钢结构智能焊接解决方案",
+      "url": "https://www.gkzhan.com/news/detail/199056.html",
+      "summary": "在钢结构生产车间，钢梁、牛腿、檩托板等构件规格多、尺寸差异大，焊缝位置也不尽相同。传统机器人焊接往往需要针对不同工件进行示教编程，遇到频繁换型的生产任务，前期准备就要花费不少时间。图片来源：焜傲机器人",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T10:40:17.953Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199043",
+      "title": "政策利好落地！机器人等迎来民企参与国家重大项目新窗口",
+      "url": "https://www.gkzhan.com/news/detail/199043.html",
+      "summary": "为贯彻党中央和国务院决策部署，拓展民间投资空间，促进民营经济发展壮大，经国务院同意，近日，国家发展改革委、科技部、工业和信息化部、自然资源部、住房城乡建设部、交通运输部、水利部、国家能源局联合印发《关",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T10:40:17.953Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199079",
+      "title": "“人形机器人”概念掀涨停潮！又有6家A股公司切入赛道",
+      "url": "https://www.gkzhan.com/news/detail/199079.html",
+      "summary": "随着人形机器人产业化进程提速，A股产业链公司正加快向该赛道延伸布局。从高端装备、汽车零部件到电驱系统、PCB及材料供应链，越来越多上市公司通过产品落地、业务拓展或战略合作切入“人形机器人”概念。据同花顺数",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T10:40:17.953Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "456060",
+      "title": "以“芯”进阶：爱普生S3200打印头开启数码印花工业级新周期",
+      "url": "https://www.gongkong.com/news/202612/456060.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T10:39:48.969Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "456061",
+      "title": "物原科技发布 TensorAxiom，实现千倍仿真加速，20 分钟内完成 AI 闭环工业设计优化",
+      "url": "https://www.gongkong.com/news/202612/456061.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T10:39:48.969Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "456063",
+      "title": "施耐德电气智算中心配电方案推荐：GPU 容量估算与设备用量规划",
+      "url": "https://www.gongkong.com/news/202612/456063.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T10:39:48.969Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "456068",
+      "title": "和利时火电行业工程建设捷报频传",
+      "url": "https://www.gongkong.com/news/202612/456068.html",
+      "summary": "近期，和利时火电领域核心控制装备全栈自主可控技术实现批量落地，多个重点工程项目机组集中完成168小时满负荷试运投产，集中交付能力得到实战验证，为各地能源保供与绿色低碳转型注入坚实动力。",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-24T10:39:48.969Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
       "source": "media-gkzhan",
       "ext_id": "199037",
       "title": "围绕泰国榴莲产业链智能化升级，麦麦科技集团拿下超亿元三年订单！",
@@ -479,7 +659,7 @@
       "published_at": null,
       "fetched_at": "2026-12-23T07:22:33.660Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-ofweek-im",
@@ -5003,7 +5183,7 @@
       "published_at": null,
       "fetched_at": "2026-12-12T08:51:36.478Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -23820,93 +24000,69 @@
       "fetched_at": "2026-10-25T13:59:32.344Z",
       "relevance": "ok",
       "used": 1
-    },
-    {
-      "source": "zhihu-search",
-      "ext_id": "2090835773541172549",
-      "title": "2026年了,AI智能体在制造业到底有没有真正落地? - 知乎",
-      "url": "https://www.zhihu.com/question/2031303046278402525/answer/2090835773541172549",
-      "summary": "",
-      "points": 5,
-      "published_at": null,
-      "fetched_at": "2026-10-25T13:59:32.344Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "zhihu-search",
-      "ext_id": "2091259651501331733",
-      "title": "2025-2026年中国制造业AI项目落地全景观察(万字长文) - 知乎",
-      "url": "https://zhuanlan.zhihu.com/p/2091259651501331733",
-      "summary": "",
-      "points": 2,
-      "published_at": null,
-      "fetched_at": "2026-10-25T13:59:32.344Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "zhihu-search",
-      "ext_id": "2094340666373547805",
-      "title": "人工智能深度赋能制造业,如何有效克服 AI 落地中的挑战? - 知乎",
-      "url": "https://www.zhihu.com/question/1999683535431295034/answer/2094340666373547805",
-      "summary": "",
-      "points": 2,
-      "published_at": null,
-      "fetched_at": "2026-10-25T13:59:32.344Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "zhihu-search",
-      "ext_id": "2093131814659416410",
-      "title": "给3万家工厂装上“AI大脑”,黑湖科技工博会工业AI规模落地 - 知乎",
-      "url": "https://zhuanlan.zhihu.com/p/2093131814659416410",
-      "summary": "",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T13:59:32.344Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "zhihu-search",
-      "ext_id": "2093637326303924553",
-      "title": "智启边缘 AI|研华正式发布WISE 工业智能站,构建企业级工业 AI 大脑 - 知乎",
-      "url": "https://zhuanlan.zhihu.com/p/2093637326303924553",
-      "summary": "",
-      "points": 1,
-      "published_at": null,
-      "fetched_at": "2026-10-25T13:59:32.344Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "zhihu-search",
-      "ext_id": "2093329973331357951",
-      "title": "卡奥斯探索工业AI新革命:从“工业大脑”向“智能伙伴”升级|山东人工智能垂域大模型系列报道 - 知乎",
-      "url": "https://zhuanlan.zhihu.com/p/2093329973331357951",
-      "summary": "",
-      "points": 1,
-      "published_at": null,
-      "fetched_at": "2026-10-25T13:59:32.344Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "zhihu-search",
-      "ext_id": "2094207652469404058",
-      "title": "梅卡曼德亮相工博会 服务“人工智能+制造”规模化落地 - 知乎",
-      "url": "https://zhuanlan.zhihu.com/p/2094207652469404058",
-      "summary": "",
-      "points": 1,
-      "published_at": null,
-      "fetched_at": "2026-10-25T13:59:32.344Z",
-      "relevance": "ok",
-      "used": 1
     }
   ],
   "articles": [
+    {
+      "slug": "20261224-9cc874",
+      "kind": "deep",
+      "title": "2026机械工业科技工作会顺利举办",
+      "dek": "【展会动态】【机床商务网栏目机床会议】2026装备制造业发展大会于12月3日-6日在苏州举办。大会以",
+      "body_md": "> 栏目：展会动态 ｜ 来源：机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96803.html)\n\n## 核心观点\n1. 【机床商务网栏目机床会议】2026装备制造业发展大会于12月3日-6日在苏州举办。\n\n## 内容概要\n【机床商务网栏目机床会议】2026装备制造业发展大会于12月3日-6日在苏州举办。大会以\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 把发布信息转成采购清单线索：厂商集中发布的功能点，往往对应下一轮选型的必答项。\n- 对感兴趣型号记录公开参数与适配条件；展会热度不等于成熟度，要求厂商提供同工况案例。\n\n## 相关案例（站内）\n- [2026工博会 | 具脑磐石携手智动力发布工业重载人形解决方案](article-455.html)\n- [智能制造日报 | 2026-11-02：产业观察、落地说等 6 条动态](article-479.html)\n- [2026年了,AI智能体在制造业到底有没有真正落地?](article-466.html)\n\n## 为什么制造业读者要关注\n展会和大会是行业风向的集中释放点。厂商集中发布什么，往往预示着下一轮采购清单里会出现什么。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：2026机械工业科技工作会顺利举办](https://www.jc35.com/news/detail/96803.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96803.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-24T10:40:37.888Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96803.html\"]",
+      "source_ids": "[417]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-24T10:40:37.887Z",
+      "published_at": "2026-12-24T10:40:37.962Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261224-1e33cb",
+      "kind": "deep",
+      "title": "和利时火电行业工程建设捷报频传",
+      "dek": "【落地说】近期，和利时火电领域核心控制装备全栈自主可控技术实现批量落地，多个重点工程项目机组集中完成168小时满负荷试运投产，集中交付能力得到实战验证，为各地能源保供与绿",
+      "body_md": "> 栏目：落地说 ｜ 来源：工控网 · 工控网 ｜ [打开原文](https://www.gongkong.com/news/202612/456068.html)\n\n## 核心观点\n1. 近期，和利时火电领域核心控制装备全栈自主可控技术实现批量落地，多个重点工程项目机组集中完成168小时满负荷试运投产，集中交付能力得到实战验证，为各地能源保供与绿色低碳转型注入坚实动力。\n\n## 内容概要\n近期，和利时火电领域核心控制装备全栈自主可控技术实现批量落地，多个重点工程项目机组集中完成168小时满负荷试运投产，集中交付能力得到实战验证，为各地能源保供与绿色低碳转型注入坚实动力。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：和利时火电行业工程建设捷报频传](https://www.gongkong.com/news/202612/456068.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202612/456068.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-24T10:40:37.885Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202612/456068.html\"]",
+      "source_ids": "[2069]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-24T10:40:37.884Z",
+      "published_at": "2026-12-24T10:40:37.962Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261224-19534f",
+      "kind": "deep",
+      "title": "标准共建、生态协同、应用突破，国产算力迎来体系化创新",
+      "dek": "【政策风向】",
+      "body_md": "> 栏目：政策风向 ｜ 来源：智能制造网 · 智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/199049.html)\n\n## 核心观点\n1. 标准共建、生态协同、应用突破，国产算力迎来体系化创新\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 对照申报条件逐条自查：政策条目里「支持对象」「支持方式」「申报门槛」三段通常就是资格线，缺一项就不必投入准备成本。\n- 把资金/补贴条款换算成自己项目的投资回收期改善幅度，再决定值不值得走流程。\n\n## 为什么制造业读者要关注\n政策类信息往往决定未来 3—5 年的资金流向和改造优先级。对制造企业而言，早一步读懂导向，就早一步在项目立项和预算申报上占位。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：标准共建、生态协同、应用突破，国产算力迎来体系化创新](https://www.gkzhan.com/news/detail/199049.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/199049.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-24T10:40:37.883Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/199049.html\"]",
+      "source_ids": "[2116]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-24T10:40:37.880Z",
+      "published_at": "2026-12-24T10:40:37.962Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261224",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-24：产业观察、展会动态、政策风向等 8 条动态",
+      "dek": "过去 48 小时 8 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 产业观察\n\n**1. 以“芯”进阶：爱普生S3200打印头开启数码印花工业级新周期**\n\n- 以“芯”进阶：爱普生S3200打印头开启数码印花工业级新周期\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456060.html)\n\n**2. 驰库能源、国元证券、中联基金三方联合发力网侧储能！**\n\n- 驰库能源、国元证券、中联基金三方联合发力网侧储能！\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199074.html)\n\n**3. 太空算力产业图谱全景呈现我国太空算力全产业链发展格局**\n\n- 太空算力产业图谱全景呈现我国太空算力全产业链发展格局\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199040.html)\n\n## 展会动态\n\n**1. 物原科技发布 TensorAxiom，实现千倍仿真加速，20 分钟内完成 AI 闭环工业设计优化**\n\n- 物原科技发布 TensorAxiom，实现千倍仿真加速，20 分钟内完成 AI 闭环工业设计优化\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456061.html)\n\n## 政策风向\n\n**1. 施耐德电气智算中心配电方案推荐：GPU 容量估算与设备用量规划**\n\n- 施耐德电气智算中心配电方案推荐：GPU 容量估算与设备用量规划\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456063.html)\n\n## 落地说\n\n**1. 帕西尼西部超级数据工厂，在自贡投运！**\n\n- 帕西尼西部超级数据工厂，在自贡投运！\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201900-8460-30718004.html)\n\n**2. 行之途完成Pre-A轮融资，加速配送机器人在社区场景下的商业化应用**\n\n- 行之途完成Pre-A轮融资，加速配送机器人在社区场景下的商业化应用\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199082.html)\n\n**3. 12.5米超大型机床回转台直驱系统正式交付**\n\n- 【机床商务网栏目名企在线】12月21日，由济南菲仕智能电驱技术有限公司研制的12.5米超大型车铣复合机床回转台直驱系统，在济南二机床D10车间顺利交付。\n- 菲仕技术公司董事长任文杰，济南二机床董事长卢庆亮、总经理冯\n\n*来源：机床商务网* ｜ [🔗 原文](https://www.jc35.com/news/detail/96921.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-24T10:40:37.872Z*\n",
+      "source_urls": "[\"https://www.gongkong.com/news/202612/456060.html\",\"https://www.gongkong.com/news/202612/456061.html\",\"https://www.gongkong.com/news/202612/456063.html\",\"https://www.ofweek.com/im/2026-12/ART-201900-8460-30718004.html\",\"https://www.gkzhan.com/news/detail/199074.html\",\"https://www.gkzhan.com/news/detail/199082.html\",\"https://www.gkzhan.com/news/detail/199040.html\",\"https://www.jc35.com/news/detail/96921.html\"]",
+      "source_ids": "[2077,2076,2073,40,2130,2128,2117,2132]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-24T10:40:37.872Z",
+      "published_at": "2026-12-24T02:45:38.144Z",
+      "relevance": "ok"
+    },
     {
       "slug": "20261224-cae809",
       "kind": "deep",
@@ -23949,21 +24105,6 @@
       "score": 0,
       "status": "published",
       "created_at": "2026-12-24T02:45:38.050Z",
-      "published_at": "2026-12-24T02:45:38.144Z",
-      "relevance": "ok"
-    },
-    {
-      "slug": "manufacturing-daily-20261224",
-      "kind": "daily",
-      "title": "智能制造日报 | 2026-12-24：技术前沿、产业观察、落地说等 8 条动态",
-      "dek": "过去 48 小时 8 条智能制造相关动态",
-      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 技术前沿\n\n**1. 基于NVIDIA Jetson Thor的具身智能机器人全栈参考设计落地**\n\n- 基于NVIDIA Jetson Thor的具身智能机器人全栈参考设计落地\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2119085852773048773)\n\n**2. 具身智能规模化前夜，别只盯着增长叙事了**\n\n- 具身智能规模化前夜，别只盯着增长叙事了\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199028.html)\n\n## 产业观察\n\n**1. 新质智造 | AI+工业互联网赋能泉州石化化工行业数智跃升**\n\n- 新质智造 | AI+工业互联网赋能泉州石化化工行业数智跃升\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2119364373001024273)\n\n**2. 工业插头和家用插头到底差在哪？不只是“更结实”**\n\n- 工业插头和家用插头到底差在哪？不只是“更结实”\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456032.html)\n\n**3. 蓝色工业插头是220V，红色工业插头是380V？颜色代码的底层逻辑**\n\n- 蓝色工业插头是220V，红色工业插头是380V？颜色代码的底层逻辑\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456033.html)\n\n## 落地说\n\n**1. 老旧产线接入 IoT 温振监控与故障预警后，怎样自动衔接维修工单？**\n\n- 老旧产线接入 IoT 温振监控与故障预警后，怎样自动衔接维修工单？\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456045.html)\n\n**2. 京东注资追觅：20亿元传闻背后，刘强东看中了什么？**\n\n- 作 者 | 青言了解更多金融信息 | BT财经数据通正文共计2537字，预计阅读时长9分钟 一度将商业版图扩张至汽车、手机等多个领域的追觅科技，如今迎来了来自京东的救援。\n- 12月22日，京东集团宣布决\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201930-12003-30718098.html)\n\n**3. 机器人零部件加工设备，高成长+高盈利的10家企业**\n\n- 机器人零部件加工设备，高成长+高盈利的10家企业\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201930-8420-30718051.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-24T02:45:38.040Z*\n",
-      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2119085852773048773\",\"https://zhuanlan.zhihu.com/p/2119364373001024273\",\"https://www.gongkong.com/news/202612/456032.html\",\"https://www.gongkong.com/news/202612/456033.html\",\"https://www.gongkong.com/news/202612/456045.html\",\"https://www.ofweek.com/im/2026-12/ART-201930-12003-30718098.html\",\"https://www.ofweek.com/im/2026-12/ART-201930-8420-30718051.html\",\"https://www.gkzhan.com/news/detail/199028.html\"]",
-      "source_ids": "[2038,2031,2068,2067,2059,27,25,2133]",
-      "generator": "template-v2-manufacturing",
-      "score": 0,
-      "status": "published",
-      "created_at": "2026-12-24T02:45:38.040Z",
       "published_at": "2026-12-24T02:45:38.144Z",
       "relevance": "ok"
     },
@@ -32744,13 +32885,13 @@
     }
   ],
   "stats": {
-    "intel": 1992,
-    "articles": 589,
-    "prevIntel": 1974,
-    "prevArticles": 585,
-    "dbIntelOk": 1992,
-    "dbArticlesOk": 589,
-    "trimmedIntel": 0
+    "intel": 2000,
+    "articles": 592,
+    "prevIntel": 1992,
+    "prevArticles": 589,
+    "dbIntelOk": 2007,
+    "dbArticlesOk": 592,
+    "trimmedIntel": 7
   },
-  "updated_at": "2026-12-24T02:45:38.321Z"
+  "updated_at": "2026-12-24T10:40:38.117Z"
 }
