@@ -3,6 +3,114 @@
   "intel": [
     {
       "source": "hn",
+      "ext_id": "51054032",
+      "title": "Show HN: Zr – Ruby compiler written in Ruby",
+      "url": "https://github.com/ryanseys/zr",
+      "summary": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes. I’m sure there are plenty of bugs left to fix.<p>Merry Christmas!",
+      "points": 17,
+      "published_at": "2026-12-25T21:17:37Z",
+      "fetched_at": "2026-12-26T03:08:51.111Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-jc35",
+      "ext_id": "96925",
+      "title": "国家标准《工业网络 以太网高级物理层与单对线以太网端口行规》工作组第三次会议召开",
+      "url": "https://www.jc35.com/news/detail/96925.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-26T03:08:49.606Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-jc35",
+      "ext_id": "96934",
+      "title": "机械工业绿色低碳标准体系发展专题会议在苏州召开",
+      "url": "https://www.jc35.com/news/detail/96934.html",
+      "summary": "【机床商务网栏目机床会议】2026装备制造业发展大会于12月3日-6日在苏州举办。大会以",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-26T03:08:49.606Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199148",
+      "title": "获数亿元天使轮！7个月三轮，北大系团队押注机器人GPU芯片",
+      "url": "https://www.gkzhan.com/news/detail/199148.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-26T03:08:37.433Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199150",
+      "title": "曹操出行获天津首个道路测试牌照",
+      "url": "https://www.gkzhan.com/news/detail/199150.html",
+      "summary": "近日，曹操出行率先取得天津市智能网联汽车道路测试牌照，成为《天津市促进智能网联汽车发展条例》发布后的首个获批企业，计划在天津滨海新区启动L4级Robotaxi道路测试。图片来源：曹操出行作为吉利控股集团RoboX战",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-26T03:08:37.433Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199140",
+      "title": "宇通重工20台纯电无人矿卡交付，将用于露天矿运输",
+      "url": "https://www.gkzhan.com/news/detail/199140.html",
+      "summary": "日前，宇通重工20台纯电无人驾驶矿卡正式交付云天化云南磷化集团晋宁磷矿。该项目是云南省首个无人驾驶矿卡应用项目，也是西南地区露天矿山中规模达到20台的矿用卡车无人驾驶混编工程。本批交付车型为宇通YTK120E。",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-26T03:08:37.433Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199149",
+      "title": "总投资超5000万！粤西将建“优必选系”人形机器人生产基地",
+      "url": "https://www.gkzhan.com/news/detail/199149.html",
+      "summary": "近日，广东省投资项目在线审批监管平台公示一则备案信息：广东茂优智造机器人有限公司高州市蒲康工业园茂名具身智能机器人总装制造中心项目办结通过，总投资5260.78万元，位于高州市蒲康工业园电子轻工产业园A栋。据",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-26T03:08:37.433Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2120074251302655425",
+      "title": "大模型在垂直领域频现「一本正经胡说八道」,如何建立有效的 AI 质检机制? - 知乎",
+      "url": "https://www.zhihu.com/question/2101299819092383453/answer/2120074251302655425",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-26T03:07:29.374Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "zhihu-hot",
+      "ext_id": "2111048030552172532",
+      "title": "AI 领域有哪些曾经争论不休的技术路线，如今已有结论？",
+      "url": "https://www.zhihu.com/question/2111048030552172532",
+      "summary": "从模型架构、训练方法到智能体和具身智能，AI 领域从来不缺技术路线之争。 经过这一年的研究与实践，哪些争论已经有了相对明确的答案？又有哪些看似尘埃落定的问题，其实还远没有定论？ 本问题由知乎科技年终特别策划「写给被 AI 重置的我们｜Reset 2026」联合 @机器之心 共同发起，欢迎知友参与讨论。",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-26T03:07:22.910Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "hn",
       "ext_id": "51051727",
       "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
       "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
@@ -371,7 +479,7 @@
       "published_at": null,
       "fetched_at": "2026-12-25T10:48:12.946Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -383,7 +491,7 @@
       "published_at": null,
       "fetched_at": "2026-12-25T10:48:12.946Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -395,7 +503,7 @@
       "published_at": null,
       "fetched_at": "2026-12-25T10:48:12.946Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "zhihu-search",
@@ -779,7 +887,7 @@
       "published_at": null,
       "fetched_at": "2026-12-24T10:40:17.953Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -10847,7 +10955,7 @@
       "published_at": null,
       "fetched_at": "2026-11-30T15:42:46.985Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -23892,117 +24000,69 @@
       "fetched_at": "2026-10-25T19:11:24.273Z",
       "relevance": "ok",
       "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30708439",
-      "title": "又一机器人智造总部，落户顺德！",
-      "url": "https://www.ofweek.com/im/2026-10/ART-201900-8460-30708439.html",
-      "summary": "维科网智能制造10月22日消息，10月20日，顺德区政府与山西临汾华翔实业有限公司就华翔华南机器人研发智造总部项目签约。 项目详情 据悉该项目拟落户顺德区大良街道，计划用地130亩，将力争打造华翔集团",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:24.273Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30708516",
-      "title": "从AI Agent到云端机密计算再到具身智能，安谋科技CGC 2026全栈亮剑",
-      "url": "https://www.ofweek.com/im/2026-10/ART-201900-8460-30708516.html",
-      "summary": "发表三场主题演讲，参编五项重要成果，聚焦AI算力、计算安全与具身智能。",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:24.273Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30708515",
-      "title": "清华大学（自动化系）-加速进化人形机器人 联合研究中心揭牌仪式举行",
-      "url": "https://www.ofweek.com/im/2026-10/ART-201900-8460-30708515.html",
-      "summary": "2026年10月20日，清华大学（自动化系）-加速进化人形机器人联合研究中心揭牌仪式在清华大学中央主楼举办。活动由清华大学自动化系副主任何潇主持。清华大学自动化系主任、具身智能与机器人研究院院长张涛，",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:24.273Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30703238",
-      "title": "不只拼448G！AI超节点打响“系统协同战”，立讯“轩辕v3”如何重构算力底座？",
-      "url": "https://www.ofweek.com/im/2026-09/ART-201900-8500-30703238.html",
-      "summary": "“AI基础设施正在从单点零组件性能竞争，走向高速互连、供电、散热与整机柜的系统级协同竞争。”立讯技术资深系统架构师李承伟以“系统级协同竞争”概括AI基础设施当前的核心变化。 9月9日—11日，第27届",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:24.273Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30706294",
-      "title": "7500万！科捷智能，中标波兰智能物流自动化项目！",
-      "url": "https://www.ofweek.com/im/2026-10/ART-201900-8460-30706294.html",
-      "summary": "维科网智能制造10月8日消息，科捷智能今日晚间披露《关于自愿披露项目中标的公告》显示，公司收到中标通知书，确认中标欧洲波兰的某智能物流自动化项目。 项目概况 公告显示，项目属公司主营业务，中标金额约人",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:24.273Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-gongkong",
-      "ext_id": "454109",
-      "title": "算力竞争背后的制造能力较量，德森精密助力PCB产线迈向高精度与柔性智造",
-      "url": "https://www.gongkong.com/news/202610/454109.html",
-      "summary": "人工智能产业快速发展，正在带动AI服务器、数据中心、高速光模块及通信设备需求增长。",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:22.613Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-gongkong",
-      "ext_id": "454108",
-      "title": "江波龙基于全志科技高性能AI平台型芯片完成HLCache™技术联合调优，拓宽端侧AI应用场景",
-      "url": "https://www.gongkong.com/news/202610/454108.html",
-      "summary": "近日，江波龙与全志科技围绕IoT、平板电脑等终端领域的存储技术开展合作。双方基于全志科技A系列高性能AI平台型芯片，完成了搭载HLCache™（High Level Cache）技术的UFS联合测试调优。",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:22.613Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-gongkong",
-      "ext_id": "454115",
-      "title": "实时电源管理：以智能驾驭现实约束",
-      "url": "https://www.gongkong.com/news/202610/454115.html",
-      "summary": "对于有线供电的工业机器人而言，电源问题已基本解决。只需接入电源，合理配置供电规格，即可推进后续工作。",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:22.613Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-gongkong",
-      "ext_id": "454114",
-      "title": "工业机器人功能安全：从风险到韧性",
-      "url": "https://www.gongkong.com/news/202610/454114.html",
-      "summary": "工业机器人已不再局限于防护笼内。协作型机器人、自主移动机器人（AMR）和新兴的人形机器人，如今能够在动态变化且难以预测的环境中与人类并肩工作。这种转变正在释放更高水平的生产力、精确度和运营灵活性，但同时也提高了标准要求。",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:22.613Z",
-      "relevance": "ok",
-      "used": 1
     }
   ],
   "articles": [
+    {
+      "slug": "20261226-914da3",
+      "kind": "deep",
+      "title": "华美讯通AI视觉智能分析解决方案，赋能千行百业",
+      "dek": "【技术前沿】",
+      "body_md": "> 栏目：技术前沿 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202611/455249.html)\n\n## 核心观点\n1. 华美讯通AI视觉智能分析解决方案，赋能千行百业\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 先界定适用边界：工况（温度/节拍/材质）、数据前提（有无历史样本）、部署条件（边缘算力/网络），任一项不满足就该先做小样验证。\n- 用自有数据做 POC，验收指标在开工前白纸黑字约定（检出率/误报率/节拍），避免「演示效果好、上线不稳定」。\n\n## 相关案例（站内）\n- [大雄云AI OS建材行业数智化解决方案:赋能建材企业从规模赚钱走向管理赚钱](article-473.html)\n- [关于2026年度智能制造系统解决方案“揭榜挂帅”项目的公示](article-461.html)\n- [汽车产线端侧AI视觉质检完整指南](article-488.html)\n\n## 为什么制造业读者要关注\n技术是否成熟，不看 PPT 看产线上的稳定性。关注这类进展时，建议重点看它的适用边界：什么工况下有效，什么条件下会失效。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：华美讯通AI视觉智能分析解决方案，赋能千行百业](https://www.gongkong.com/news/202611/455249.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202611/455249.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-26T03:08:52.033Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202611/455249.html\"]",
+      "source_ids": "[904]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-26T03:08:52.032Z",
+      "published_at": "2026-12-26T03:08:52.135Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261226-e2b589",
+      "kind": "deep",
+      "title": "获数亿元天使轮！7个月三轮，北大系团队押注机器人GPU芯片",
+      "dek": "【技术前沿】",
+      "body_md": "> 栏目：技术前沿 ｜ 来源：智能制造网 · 智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/199148.html)\n\n## 核心观点\n1. 获数亿元天使轮！7个月三轮，北大系团队押注机器人GPU芯片\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 先界定适用边界：工况（温度/节拍/材质）、数据前提（有无历史样本）、部署条件（边缘算力/网络），任一项不满足就该先做小样验证。\n- 用自有数据做 POC，验收指标在开工前白纸黑字约定（检出率/误报率/节拍），避免「演示效果好、上线不稳定」。\n\n## 相关案例（站内）\n- [新品发布│安川大型工件搬运机器人GP700与GP400L发布，扩充重载阵容，助力智能制造升级](article-431.html)\n- [优理奇机器人(UniX AI)完成5亿元Pre-A轮融资](article-371.html)\n\n## 为什么制造业读者要关注\n技术是否成熟，不看 PPT 看产线上的稳定性。关注这类进展时，建议重点看它的适用边界：什么工况下有效，什么条件下会失效。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：获数亿元天使轮！7个月三轮，北大系团队押注机器人GPU芯片](https://www.gkzhan.com/news/detail/199148.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/199148.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-26T03:08:52.031Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/199148.html\"]",
+      "source_ids": "[2139]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-26T03:08:52.028Z",
+      "published_at": "2026-12-26T03:08:52.135Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261226-f813e3",
+      "kind": "deep",
+      "title": "国家标准《工业网络 以太网高级物理层与单对线以太网端口行规》工作组第三次会议召开",
+      "dek": "【政策风向】",
+      "body_md": "> 栏目：政策风向 ｜ 来源：机床商务网 · 机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96925.html)\n\n## 核心观点\n1. 国家标准《工业网络 以太网高级物理层与单对线以太网端口行规》工作组第三次会议召开\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 对照申报条件逐条自查：政策条目里「支持对象」「支持方式」「申报门槛」三段通常就是资格线，缺一项就不必投入准备成本。\n- 把资金/补贴条款换算成自己项目的投资回收期改善幅度，再决定值不值得走流程。\n\n## 为什么制造业读者要关注\n政策类信息往往决定未来 3—5 年的资金流向和改造优先级。对制造企业而言，早一步读懂导向，就早一步在项目立项和预算申报上占位。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：国家标准《工业网络 以太网高级物理层与单对线以太网端口行规》工作组第三次会议召开](https://www.jc35.com/news/detail/96925.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96925.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-26T03:08:52.027Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96925.html\"]",
+      "source_ids": "[2169]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-26T03:08:52.022Z",
+      "published_at": "2026-12-26T03:08:52.135Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261226",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-26：技术前沿、展会动态、产业观察等 8 条动态",
+      "dek": "过去 48 小时 8 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 技术前沿\n\n**1. 大模型在垂直领域频现「一本正经胡说八道」,如何建立有效的 AI 质检机制?**\n\n- 大模型在垂直领域频现「一本正经胡说八道」,如何建立有效的 AI 质检机制?\n\n*来源：知乎* ｜ [🔗 原文](https://www.zhihu.com/question/2101299819092383453/answer/2120074251302655425)\n\n**2. AI 领域有哪些曾经争论不休的技术路线，如今已有结论？**\n\n- 从模型架构、训练方法到智能体和具身智能，AI 领域从来不缺技术路线之争。\n- 本问题由知乎科技年终特别策划「写给被 AI 重置的我们｜Reset 2026」联合 @机器之心 共同发起，欢迎知友参与讨论。\n\n*来源：知乎热榜* ｜ [🔗 原文](https://www.zhihu.com/question/2111048030552172532)\n\n**3. 若愚科技 推出具身智能大脑系统全栈解决方案**\n\n- 若愚科技 推出具身智能大脑系统全栈解决方案\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456110.html)\n\n## 展会动态\n\n**1. 格创东智工业AI成果亮相2026TCL全球技术创新大会，章鱼智脑焕新升级发布**\n\n- 12月18日，2026 TCL全球技术创新大会（TIC 2026）在广州举办。\n- 本次大会以“AI for Real（AI向实）”为主题，聚焦人工智能与实体经济深度融合，进一步阐释TCL的“AI新基建”产业布局。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456115.html)\n\n## 产业观察\n\n**1. 【典型项目】和利时携手浙江方华，以预测性维护解决方案打造含氟精细化工设备健康管理新样板**\n\n- 在含氟精细化学品生产过程中，设备连续稳定运行直接关系到安全、质量与效率。\n- 面对连续化反应与间歇式单元并存的复杂工况，如何盘活DCS、传感器等底层设备运行数据，推动设备维护模式从 “事后维修、定期保养” 向 “预测性维护” 转型，成为流程工业企业智能化升级的重要课题。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456113.html)\n\n## 落地说\n\n**1. 曹操出行获天津首个道路测试牌照**\n\n- 近日，曹操出行率先取得天津市智能网联汽车道路测试牌照，成为《天津市促进智能网联汽车发展条例》发布后的首个获批企业，计划在天津滨海新区启动L4级Robotaxi道路测试。\n- 图片来源：曹操出行作为吉利控股集团RoboX战\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199150.html)\n\n**2. 宇通重工20台纯电无人矿卡交付，将用于露天矿运输**\n\n- 日前，宇通重工20台纯电无人驾驶矿卡正式交付云天化云南磷化集团晋宁磷矿。\n- 本批交付车型为宇通YTK120E。\n\n*关键数字：「宇通重工20台」、「南地区露天矿山中规模达到20台」*\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199140.html)\n\n**3. “人形机器人”概念掀涨停潮！又有6家A股公司切入赛道**\n\n- 随着人形机器人产业化进程提速，A股产业链公司正加快向该赛道延伸布局。\n- 从高端装备、汽车零部件到电驱系统、PCB及材料供应链，越来越多上市公司通过产品落地、业务拓展或战略合作切入“人形机器人”概念。\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199079.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-26T03:08:52.012Z*\n",
+      "source_urls": "[\"https://www.zhihu.com/question/2101299819092383453/answer/2120074251302655425\",\"https://www.zhihu.com/question/2111048030552172532\",\"https://www.gongkong.com/news/202612/456115.html\",\"https://www.gongkong.com/news/202612/456113.html\",\"https://www.gongkong.com/news/202612/456110.html\",\"https://www.gkzhan.com/news/detail/199150.html\",\"https://www.gkzhan.com/news/detail/199140.html\",\"https://www.gkzhan.com/news/detail/199079.html\"]",
+      "source_ids": "[2048,2011,33,32,31,2138,2135,65]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-26T03:08:52.012Z",
+      "published_at": "2026-12-26T03:08:52.135Z",
+      "relevance": "ok"
+    },
     {
       "slug": "20261225-3fde52",
       "kind": "deep",
@@ -33141,12 +33201,12 @@
   ],
   "stats": {
     "intel": 2000,
-    "articles": 609,
+    "articles": 613,
     "prevIntel": 2000,
-    "prevArticles": 606,
-    "dbIntelOk": 2001,
-    "dbArticlesOk": 609,
-    "trimmedIntel": 1
+    "prevArticles": 609,
+    "dbIntelOk": 2009,
+    "dbArticlesOk": 613,
+    "trimmedIntel": 9
   },
-  "updated_at": "2026-12-25T23:04:18.760Z"
+  "updated_at": "2026-12-26T03:08:52.385Z"
 }
