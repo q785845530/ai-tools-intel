@@ -2,6 +2,114 @@
   "version": 1,
   "intel": [
     {
+      "source": "media-jc35",
+      "ext_id": "96937",
+      "title": "绿色低碳电力装备高质量发展会议暨2027年发电设备生产工作会在苏州召开",
+      "url": "https://www.jc35.com/news/detail/96937.html",
+      "summary": "【机床商务网栏目机床会议】2026装备制造业发展大会于12月3日-6日在苏州举办。大会以",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-26T10:18:49.167Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-jc35",
+      "ext_id": "96938",
+      "title": "济南二机床召开2026年四季度安委会会议",
+      "url": "https://www.jc35.com/news/detail/96938.html",
+      "summary": "【机床商务网栏目名企在线】为做好安全生产治本攻坚三年行动收官工作，扎实做好岁末年初安全风险防范，12月25日上午，济南二机床召开2026年四季度安全生产委员会会议，传达学习《生产安全事故隐患排查治理条例》和上",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-26T10:18:49.167Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-jc35",
+      "ext_id": "96941",
+      "title": "一句话新闻：上海机床厂入选2026年度上海市先进级智能工厂",
+      "url": "https://www.jc35.com/news/detail/96941.html",
+      "summary": "【机床商务网栏目一句话新闻】新闻一句话，遍布全天下。大家好，我是机床商务网的编辑蔚然。下面由我为大家播报今天的机床一句话新闻。请看主要内容：近日，上海市经济信息化委公示2026年度上海市先进级智能工厂拟入",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-26T10:18:49.167Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199152",
+      "title": "慧闻机器人与无界动力签署战略合作协议",
+      "url": "https://www.gkzhan.com/news/detail/199152.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-26T10:18:37.591Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199153",
+      "title": "联泰科技3D打印智能工厂 入选2026年度上海市先进级智能工厂名单",
+      "url": "https://www.gkzhan.com/news/detail/199153.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-26T10:18:37.591Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gongkong",
+      "ext_id": "456116",
+      "title": "库卡联合和意精工发布移动式多功能智能工业站，赋能工业制造智能化升级",
+      "url": "https://www.gongkong.com/news/202612/456116.html",
+      "summary": "12月25日，库卡联合和意精工以“磨砺无界”为主题，举办全球线上发布会，正式发布新一代移动式多功能智能工作站。该工作站，依托库卡重载机器人硬件能力，深度融合和意精工AARS物理信息AI系统，呈现一套可快速部署、多功能、模块化、可升级的一站式铸件后处理解决方案，赋能工业制造智能化升级。",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-26T10:17:58.903Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2120127156181267325",
+      "title": "具身智能是否只是给机器人装上大模型? - 知乎",
+      "url": "https://www.zhihu.com/question/2117944447141003590/answer/2120127156181267325",
+      "summary": "",
+      "points": 2,
+      "published_at": null,
+      "fetched_at": "2026-12-26T10:17:38.394Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2070580768502550914",
+      "title": "讯强电子×华为:毫厘之间筑品质防线,打造工业AI质检新标杆 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2070580768502550914",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-26T10:17:34.166Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2120137027853328768",
+      "title": "AI+制造:新一代智能制造 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2120137027853328768",
+      "summary": "",
+      "points": 1,
+      "published_at": null,
+      "fetched_at": "2026-12-26T10:17:29.804Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
       "source": "hn",
       "ext_id": "51054032",
       "title": "Show HN: Zr – Ruby compiler written in Ruby",
@@ -455,7 +563,7 @@
       "published_at": null,
       "fetched_at": "2026-12-25T10:48:12.946Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -467,7 +575,7 @@
       "published_at": null,
       "fetched_at": "2026-12-25T10:48:12.946Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -10511,7 +10619,7 @@
       "published_at": null,
       "fetched_at": "2026-12-01T07:02:09.958Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-ofweek-im",
@@ -10943,7 +11051,7 @@
       "published_at": null,
       "fetched_at": "2026-11-30T15:42:46.985Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -23892,117 +24000,69 @@
       "fetched_at": "2026-10-25T19:11:24.273Z",
       "relevance": "ok",
       "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30708062",
-      "title": "决策型工业Agent工博会首秀，黑湖科技打造“工厂AI超级入口”",
-      "url": "https://www.ofweek.com/im/2026-10/ART-201900-8460-30708062.html",
-      "summary": "10月12日，第二十六届中国国际工业博览会开幕。黑湖科技登陆6.2H新一代智能制造展区，以“黑湖Agent 进工厂 真干活”为主题，集中展示工业AI如何进入生产现场，帮助工厂看得清生产、跟得上变化、守",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:24.273Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30708061",
-      "title": "4亿欧元订单在手，舍弗勒太仓机器人工厂启用！",
-      "url": "https://www.ofweek.com/im/2026-10/ART-201920-8460-30708061.html",
-      "summary": "六台人形机器人进入关节模组装配产线，在五个工作站上协同完成供料、分拣、压装、检测、贴标与包装。人形机器人由此进入舍弗勒自己的车间，参与制造自己的核心零部件...... 维科网智能制造10月20日消息，",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:24.273Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30708266",
-      "title": "生数科技Motubrain团队将直播Physical AI训练全流程，持续半个月",
-      "url": "https://www.ofweek.com/im/2026-10/ART-201900-8460-30708266.html",
-      "summary": "大模型训练过程，开始更多地出现在公众视野中。 此前，小米MiMo负责人罗福莉公开了MiMo-V2.6强化学习阶段的训练进展，让外界看到了大模型训练中的一些具体细节。 现在，Physical AI领域也",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:24.273Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30708265",
-      "title": "总投资3亿！又一机器人总部，落户合肥高新区！",
-      "url": "https://www.ofweek.com/im/2026-10/ART-201900-8400-30708265.html",
-      "summary": "维科网智能制造10月21日消息，自变量机器人合肥总部项目近日签约落户合肥高新区，总投资约3亿元，聚焦应用型研发。 这是继2025年9月自变量在合肥发布具身智能生态建设计划之后，双方合作的再一次实质性推",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:24.273Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30708311",
-      "title": "安富利华诗显：具身智能机器人量产需突破“一致性”瓶颈",
-      "url": "https://www.ofweek.com/im/2026-10/ART-201900-8600-30708311.html",
-      "summary": "日前，在深圳举办的2026安富利智慧科技生态圈论坛上，来自全球知名半导体厂商、AI 行业代表性企业及产业链上下游的行业专家与创新力量，以“算力赋能，产业拓界”为主题，锚定 AI 基础设施建设、物理 A",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:24.273Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30708323",
-      "title": "新故事和老门槛, 物理AI工业应用的明线与暗线",
-      "url": "https://www.ofweek.com/im/2026-10/ART-201926-8420-30708323.html",
-      "summary": "作者：高庆哲 编辑：吕鑫燚 出品：物理AI｜研习社 工业场景正在走向物理AI时代。 第26届中国国际工业博览会10月12日在上海国家会展中心开幕。展会上，“工厂+物理AI”正成为产业探索落地的新焦点，",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:24.273Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30708330",
-      "title": "研华RK3588强固型AI视觉控制器 一站式矿车360°环视方案",
-      "url": "https://www.ofweek.com/im/2026-10/ART-201900-8900-30708330.html",
-      "summary": "一、行业背景 随着矿山智能化、无人化进程加速，矿车环视及辅助驾驶系统面临以下挑战： 视觉AI应用落地的迫切需求。矿山场景需要实现行人检测、障碍物预警、区域入侵报警等智能化功能，这就要求计算平台不仅具备",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:24.273Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30708380",
-      "title": "去年只卖出 1 台的人形机器人, 云深处要募 25 亿建 3000 台产能",
-      "url": "https://www.ofweek.com/im/2026-10/ART-201920-12003-30708380.html",
-      "summary": "1848年，美国加州的淘金热刚刚兴起，旧金山的一把铁锹已经卖到了10美元。 亲历这场淘金热的记者爱德华·巴芬，在当年的记录中还提到，一个淘金用的锡盘要5美元，一双普通靴子卖16美元。黄金能不能挖到还不",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:24.273Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30708399",
-      "title": "星火医疗大模型V3.7登顶MedBench5.0评测，病历生成合理率提升至85%",
-      "url": "https://www.ofweek.com/im/2026-10/ART-201900-8110-30708399.html",
-      "summary": "10月22日，讯飞星火医疗大模型V3.7升级发布。据公司披露，新版模型依托全国产算力底座，实现语音、影像、语义深度融合的多模态技术突破，在上海人工智能实验室最新发布的MedBench5.0智能体评测中",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:24.273Z",
-      "relevance": "ok",
-      "used": 1
     }
   ],
   "articles": [
+    {
+      "slug": "20261226-7b7898",
+      "kind": "deep",
+      "title": "人形机器人出海，卖到海外只是第一步",
+      "dek": "【落地说】中国人形机器人，正在加快“走出去”。近日，开普勒、智平方先后披露了新的海外合作。其中，开普勒与欧洲一家头部人形机器人企业签署了长期合作框架协议，双方将围绕人形机",
+      "body_md": "> 栏目：落地说 ｜ 来源：智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/197993.html)\n\n## 核心观点\n1. 中国人形机器人，正在加快“走出去”。\n2. 近日，开普勒、智平方先后披露了新的海外合作。\n3. 其中，开普勒与欧洲一家头部人形机器人企业签署了长期合作框架协议，双方将围绕人形机器人整机供应、系统集成及欧洲本地化集成展\n\n## 内容概要\n中国人形机器人，正在加快“走出去”。近日，开普勒、智平方先后披露了新的海外合作。其中，开普勒与欧洲一家头部人形机器人企业签署了长期合作框架协议，双方将围绕人形机器人整机供应、系统集成及欧洲本地化集成展\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 相关案例（站内）\n- [人形机器人的第一份国标，越疆机器人参编](article-505.html)\n- [上海将推动8000台人形机器人进工厂](article-470.html)\n- [6台人形机器人开始“造机器人”:舍弗勒太仓工厂把具身智能带进制造闭环](article-426.html)\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：人形机器人出海，卖到海外只是第一步](https://www.gkzhan.com/news/detail/197993.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/197993.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-26T10:18:51.663Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/197993.html\"]",
+      "source_ids": "[876]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-26T10:18:51.661Z",
+      "published_at": "2026-12-26T10:18:51.721Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261226-93052b",
+      "kind": "deep",
+      "title": "从\"凭经验拧泵\"到\"按数据加药\"——智能加药闭环破解渗滤液污泥脱水难题",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202611/455250.html)\n\n## 核心观点\n1. 从\"凭经验拧泵\"到\"按数据加药\"——智能加药闭环破解渗滤液污泥脱水难题\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：从\"凭经验拧泵\"到\"按数据加药\"——智能加药闭环破解渗滤液污泥脱水难题](https://www.gongkong.com/news/202611/455250.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202611/455250.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-26T10:18:51.660Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202611/455250.html\"]",
+      "source_ids": "[912]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-26T10:18:51.659Z",
+      "published_at": "2026-12-26T10:18:51.721Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261226-2646a1",
+      "kind": "deep",
+      "title": "绿色低碳电力装备高质量发展会议暨2027年发电设备生产工作会在苏州召开",
+      "dek": "【展会动态】【机床商务网栏目机床会议】2026装备制造业发展大会于12月3日-6日在苏州举办。大会以",
+      "body_md": "> 栏目：展会动态 ｜ 来源：机床商务网 · 机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96937.html)\n\n## 核心观点\n1. 【机床商务网栏目机床会议】2026装备制造业发展大会于12月3日-6日在苏州举办。\n\n## 内容概要\n【机床商务网栏目机床会议】2026装备制造业发展大会于12月3日-6日在苏州举办。大会以\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 把发布信息转成采购清单线索：厂商集中发布的功能点，往往对应下一轮选型的必答项。\n- 对感兴趣型号记录公开参数与适配条件；展会热度不等于成熟度，要求厂商提供同工况案例。\n\n## 相关案例（站内）\n- [专家解读之五：建立健全工业领域碳排放双控工作体系 推动石化化工行业绿色低碳转型迈上新台阶](article-506.html)\n- [海目星数字验证体系，赋能锂电装备高质量交付](article-469.html)\n- [智能制造日报 | 2026-11-06：落地说、展会动态、产业观察等 8 条动态](article-422.html)\n\n## 为什么制造业读者要关注\n展会和大会是行业风向的集中释放点。厂商集中发布什么，往往预示着下一轮采购清单里会出现什么。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：绿色低碳电力装备高质量发展会议暨2027年发电设备生产工作会在苏州召开](https://www.jc35.com/news/detail/96937.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96937.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-26T10:18:51.658Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96937.html\"]",
+      "source_ids": "[2174]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-26T10:18:51.654Z",
+      "published_at": "2026-12-26T10:18:51.721Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261226",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-26：技术前沿、产业观察、落地说等 8 条动态",
+      "dek": "过去 48 小时 8 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 技术前沿\n\n**1. 具身智能是否只是给机器人装上大模型?**\n\n- 具身智能是否只是给机器人装上大模型?\n\n*来源：知乎 · 2 分* ｜ [🔗 原文](https://www.zhihu.com/question/2117944447141003590/answer/2120127156181267325)\n\n**2. 若愚科技重磅推出全球首个面向加油场景的具身智能大脑系统解决方案**\n\n- 若愚科技重磅推出全球首个面向加油场景的具身智能大脑系统解决方案\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456109.html)\n\n**3. 慧闻机器人与无界动力签署战略合作协议**\n\n- 慧闻机器人与无界动力签署战略合作协议\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199152.html)\n\n## 产业观察\n\n**1. AI+制造:新一代智能制造**\n\n- AI+制造:新一代智能制造\n\n*来源：知乎 · 1 分* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2120137027853328768)\n\n## 落地说\n\n**1. 讯强电子×华为:毫厘之间筑品质防线,打造工业AI质检新标杆**\n\n- 讯强电子×华为:毫厘之间筑品质防线,打造工业AI质检新标杆\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2070580768502550914)\n\n**2. 库卡联合和意精工发布移动式多功能智能工业站，赋能工业制造智能化升级**\n\n- 12月25日，库卡联合和意精工以“磨砺无界”为主题，举办全球线上发布会，正式发布新一代移动式多功能智能工作站。\n- 该工作站，依托库卡重载机器人硬件能力，深度融合和意精工AARS物理信息AI系统，呈现一套可快速部署、多功能、模块化、可升级的一站式铸件后处理解决方案，赋能工业制造智能化升级。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456116.html)\n\n**3. 联泰科技3D打印智能工厂 入选2026年度上海市先进级智能工厂名单**\n\n- 联泰科技3D打印智能工厂 入选2026年度上海市先进级智能工厂名单\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199153.html)\n\n## 政策风向\n\n**1. 2026中国局部放电检测仪生产厂家核验与带电检测采购规范白皮书**\n\n- 2026中国局部放电检测仪生产厂家核验与带电检测采购规范白皮书\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456103.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-26T10:18:51.647Z*\n",
+      "source_urls": "[\"https://www.zhihu.com/question/2117944447141003590/answer/2120127156181267325\",\"https://zhuanlan.zhihu.com/p/2120137027853328768\",\"https://zhuanlan.zhihu.com/p/2070580768502550914\",\"https://www.gongkong.com/news/202612/456116.html\",\"https://www.gongkong.com/news/202612/456109.html\",\"https://www.gongkong.com/news/202612/456103.html\",\"https://www.gkzhan.com/news/detail/199152.html\",\"https://www.gkzhan.com/news/detail/199153.html\"]",
+      "source_ids": "[2070,2029,2050,2077,39,38,2149,2148]",
+      "generator": "template-v2-manufacturing",
+      "score": 2,
+      "status": "published",
+      "created_at": "2026-12-26T10:18:51.647Z",
+      "published_at": "2026-12-26T03:08:52.135Z",
+      "relevance": "ok"
+    },
     {
       "slug": "20261226-914da3",
       "kind": "deep",
@@ -24045,21 +24105,6 @@
       "score": 0,
       "status": "published",
       "created_at": "2026-12-26T03:08:52.022Z",
-      "published_at": "2026-12-26T03:08:52.135Z",
-      "relevance": "ok"
-    },
-    {
-      "slug": "manufacturing-daily-20261226",
-      "kind": "daily",
-      "title": "智能制造日报 | 2026-12-26：技术前沿、展会动态、产业观察等 8 条动态",
-      "dek": "过去 48 小时 8 条智能制造相关动态",
-      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 技术前沿\n\n**1. 大模型在垂直领域频现「一本正经胡说八道」,如何建立有效的 AI 质检机制?**\n\n- 大模型在垂直领域频现「一本正经胡说八道」,如何建立有效的 AI 质检机制?\n\n*来源：知乎* ｜ [🔗 原文](https://www.zhihu.com/question/2101299819092383453/answer/2120074251302655425)\n\n**2. AI 领域有哪些曾经争论不休的技术路线，如今已有结论？**\n\n- 从模型架构、训练方法到智能体和具身智能，AI 领域从来不缺技术路线之争。\n- 本问题由知乎科技年终特别策划「写给被 AI 重置的我们｜Reset 2026」联合 @机器之心 共同发起，欢迎知友参与讨论。\n\n*来源：知乎热榜* ｜ [🔗 原文](https://www.zhihu.com/question/2111048030552172532)\n\n**3. 若愚科技 推出具身智能大脑系统全栈解决方案**\n\n- 若愚科技 推出具身智能大脑系统全栈解决方案\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456110.html)\n\n## 展会动态\n\n**1. 格创东智工业AI成果亮相2026TCL全球技术创新大会，章鱼智脑焕新升级发布**\n\n- 12月18日，2026 TCL全球技术创新大会（TIC 2026）在广州举办。\n- 本次大会以“AI for Real（AI向实）”为主题，聚焦人工智能与实体经济深度融合，进一步阐释TCL的“AI新基建”产业布局。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456115.html)\n\n## 产业观察\n\n**1. 【典型项目】和利时携手浙江方华，以预测性维护解决方案打造含氟精细化工设备健康管理新样板**\n\n- 在含氟精细化学品生产过程中，设备连续稳定运行直接关系到安全、质量与效率。\n- 面对连续化反应与间歇式单元并存的复杂工况，如何盘活DCS、传感器等底层设备运行数据，推动设备维护模式从 “事后维修、定期保养” 向 “预测性维护” 转型，成为流程工业企业智能化升级的重要课题。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456113.html)\n\n## 落地说\n\n**1. 曹操出行获天津首个道路测试牌照**\n\n- 近日，曹操出行率先取得天津市智能网联汽车道路测试牌照，成为《天津市促进智能网联汽车发展条例》发布后的首个获批企业，计划在天津滨海新区启动L4级Robotaxi道路测试。\n- 图片来源：曹操出行作为吉利控股集团RoboX战\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199150.html)\n\n**2. 宇通重工20台纯电无人矿卡交付，将用于露天矿运输**\n\n- 日前，宇通重工20台纯电无人驾驶矿卡正式交付云天化云南磷化集团晋宁磷矿。\n- 本批交付车型为宇通YTK120E。\n\n*关键数字：「宇通重工20台」、「南地区露天矿山中规模达到20台」*\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199140.html)\n\n**3. “人形机器人”概念掀涨停潮！又有6家A股公司切入赛道**\n\n- 随着人形机器人产业化进程提速，A股产业链公司正加快向该赛道延伸布局。\n- 从高端装备、汽车零部件到电驱系统、PCB及材料供应链，越来越多上市公司通过产品落地、业务拓展或战略合作切入“人形机器人”概念。\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199079.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-26T03:08:52.012Z*\n",
-      "source_urls": "[\"https://www.zhihu.com/question/2101299819092383453/answer/2120074251302655425\",\"https://www.zhihu.com/question/2111048030552172532\",\"https://www.gongkong.com/news/202612/456115.html\",\"https://www.gongkong.com/news/202612/456113.html\",\"https://www.gongkong.com/news/202612/456110.html\",\"https://www.gkzhan.com/news/detail/199150.html\",\"https://www.gkzhan.com/news/detail/199140.html\",\"https://www.gkzhan.com/news/detail/199079.html\"]",
-      "source_ids": "[2048,2011,33,32,31,2138,2135,65]",
-      "generator": "template-v2-manufacturing",
-      "score": 0,
-      "status": "published",
-      "created_at": "2026-12-26T03:08:52.012Z",
       "published_at": "2026-12-26T03:08:52.135Z",
       "relevance": "ok"
     },
@@ -33201,12 +33246,12 @@
   ],
   "stats": {
     "intel": 2000,
-    "articles": 613,
+    "articles": 616,
     "prevIntel": 2000,
-    "prevArticles": 609,
+    "prevArticles": 613,
     "dbIntelOk": 2009,
-    "dbArticlesOk": 613,
+    "dbArticlesOk": 616,
     "trimmedIntel": 9
   },
-  "updated_at": "2026-12-26T03:08:52.385Z"
+  "updated_at": "2026-12-26T10:18:52.104Z"
 }
