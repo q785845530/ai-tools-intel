@@ -2,6 +2,30 @@
   "version": 1,
   "intel": [
     {
+      "source": "hn",
+      "ext_id": "51067587",
+      "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+      "url": "https://news.ycombinator.com/item?id=51067587",
+      "summary": "Thread for 2026: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46385197<p>Thread for 2025: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=42509408<p>Thread for 2024: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=38782613<p>Thread for 2023: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=33873800<p>Here are mine:<p>Technical skills:<p>- (ported over from last year) Create an e2e project that earns money as a side gig. It&#x27;s time to put my product and technical knowledge t",
+      "points": 19,
+      "published_at": "2026-12-26T22:31:58Z",
+      "fetched_at": "2026-12-27T00:57:58.535Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2120439713651766199",
+      "title": "中国人工智能产业观察周报 #006|岗位的新刻度 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2120439713651766199",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-27T00:56:19.536Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
       "source": "media-jc35",
       "ext_id": "96937",
       "title": "绿色低碳电力装备高质量发展会议暨2027年发电设备生产工作会在苏州召开",
@@ -395,7 +419,7 @@
       "published_at": null,
       "fetched_at": "2026-12-25T10:48:55.943Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -407,7 +431,7 @@
       "published_at": null,
       "fetched_at": "2026-12-25T10:48:55.943Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -5207,7 +5231,7 @@
       "published_at": null,
       "fetched_at": "2026-12-15T03:49:55.994Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -10583,7 +10607,7 @@
       "published_at": null,
       "fetched_at": "2026-12-01T07:02:09.958Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -11015,7 +11039,7 @@
       "published_at": null,
       "fetched_at": "2026-11-30T15:42:46.985Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -23976,33 +24000,69 @@
       "fetched_at": "2026-10-25T19:11:25.760Z",
       "relevance": "ok",
       "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30707621",
-      "title": "特斯拉Roadster 的吸地和喷气，从控制软件一路拆到供应链。",
-      "url": "https://www.ofweek.com/im/2026-10/ART-201927-8140-30707621.html",
-      "summary": "上篇文章《特斯拉能飞，不过Roadster的三个版本里我只看好不会飞的那台。》我们介绍完了特斯拉 Roadster的产品亮点以及定位，后台私信最多的就三个问题。 一个来自主机厂的朋友：那四个风扇到底什",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:24.273Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30707989",
-      "title": "深度解读开关柜智能感知及一键顺控专家系统",
-      "url": "https://www.ofweek.com/im/2026-10/ART-201928-8210-30707989.html",
-      "summary": "一、痛点：开关柜运维的三重困局 其一，状态不可见。断路器机械特性（合分闸速度、时间、行程曲线）传统上只能在停电检修时离线测量，运行中无法跟踪劣化趋势；触头、母排、电缆搭接点的温升故障与局部放电，靠人工",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-25T19:11:24.273Z",
-      "relevance": "ok",
-      "used": 1
     }
   ],
   "articles": [
+    {
+      "slug": "20261227-452cc1",
+      "kind": "deep",
+      "title": "通用技术天锻公司亮相2026复合材料装备工艺及技术展览会",
+      "dek": "【落地说】12月11日，以“材料革新·工艺升级·智能智造”为主题的2026复合材料装备工艺及技术展览会在山东德州开幕。作为国内成形装备领域领军企业，通用技术天锻公司携核心",
+      "body_md": "> 栏目：落地说 ｜ 来源：机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96834.html)\n\n## 核心观点\n1. 12月11日，以“材料革新·工艺升级·智能智造”为主题的2026复合材料装备工艺及技术展览会在山东德州开幕。\n2. 作为国内成形装备领域领军企业，通用技术天锻公司携核心创新成果重磅亮相，全方位展现公司在复合材料成型装备\n\n## 内容概要\n12月11日，以“材料革新·工艺升级·智能智造”为主题的2026复合材料装备工艺及技术展览会在山东德州开幕。作为国内成形装备领域领军企业，通用技术天锻公司携核心创新成果重磅亮相，全方位展现公司在复合材料成型装备\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 相关案例（站内）\n- [智能制造日报 | 2026-11-03：落地说、技术前沿等 5 条动态](article-489.html)\n- [智能制造日报 | 2026-11-04：产业观察、落地说、技术前沿等 7 条动态](article-471.html)\n- [匠心淬炼显真功 技能比武展风采 ——普什宁江公司2026年加工中心技能比赛圆满落幕](article-425.html)\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：通用技术天锻公司亮相2026复合材料装备工艺及技术展览会](https://www.jc35.com/news/detail/96834.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96834.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-27T00:57:59.571Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96834.html\"]",
+      "source_ids": "[434]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-27T00:57:59.569Z",
+      "published_at": "2026-12-27T00:57:59.627Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261227-426682",
+      "kind": "deep",
+      "title": "恩力动力与西门子数字化工业软件达成战略合作",
+      "dek": "【落地说】2026年11月27日，北京恩力动力技术有限公司(以下简称“恩力动力”)与西门子数字化工业软件(上海)有限公司在西门子南京工厂签署战略合作框架协议。双方核心管理",
+      "body_md": "> 栏目：落地说 ｜ 来源：智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/198007.html)\n\n## 核心观点\n1. 2026年11月27日，北京恩力动力技术有限公司(以下简称“恩力动力”)与西门子数字化工业软件(上海)有限公司在西门子南京工厂签署战略合作框架协议。\n2. 双方核心管理及技术团队共同出席并见证签约。\n\n## 内容概要\n2026年11月27日，北京恩力动力技术有限公司(以下简称“恩力动力”)与西门子数字化工业软件(上海)有限公司在西门子南京工厂签署战略合作框架协议。双方核心管理及技术团队共同出席并见证签约。本次签约，标志着固态电\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 相关案例（站内）\n- [无界动力与京东达成战略合作：多维度合作加速推动具身智能商业化落地](article-496.html)\n- [以端侧大算力赋能矿用机器人场景落地，辉羲智能与润科具能、榆林赛易达成战略合作](article-459.html)\n- [真实产线跑出规模化部署：它石智航携手安波福深化战略合作](article-416.html)\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：恩力动力与西门子数字化工业软件达成战略合作](https://www.gkzhan.com/news/detail/198007.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/198007.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-27T00:57:59.568Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/198007.html\"]",
+      "source_ids": "[882]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-27T00:57:59.566Z",
+      "published_at": "2026-12-27T00:57:59.627Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261227-f2e111",
+      "kind": "deep",
+      "title": "Anybus无线技术助力AGV提效",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202611/455237.html)\n\n## 核心观点\n1. Anybus无线技术助力AGV提效\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：Anybus无线技术助力AGV提效](https://www.gongkong.com/news/202611/455237.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202611/455237.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-27T00:57:59.565Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202611/455237.html\"]",
+      "source_ids": "[918]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-27T00:57:59.562Z",
+      "published_at": "2026-12-27T00:57:59.627Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261227",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-27：产业观察等 3 条动态",
+      "dek": "过去 48 小时 3 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 产业观察\n\n**1. 中国人工智能产业观察周报 #006|岗位的新刻度**\n\n- 中国人工智能产业观察周报 #006|岗位的新刻度\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2120439713651766199)\n\n**2. AGV在仓库里跑起来，车载控制和无线通信如何配合？**\n\n- 从车载设备控制到移动过程中的无线通信，AGV仓储物流系统的稳定运行，不仅需要车辆内部各设备协同，也离不开车载端与场端网络的连接。\n- 看三旺通信如何通过车载控制与工业通信，为仓储物流自动化提供整体解决方案。\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199096.html)\n\n**3. 海天精工×江西匠精，战略合作共拓AI液冷新蓝海**\n\n- 近日，海天精工与江西匠精零部件股份有限公司(以下简称“江西匠精”)正式签署战略合作协议。\n- 江西江锻重工有限公司董事长兼江西匠精零部件股份有限公司董事长袁根牙出席签约仪式，海天精工相关高层领导共同见证签约。\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199132.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-27T00:57:59.556Z*\n",
+      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2120439713651766199\",\"https://www.gkzhan.com/news/detail/199096.html\",\"https://www.gkzhan.com/news/detail/199132.html\"]",
+      "source_ids": "[2021,34,33]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-27T00:57:59.556Z",
+      "published_at": "2026-12-27T00:57:59.627Z",
+      "relevance": "ok"
+    },
     {
       "slug": "20261226-cf477f",
       "kind": "deep",
@@ -33336,12 +33396,12 @@
   ],
   "stats": {
     "intel": 2000,
-    "articles": 622,
+    "articles": 626,
     "prevIntel": 2000,
-    "prevArticles": 619,
-    "dbIntelOk": 2000,
-    "dbArticlesOk": 622,
-    "trimmedIntel": 0
+    "prevArticles": 622,
+    "dbIntelOk": 2002,
+    "dbArticlesOk": 626,
+    "trimmedIntel": 2
   },
-  "updated_at": "2026-12-26T20:59:28.149Z"
+  "updated_at": "2026-12-27T00:57:59.875Z"
 }
