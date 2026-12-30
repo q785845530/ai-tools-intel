@@ -419,7 +419,7 @@
       "published_at": null,
       "fetched_at": "2026-12-30T09:31:25.066Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "zhihu-search",
@@ -503,7 +503,7 @@
       "published_at": null,
       "fetched_at": "2026-12-30T01:58:03.910Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -635,7 +635,7 @@
       "published_at": null,
       "fetched_at": "2026-12-29T12:48:12.529Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -935,7 +935,7 @@
       "published_at": null,
       "fetched_at": "2026-12-29T03:47:25.978Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -947,7 +947,7 @@
       "published_at": null,
       "fetched_at": "2026-12-29T03:47:25.978Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -1019,7 +1019,7 @@
       "published_at": null,
       "fetched_at": "2026-12-29T03:47:25.978Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-ofweek-im",
@@ -1067,7 +1067,7 @@
       "published_at": null,
       "fetched_at": "2026-12-29T03:46:50.709Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -1079,7 +1079,7 @@
       "published_at": null,
       "fetched_at": "2026-12-29T03:46:50.709Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -6827,7 +6827,7 @@
       "published_at": null,
       "fetched_at": "2026-12-15T03:49:55.994Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -11783,7 +11783,7 @@
       "published_at": null,
       "fetched_at": "2026-12-02T04:41:01.266Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -12011,7 +12011,7 @@
       "published_at": null,
       "fetched_at": "2026-12-02T04:40:23.068Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -24004,6 +24004,66 @@
   ],
   "articles": [
     {
+      "slug": "20261230-b7db63",
+      "kind": "deep",
+      "title": "工业和信息化部第八批产业技术基础公共服务平台名单",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96825.html)\n\n## 核心观点\n1. 工业和信息化部第八批产业技术基础公共服务平台名单\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 相关案例（站内）\n- [第三批工业和信息化部重点培育中试平台初步名单公示](article-462.html)\n- [机械行业共享制造平台、共享制造工厂、共享检验检测资源服务平台首批资源发布](article-545.html)\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：工业和信息化部第八批产业技术基础公共服务平台名单](https://www.jc35.com/news/detail/96825.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96825.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-30T23:46:23.060Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96825.html\"]",
+      "source_ids": "[569]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-30T23:46:23.057Z",
+      "published_at": "2026-12-30T23:46:23.157Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261230-8aba9a",
+      "kind": "deep",
+      "title": "英伟达联合富士康打造模块化AI计算单元",
+      "dek": "【落地说】12月2日消息，英伟达宣布，富士康将成为首家采用其DSXPOD参考设计生产模块化AI工厂集装箱的制造商，生产地点位于美国得克萨斯州休斯敦。相关设备出厂前将完成集",
+      "body_md": "> 栏目：落地说 ｜ 来源：智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/198050.html)\n\n## 核心观点\n1. 12月2日消息，英伟达宣布，富士康将成为首家采用其DSXPOD参考设计生产模块化AI工厂集装箱的制造商，生产地点位于美国得克萨斯州休斯敦。\n2. 相关设备出厂前将完成集成与测试，集成基于VeraRubin架构的计算基础设施，预计\n\n## 内容概要\n12月2日消息，英伟达宣布，富士康将成为首家采用其DSXPOD参考设计生产模块化AI工厂集装箱的制造商，生产地点位于美国得克萨斯州休斯敦。相关设备出厂前将完成集成与测试，集成基于VeraRubin架构的计算基础设施，预计\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：英伟达联合富士康打造模块化AI计算单元](https://www.gkzhan.com/news/detail/198050.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/198050.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-30T23:46:23.056Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/198050.html\"]",
+      "source_ids": "[982]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-30T23:46:23.053Z",
+      "published_at": "2026-12-30T23:46:23.157Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261230-967eac",
+      "kind": "deep",
+      "title": "诺达佳亮相高交会：四大产品线集结，聚焦工业智能应用新场景",
+      "dek": "【落地说】",
+      "body_md": "> 栏目：落地说 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202612/455304.html)\n\n## 核心观点\n1. 诺达佳亮相高交会：四大产品线集结，聚焦工业智能应用新场景\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 相关案例（站内）\n- [双双入选！格创东智两项工业AI成果获选湖北省人工智能典型应用场景](article-551.html)\n- [告别“拍脑袋”排产!工业智能体如何用“端侧大模型+端云协同”重塑制造利润线?](article-523.html)\n- [国务院办公厅发文：减缓人工智能应用就业替代影响](article-507.html)\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：诺达佳亮相高交会：四大产品线集结，聚焦工业智能应用新场景](https://www.gongkong.com/news/202612/455304.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202612/455304.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-30T23:46:23.051Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202612/455304.html\"]",
+      "source_ids": "[1001]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-30T23:46:23.045Z",
+      "published_at": "2026-12-30T23:46:23.157Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261230",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-30：落地说、技术前沿、产业观察等 8 条动态",
+      "dek": "过去 48 小时 8 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 落地说\n\n**1. 玻璃钢水箱板成型框架式液压机厂家，复合材料模压、板材压型及自动化生产线供应商推荐**\n\n- 玻璃钢水箱板成型框架式液压机厂家，复合材料模压、板材压型及自动化生产线供应商推荐\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456163.html)\n\n**2. 欧盟机械新规实施在即，新时达全系列工业机器人获MR认证**\n\n- 欧盟机械新规实施在即，新时达全系列工业机器人获MR认证\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456162.html)\n\n**3. 应用案例 | 破解干扰与兼容难题！赋能汽车电子检测行业国产化升级**\n\n- 在汽车电子制造领域，高精度检测设备是保障产品质量的核心环节，安全光栅作为设备的关键安全传感部件，其性能和稳定性直接决定整个系统的可靠性。\n- 深圳意普为某知名汽车电子设备制造商量身打造的工业安全综合解决方案\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456210.html)\n\n## 技术前沿\n\n**1. 400台机器人通宵洗碗背后：具身智能从工厂走向家庭**\n\n- 12月26日，“400台人形机器人通宵练‘洗碗’”登上热搜。\n- 在这座被Figure称为“同类设施中规模最大”的训练场里，400台Figure0\n\n*关键数字：「（见原文）400台」*\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199218.html)\n\n**2. 浙江省机器人专业高级工程师职务任职资格评审通过人员名单**\n\n- 浙江省机器人专业高级工程师职务任职资格评审通过人员名单\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199237.html)\n\n## 产业观察\n\n**1. 印刷行业数字化转型典型用户实践案例(2026年)入选名单**\n\n- 印刷行业数字化转型典型用户实践案例(2026年)入选名单\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199252.html)\n\n**2. 砺技精工 鉴微求真——2026年“恒宇杯”首届机械行业金相检验技能竞赛在浙江武义举办**\n\n- 【机床商务网栏目机床人才】12月25日至26日，2026年“恒宇杯”首届机械行业金相检验技能竞赛在浙江省金华市武义县举办。\n- 竞赛由中国机械工业联合会主办，武义恒宇仪器有限公司承办，上海材料研究所有限公司等27家单位\n\n*关键数字：「上海材料研究所有限公司等27家」*\n\n*来源：机床商务网* ｜ [🔗 原文](https://www.jc35.com/news/detail/96958.html)\n\n## 展会动态\n\n**1. 2026年10月中国各地汽车产量数据统计**\n\n- 作为机床重要的下游市场，汽车行业的发展情况备受机床行业人士关注。\n- 小编根据国家统计局数据整理了部分地区2026年10月汽车产量情况，一起来看看吧。\n\n*来源：机床商务网* ｜ [🔗 原文](https://www.jc35.com/news/detail/96963.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-30T23:46:23.032Z*\n",
+      "source_urls": "[\"https://www.gongkong.com/news/202612/456163.html\",\"https://www.gongkong.com/news/202612/456162.html\",\"https://www.gongkong.com/news/202612/456210.html\",\"https://www.gkzhan.com/news/detail/199218.html\",\"https://www.gkzhan.com/news/detail/199252.html\",\"https://www.gkzhan.com/news/detail/199237.html\",\"https://www.jc35.com/news/detail/96958.html\",\"https://www.jc35.com/news/detail/96963.html\"]",
+      "source_ids": "[90,89,35,85,79,78,53,42]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-30T23:46:23.032Z",
+      "published_at": "2026-12-30T01:58:06.455Z",
+      "relevance": "ok"
+    },
+    {
       "slug": "20261230-692487",
       "kind": "deep",
       "title": "工业智能控制企业智昌集团，签约超百台协作机器人！",
@@ -24046,21 +24106,6 @@
       "status": "published",
       "created_at": "2026-12-30T17:47:05.206Z",
       "published_at": "2026-12-30T17:47:05.344Z",
-      "relevance": "ok"
-    },
-    {
-      "slug": "manufacturing-daily-20261230",
-      "kind": "daily",
-      "title": "智能制造日报 | 2026-12-30：落地说、产业观察、展会动态等 8 条动态",
-      "dek": "过去 48 小时 8 条智能制造相关动态",
-      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 落地说\n\n**1. 共建AI Native生态,赋能工业智能新实践|赛意受邀出席2026华为云开发者年度会议**\n\n- 共建AI Native生态,赋能工业智能新实践|赛意受邀出席2026华为云开发者年度会议\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2121699668962829872)\n\n**2. 高精度三维扫描技术在汽车车身制造中的应用与三维扫描仪推荐**\n\n- 在汽车的生产制造中，质量控制始终是重中之重。\n- 随着汽车工业向智能化、精密化方向快速发展，传统的测量手段已难以满足现代汽车制造对效率和精度的双重需求。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456216.html)\n\n**3. 3D量测新解法：探秘线光谱共焦技术**\n\n- 在半导体封装产线上，Bump凸点的直径已下探至10μm量级，而单块芯片的检测节拍被提升到100WPH——高度、直径、共面度，每一项都必须在高速扫描中一次拿到可追溯的数据；\n- 在显示制造车间中，厚度约20μm的极薄透明胶路，同样面临产线节拍的硬约束，点胶检测的典型节拍窗口已压缩至500ms以内。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456158.html)\n\n## 产业观察\n\n**1. ABB 港口智能运维解决方案，读懂港机设备的 “预警信号”**\n\n- 港口上，巨大的港机设备日夜不停，装卸和运输成千上万吨货物。\n- 这些庞然大物看似坚固，内部电机、齿轮、轴承在高负荷不停运转的同时，还要直面盐雾、高湿度等恶劣现场环境的考验。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456155.html)\n\n**2. 罗信精密的数字化转型之路，是一部立足于百年制造传承，主动拥抱变革，并与合作伙伴长期共...**\n\n- ICP经营许可证：鄂B2-20080078 （于2003年首获许可证:鄂B2－20030029） 鄂公网安备：420100003343号 © 2002-2026 武汉制信科技有限公司 版权所有 投诉举报电话：027-87592219\n\n*来源：e-works数字化企业网* ｜ [🔗 原文](https://articles.e-works.net.cn/erp/article156145.htm)\n\n**3. 东京大学工学部：世界一流学府的产学研对话，AI与传统制造科学的深度融合**\n\n- 东京大学工学部：世界一流学府的产学研对话，AI与传统制造科学的深度融合\n\n*来源：e-works数字化企业网* ｜ [🔗 原文](https://articles.e-works.net.cn/dtoverview/article156764.htm)\n\n## 展会动态\n\n**1. 约7000万！科捷智能，再中标仓储项目！**\n\n- 维科网智能制造12月29日消息，科捷智能发布公告，公司中标东南亚某跨境电商物流仓储自动化项目，中标金额约为人民币7000万元。\n- 目前，科捷智能已收到中标通知书，正在与招标人签订正式合同，具体金额以正式\n\n*关键数字：「中标金额约为人民币7000万元」*\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201931-8460-30719054.html)\n\n## 技术前沿\n\n**1. 赛意信息，与华为再签约！**\n\n- 维科网智能制造12月29日消息，12月28日，赛意信息与华为在深圳签署深化合作协议，赛意信息制造行业大模型智算中心项目同步启动。\n- 根据协议，双方将在工业AI人才培养、昇腾AI算力基础设施建设以及行业解\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201900-8460-30719057.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-30T17:47:05.195Z*\n",
-      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2121699668962829872\",\"https://www.gongkong.com/news/202612/456216.html\",\"https://www.gongkong.com/news/202612/456155.html\",\"https://www.gongkong.com/news/202612/456158.html\",\"https://www.ofweek.com/im/2026-12/ART-201931-8460-30719054.html\",\"https://www.ofweek.com/im/2026-12/ART-201900-8460-30719057.html\",\"https://articles.e-works.net.cn/erp/article156145.htm\",\"https://articles.e-works.net.cn/dtoverview/article156764.htm\"]",
-      "source_ids": "[2025,2076,90,89,16,13,100,96]",
-      "generator": "template-v2-manufacturing",
-      "score": 0,
-      "status": "published",
-      "created_at": "2026-12-30T17:47:05.195Z",
-      "published_at": "2026-12-30T01:58:06.455Z",
       "relevance": "ok"
     },
     {
@@ -33891,12 +33936,12 @@
   ],
   "stats": {
     "intel": 2000,
-    "articles": 659,
+    "articles": 662,
     "prevIntel": 2000,
-    "prevArticles": 656,
-    "dbIntelOk": 2003,
-    "dbArticlesOk": 659,
-    "trimmedIntel": 3
+    "prevArticles": 659,
+    "dbIntelOk": 2000,
+    "dbArticlesOk": 662,
+    "trimmedIntel": 0
   },
-  "updated_at": "2026-12-30T17:47:05.606Z"
+  "updated_at": "2026-12-30T23:46:23.394Z"
 }
