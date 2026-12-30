@@ -2,6 +2,114 @@
   "version": 1,
   "intel": [
     {
+      "source": "media-jc35",
+      "ext_id": "96962",
+      "title": "一句话新闻：11月各地金属切削机床产量统计",
+      "url": "https://www.jc35.com/news/detail/96962.html",
+      "summary": "【机床商务网栏目一句话新闻】新闻一句话，遍布全天下。大家好，我是机床商务网的编辑蔚然。下面由我为大家播报今天的机床一句话新闻。请看主要内容：北京市11月金属切削机床产量为0.09万台，当月同比增长49.25%；累",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-30T01:58:03.910Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-jc35",
+      "ext_id": "96963",
+      "title": "2026年10月中国各地汽车产量数据统计",
+      "url": "https://www.jc35.com/news/detail/96963.html",
+      "summary": "作为机床重要的下游市场，汽车行业的发展情况备受机床行业人士关注。小编根据国家统计局数据整理了部分地区2026年10月汽车产量情况，一起来看看吧。(备注：以下数据仅供参考，具体以各地发布数据为准。)北京市2026年",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-30T01:58:03.910Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-jc35",
+      "ext_id": "96966",
+      "title": "全国工业和信息化人才工作会议在京召开",
+      "url": "https://www.jc35.com/news/detail/96966.html",
+      "summary": "12月26日，全国工业和信息化人才工作会议在京召开。会议坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，总结前期工作，分析形势和任务，部署当前和今后一个时期工业和信息",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-30T01:58:03.910Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199286",
+      "title": "东土科技两项机器人核心软件通过权威测试",
+      "url": "https://www.gkzhan.com/news/detail/199286.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-30T01:57:52.307Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199287",
+      "title": "蚂蚁集团旗下具身智能企业，蚂蚁灵波科技刚融了60亿",
+      "url": "https://www.gkzhan.com/news/detail/199287.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-30T01:57:52.307Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199288",
+      "title": "库卡×和意精工，推出新一代移动式智能工作站！",
+      "url": "https://www.gkzhan.com/news/detail/199288.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-30T01:57:52.307Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199290",
+      "title": "1.2GWh刚并网，远信储能中标120MW/240MWh！",
+      "url": "https://www.gkzhan.com/news/detail/199290.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-30T01:57:52.307Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199289",
+      "title": "先进封装数字光刻系统发布 有效补齐我国高端数字光刻装备短板",
+      "url": "https://www.gkzhan.com/news/detail/199289.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-30T01:57:52.307Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "zhihu-hot",
+      "ext_id": "2121011224519374399",
+      "title": "怎么看中国首条 8 英寸 90nm 硅光量产线正式通线，外媒称中国找到无需EUV的 AI 算力道路？",
+      "url": "https://www.zhihu.com/question/2121011224519374399",
+      "summary": "12 月 26 日，苏州星钥光子国内首条 8 英寸 90nm 专业化硅光集成制造量产线正式通线，从开工到通线仅用 9 个月，一期投资 12 亿元，规划年产能 6 万片晶圆。 外媒 Wccftech 对此评价，尽管中国的 8 英寸硅光产线仍落后台积电和格芯的 12 英寸产线，但这项进展依然堪称一场「地震」，甚至将其称为一条能够免受制裁影响的 AI 算力扩展路径。由于硅光芯片中的光学器件并不需要极其先进的制程，90nm 成熟工艺就可以满足许多制造需求…",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-30T01:55:39.640Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
       "source": "zhihu-search",
       "ext_id": "2072639377847719806",
       "title": "【标杆工厂参访】9月3-4日走进中车&三一重工——探秘大国重器智造路径与数字化转型升级之路 - 知乎",
@@ -191,7 +299,7 @@
       "published_at": null,
       "fetched_at": "2026-12-29T12:47:31.914Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-ofweek-im",
@@ -875,7 +983,7 @@
       "published_at": null,
       "fetched_at": "2026-12-28T09:57:48.541Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -887,7 +995,7 @@
       "published_at": null,
       "fetched_at": "2026-12-28T09:57:48.541Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -899,7 +1007,7 @@
       "published_at": null,
       "fetched_at": "2026-12-28T09:57:48.541Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -11447,7 +11555,7 @@
       "published_at": null,
       "fetched_at": "2026-12-02T04:40:23.068Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -23892,117 +24000,69 @@
       "fetched_at": "2026-10-29T03:00:34.905Z",
       "relevance": "ok",
       "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30709212",
-      "title": "原生支持FP4！安谋科技“周易”X3重塑Agent Box端侧推理效率",
-      "url": "https://www.ofweek.com/im/2026-10/ART-201900-8460-30709212.html",
-      "summary": "?安谋科技助力Agent Box 等各类智能体产品应用高效落地。",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-29T01:00:21.897Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30709236",
-      "title": "认购仅0.5倍，倒数第一！东山精密港股首日遇冷破发",
-      "url": "https://www.ofweek.com/im/2026-10/ART-201929-12003-30709236.html",
-      "summary": "《星岛》记者 屈慧 广州报道 10月28日，东山精密（02384.HK）在港交所主板挂牌，开盘在小幅上涨后破发。其散户认购更是创下了今年港股新低，仅0.52倍，出现了罕见的“没人要”情况。 东山精密此",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-29T01:00:21.897Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-gongkong",
-      "ext_id": "454210",
-      "title": "AI工控机选内存：研祥存储DDR5 5600内存条ECC与PMIC技术解析",
-      "url": "https://www.gongkong.com/news/202610/454210.html",
-      "summary": "AI工控机内存选型正从“容量与频率优先”转向“数据完整性与供电稳定性并重”。DDR5 5600通过片内On-Die ECC纠错与板载PMIC电源管理芯片，将两项能力下沉到内存条本身。研祥存储DDR5 5600内存条提供5600MT/s速率、8GB至32GB容量及UDIMM/SODIMM双形态，面向AI计算、高性能工控机与边缘服务器场景。",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-29T01:00:20.348Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-gongkong",
-      "ext_id": "454207",
-      "title": "水处理行业 | 数据驱动，为超纯水系统注入运维智能",
-      "url": "https://www.gongkong.com/news/202610/454207.html",
-      "summary": "进入超纯水段，工艺目标随之改变：即使是微小的杂质也可能导致重大的生产损失。",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-29T01:00:20.348Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-gongkong",
-      "ext_id": "454213",
-      "title": "新品速递｜LDH313露点传感器：让压缩空气更\"干\"净，节能又降本",
-      "url": "https://www.gongkong.com/news/202610/454213.html",
-      "summary": "在现代工业自动化现场，对压缩空气和工艺气体系统中的关键参数之一——压力露点进行监测，有助于确保空气质量和运行安全。压力露点表示气体中所含水蒸气发生凝结时的温度。而干燥的工艺空气对于确保工艺流程平稳运行和符合相关标准至关重要，尤其是在食品和制药行业等敏感领域，或精密气动控制系统中。",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-29T01:00:20.348Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-gongkong",
-      "ext_id": "454211",
-      "title": "毫厘之间，见证廿五载：三丰与中国制造业同频进化",
-      "url": "https://www.gongkong.com/news/202610/454211.html",
-      "summary": "姑苏秋意正浓。日前，在三丰精密量仪（上海）有限公司苏州分公司，一场以“廿五相伴，向新同行”为主题的三丰中国25周年客户答谢暨技术观摩交流会圆满举行。",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-29T01:00:20.348Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-gongkong",
-      "ext_id": "454220",
-      "title": "创新不止，网联未来I上海兆越2026工博会亮出工业通信“实力答卷”",
-      "url": "https://www.gongkong.com/news/202610/454220.html",
-      "summary": "10月16日，第26届中国国际工业博览会在国家会展中心（上海）圆满落幕。本届工博会展览面积达31万平方米，以“智能经济，智造无界”为主题，汇聚来自24个国家和地区的3200余家参展企业，集中展示工业领域前沿技术与创新成果。",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-29T01:00:20.348Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-gongkong",
-      "ext_id": "454221",
-      "title": "为AI算力而生的100G工业骨干网",
-      "url": "https://www.gongkong.com/news/202610/454221.html",
-      "summary": "兆越100G工业交换机专为AI时代而生 破解AI时代工业网络带宽瓶颈",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-29T01:00:20.348Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-gongkong",
-      "ext_id": "454225",
-      "title": "锐鹰传感受邀参加2026世界汽车生产力大会，共同见证工业感知的力量！",
-      "url": "https://www.gongkong.com/news/202610/454225.html",
-      "summary": "科技革命与产业变革持续演进，中国汽车产业正由规模优势转向全链路综合竞争力的深度进阶。电动化、智能化与柔性制造重塑产线逻辑，高效协同与设备互联，已是车企不可回避的底层命题。",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-29T01:00:20.348Z",
-      "relevance": "ok",
-      "used": 1
     }
   ],
   "articles": [
+    {
+      "slug": "20261230-7d7b16",
+      "kind": "deep",
+      "title": "博世力士乐自动化合作故事",
+      "dek": "【产业观察】博世力士乐将Anybus Communicator与Smart Flex Effector结合，通过协议转换支持多种工业以太网，扩大自动化解决方案的适用市场。",
+      "body_md": "> 栏目：产业观察 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202612/455307.html)\n\n## 核心观点\n1. 博世力士乐将Anybus Communicator与Smart Flex Effector结合，通过协议转换支持多种工业以太网，扩大自动化解决方案的适用市场。\n\n## 内容概要\n博世力士乐将Anybus Communicator与Smart Flex Effector结合，通过协议转换支持多种工业以太网，扩大自动化解决方案的适用市场。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：博世力士乐自动化合作故事](https://www.gongkong.com/news/202612/455307.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202612/455307.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-30T01:58:06.354Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202612/455307.html\"]",
+      "source_ids": "[954]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-30T01:58:06.351Z",
+      "published_at": "2026-12-30T01:58:06.455Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261230-b8aa42",
+      "kind": "deep",
+      "title": "库卡×和意精工，推出新一代移动式智能工作站！",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：智能制造网 · 智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/199288.html)\n\n## 核心观点\n1. 库卡×和意精工，推出新一代移动式智能工作站！\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：库卡×和意精工，推出新一代移动式智能工作站！](https://www.gkzhan.com/news/detail/199288.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/199288.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-30T01:58:06.350Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/199288.html\"]",
+      "source_ids": "[2167]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-30T01:58:06.347Z",
+      "published_at": "2026-12-30T01:58:06.455Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261230-ab7161",
+      "kind": "deep",
+      "title": "一句话新闻：11月各地金属切削机床产量统计",
+      "dek": "【产业观察】【机床商务网栏目一句话新闻】新闻一句话，遍布全天下。大家好，我是机床商务网的编辑蔚然。下面由我为大家播报今天的机床一句话新闻。请看主要内容：北京市11月金属切削",
+      "body_md": "> 栏目：产业观察 ｜ 来源：机床商务网 · 机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96962.html)\n\n## 核心观点\n1. 【机床商务网栏目一句话新闻】新闻一句话，遍布全天下。\n2. 大家好，我是机床商务网的编辑蔚然。\n3. 请看主要内容：北京市11月金属切削机床产量为0.09万台，当月同比增长49.25%；\n\n## 内容概要\n【机床商务网栏目一句话新闻】新闻一句话，遍布全天下。大家好，我是机床商务网的编辑蔚然。下面由我为大家播报今天的机床一句话新闻。请看主要内容：北京市11月金属切削机床产量为0.09万台，当月同比增长49.25%；累\n\n## 实例分析\n**原文中的关键数字**\n- 「月金属切削机床产量为0.09万台」——出自机床商务网的报道口径。套用到自己场景前，建议回原文核对它的统计边界（时间窗、样本范围、口径定义）。\n- 「当月同比增长49.25%」——出自机床商务网的报道口径。套用到自己场景前，建议回原文核对它的统计边界（时间窗、样本范围、口径定义）。\n\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 相关案例（站内）\n- [一句话新闻：三季度金属成形机床产量数据统计](article-440.html)\n- [一句话新闻：10月下旬流通领域重要生产资料市场价格变动情况](article-496.html)\n- [一句话新闻：巍亚数控机床举办庆典活动](article-429.html)\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：一句话新闻：11月各地金属切削机床产量统计](https://www.jc35.com/news/detail/96962.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96962.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-30T01:58:06.346Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96962.html\"]",
+      "source_ids": "[2174]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-30T01:58:06.340Z",
+      "published_at": "2026-12-30T01:58:06.455Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261230",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-30：政策风向、产业观察、技术前沿等 8 条动态",
+      "dek": "过去 48 小时 8 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 政策风向\n\n**1. 怎么看中国首条 8 英寸 90nm 硅光量产线正式通线，外媒称中国找到无需EUV的 AI 算力道路？**\n\n- 12 月 26 日，苏州星钥光子国内首条 8 英寸 90nm 专业化硅光集成制造量产线正式通线，从开工到通线仅用 9 个月，一期投资 12 亿元，规划年产能 6 万片晶圆。\n- 外媒 Wccftech 对此评价，尽管中国的 8 英寸硅光产线仍落后台积电和格芯的 12 英寸产线，但这项进展依然堪称一场「地震」，甚至将其称为一条能够免受制裁影响的 AI 算力扩展路径。\n\n*关键数字：「（见原文）12亿元」、「（见原文）6万」*\n\n*来源：知乎热榜* ｜ [🔗 原文](https://www.zhihu.com/question/2121011224519374399)\n\n## 产业观察\n\n**1. 四度登榜\"红帆奖\"：德森精密二十周年之际再获权威认可，国产电子装备进阶之路**\n\n- 四度登榜\"红帆奖\"：德森精密二十周年之际再获权威认可，国产电子装备进阶之路\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456130.html)\n\n**2. 广州特域机电有限公司|专注工业热管理与精密温控的冷水机品牌厂家**\n\n- 广州特域机电有限公司|专注工业热管理与精密温控的冷水机品牌厂家\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456129.html)\n\n**3. 总投资17亿！两大智造基地，在黄石开工！**\n\n- 维科网智能制造12月28日消息，12月26日，黄石智行者自动驾驶生产基地、伯镭新能源矿卡智能制造基地两大项目在湖北黄石智驾产业园正式开工，合计计划投资17亿元。\n- 两个项目分别瞄准无人环卫、商用清洁以及\n\n*关键数字：「合计计划投资17亿元」*\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201930-8120-30719037.html)\n\n## 技术前沿\n\n**1. 毫厘不差，安心到家——海康机器人3D视觉赋能白家电工厂智能化生产**\n\n- 毫厘不差，安心到家——海康机器人3D视觉赋能白家电工厂智能化生产\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456132.html)\n\n**2. 东土科技两项机器人核心软件通过权威测试**\n\n- 东土科技两项机器人核心软件通过权威测试\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199286.html)\n\n## 落地说\n\n**1. 蚂蚁集团旗下具身智能企业，蚂蚁灵波科技刚融了60亿**\n\n- 蚂蚁集团旗下具身智能企业，蚂蚁灵波科技刚融了60亿\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199287.html)\n\n## 展会动态\n\n**1. 先进封装数字光刻系统发布 有效补齐我国高端数字光刻装备短板**\n\n- 先进封装数字光刻系统发布 有效补齐我国高端数字光刻装备短板\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199289.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-30T01:58:06.330Z*\n",
+      "source_urls": "[\"https://www.zhihu.com/question/2121011224519374399\",\"https://www.gongkong.com/news/202612/456130.html\",\"https://www.gongkong.com/news/202612/456129.html\",\"https://www.gongkong.com/news/202612/456132.html\",\"https://www.ofweek.com/im/2026-12/ART-201930-8120-30719037.html\",\"https://www.gkzhan.com/news/detail/199286.html\",\"https://www.gkzhan.com/news/detail/199287.html\",\"https://www.gkzhan.com/news/detail/199289.html\"]",
+      "source_ids": "[2008,75,74,73,16,2169,2168,2150]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-30T01:58:06.330Z",
+      "published_at": "2026-12-30T01:58:06.455Z",
+      "relevance": "ok"
+    },
     {
       "slug": "20261229-fe8506",
       "kind": "deep",
@@ -33756,12 +33816,12 @@
   ],
   "stats": {
     "intel": 2000,
-    "articles": 650,
+    "articles": 654,
     "prevIntel": 2000,
-    "prevArticles": 647,
-    "dbIntelOk": 2002,
-    "dbArticlesOk": 650,
-    "trimmedIntel": 2
+    "prevArticles": 650,
+    "dbIntelOk": 2009,
+    "dbArticlesOk": 654,
+    "trimmedIntel": 9
   },
-  "updated_at": "2026-12-29T20:53:26.050Z"
+  "updated_at": "2026-12-30T01:58:06.731Z"
 }
