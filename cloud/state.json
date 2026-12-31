@@ -3,6 +3,174 @@
   "intel": [
     {
       "source": "media-jc35",
+      "ext_id": "96974",
+      "title": "2026年11月中国各地汽车产量数据统计",
+      "url": "https://www.jc35.com/news/detail/96974.html",
+      "summary": "作为机床重要的下游市场，汽车行业的发展情况备受机床行业人士关注。小编根据国家统计局数据整理了部分地区2026年11月汽车产量情况，一起来看看吧。(备注：以下数据仅供参考，具体以各地发布数据为准。)北京市2026年",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-31T06:49:13.706Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-jc35",
+      "ext_id": "96980",
+      "title": "校企共育筑根基 实践赋能新成长——重庆华中数控圆满完成重庆城市科技学院2026级新生认知实习工作",
+      "url": "https://www.jc35.com/news/detail/96980.html",
+      "summary": "【机床商务网栏目名企在线】为深入贯彻产教融合、科教融汇相关政策要求，紧扣重庆市“33618”现代制造业集群体系建设、“巴渝工匠”人才培育行动计划，打通人才培养链与产业链、创新链，重庆华中数控技术有限公司迎",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-31T06:49:13.706Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199367",
+      "title": "亿航智能在斯里兰卡获颁海外首张eVTOL航空运营合格证",
+      "url": "https://www.gkzhan.com/news/detail/199367.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-31T06:49:01.681Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199343",
+      "title": "通用模型逼近物理 AI，具身圈各自选路",
+      "url": "https://www.gkzhan.com/news/detail/199343.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-31T06:49:01.681Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199359",
+      "title": "划重点！汽车行业“十五五”技术标准体系建设方案发布",
+      "url": "https://www.gkzhan.com/news/detail/199359.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-31T06:49:01.681Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199374",
+      "title": "2026年工业和信息化领域创新任务揭榜挂帅信息技术方向项目清单",
+      "url": "https://www.gkzhan.com/news/detail/199374.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-31T06:49:01.681Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199386",
+      "title": "信阳：AI赋能食品生产监管 智慧防线加快构建",
+      "url": "https://www.gkzhan.com/news/detail/199386.html",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-31T06:49:01.681Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199361",
+      "title": "驶向零碳干线！徐工汉境亮相国家级重大工程",
+      "url": "https://www.gkzhan.com/news/detail/199361.html",
+      "summary": "电动重卡跑长途，最怕半路没电、充电太慢？广东首批零碳通道重卡超充站已正式投运，徐工汽车携6台新能源重卡产品亮相，徐工汉境重卡完成兆瓦超充实景演示。12月29日，广东首批零碳通道重卡超充站投运仪式举行，广东",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-31T06:49:01.681Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199353",
+      "title": "纬钛发布全球首款视触觉数采手套",
+      "url": "https://www.gkzhan.com/news/detail/199353.html",
+      "summary": "2026年12月30日，纬钛机器人正式发布全球首款视触觉数据采集手套VT-TacGlove，搭载全球最薄的可穿戴指尖视触觉传感器。该产品将视触觉传感技术与可穿戴数据采集手套深度融合，通过多维力感知、高分辨率触觉成像与微",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-31T06:49:01.681Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199364",
+      "title": "全自主巡航AI探鱼无人艇完成“专项体检”",
+      "url": "https://www.gkzhan.com/news/detail/199364.html",
+      "summary": "2026年11月至12月，中国信息通信研究院南方分院(深圳信息通信研究院，以下简称“南方分院”)联合上海海洋大学，开展无人艇海上通信系统电磁兼容性现场测试，并正式形成测试报告、颁发测试证书。图1被测无人船艇图2测",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-31T06:49:01.681Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-gkzhan",
+      "ext_id": "199346",
+      "title": "暴涨94%！MEMS传感与功率半导体厂商瑶芯微登陆港交所",
+      "url": "https://www.gkzhan.com/news/detail/199346.html",
+      "summary": "12月29日，MEMS传感与功率半导体厂商瑶芯微(09875.HK)正式登陆港交所主板。公司发行价为26.40港元，开盘即报52.80港元，较发行价飙升100%；截至收盘，股价报51.30港元，涨幅达94.32%，全天成交额1.64亿港元，换手率1",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-31T06:49:01.681Z",
+      "relevance": "ok",
+      "used": 0
+    },
+    {
+      "source": "media-ofweek-im",
+      "ext_id": "30719322",
+      "title": "660亿美元之外，中国装备出海寻找新增量｜链变全球「四」",
+      "url": "https://www.ofweek.com/im/2026-12/ART-201930-12003-30719322.html",
+      "summary": "作者 | 孙宁郁 编辑 | 王以沫 工业智能重塑装备产业价值链 2026年，中国企业出海从产业链全球化迈向价值链重构。技术输出、品牌溢价与全球资源配置，正在改变产业分工、商业模式和利润结构。岁末年初，",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-31T06:48:34.363Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-ofweek-im",
+      "ext_id": "30719326",
+      "title": "挂牌前两天，精实测控为什么停了下来？",
+      "url": "https://www.ofweek.com/im/2026-12/ART-201930-12003-30719326.html",
+      "summary": "93倍的公开认购，没能把精实测控送上港交所。上市时间未定，它现在要等的，除了市场回暖，还有客户工厂里的一张张验收单。 按照原来的日程，12月30日，精实测控应该在港交所挂牌。? 12月28日，距离敲钟",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-31T06:48:34.363Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "zhihu-search",
+      "ext_id": "2121933205888685835",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada!具身模型“支楞”起来了 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2121933205888685835",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2026-12-31T06:47:50.776Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "media-jc35",
       "ext_id": "96973",
       "title": "一句话新闻：通用技术大连机床入选首批国家级零碳工厂建设名单",
       "url": "https://www.jc35.com/news/detail/96973.html",
@@ -383,7 +551,7 @@
       "published_at": null,
       "fetched_at": "2026-12-30T09:31:25.066Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -395,7 +563,7 @@
       "published_at": null,
       "fetched_at": "2026-12-30T09:31:25.066Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -407,7 +575,7 @@
       "published_at": null,
       "fetched_at": "2026-12-30T09:31:25.066Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -11999,7 +12167,7 @@
       "published_at": null,
       "fetched_at": "2026-12-02T04:40:23.068Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -23832,177 +24000,69 @@
       "fetched_at": "2026-11-02T14:25:10.912Z",
       "relevance": "ok",
       "used": 1
-    },
-    {
-      "source": "zhihu-search",
-      "ext_id": "2099509997508081343",
-      "title": "巡御机器人CIIF 2026工博会圆满落幕,具身智能赋能产业落地新实践 - 知乎",
-      "url": "https://zhuanlan.zhihu.com/p/2099509997508081343",
-      "summary": "",
-      "points": 1,
-      "published_at": null,
-      "fetched_at": "2026-11-02T14:25:10.912Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "zhihu-search",
-      "ext_id": "2100687537513746977",
-      "title": "新闻里的 AI 靠裁员赚钱,实业里的 AI 开始解决问题 - 知乎",
-      "url": "https://zhuanlan.zhihu.com/p/2100687537513746977",
-      "summary": "",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-11-02T14:25:06.430Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-gongkong",
-      "ext_id": "454339",
-      "title": "居中安装取代表面贴装 ——binder 拓展 M12 产品系列，新增弯角PCB连接器",
-      "url": "https://www.gongkong.com/news/202611/454339.html",
-      "summary": "binder 扩展其 M12 产品系列,推出用于印刷电路板居中安装的弯角嵌装式连接器。连接器与电路板在高度上不再叠加——这一优势在电子元件需要装入细长圆柱形外壳的所有场合都尤为重要。",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-11-02T02:23:19.148Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-gongkong",
-      "ext_id": "454341",
-      "title": "工业电脑电气连接：电磁干扰与防护痛点及LP20屏蔽型工业防水连接器方案",
-      "url": "https://www.gongkong.com/news/202611/454341.html",
-      "summary": "工业电脑在机柜运行中，连接可靠性取决于三点：电磁屏蔽完整性、防护等级、触点长期稳定性。普通航空插头若仅满足“可插拔”，在变频器、伺服驱动器密集环境中易出现信号串扰、渗水腐蚀与触点磨损。本文以凌科LP20系列屏蔽型工业连接器为例，给出可落地的工业电脑连接方案。",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-11-02T02:23:19.148Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-gongkong",
-      "ext_id": "454342",
-      "title": "工业连接器选型工程指南：从电气参数到IP68/IPX9K防护的完整决策路径",
-      "url": "https://www.gongkong.com/news/202611/454342.html",
-      "summary": "工业连接器选型不是按“孔径大小”买插头，而是把传输类型、电气余量、锁紧结构、防护等级、安装空间和环境应力放在同一张决策图里。凌科电气工业防水连接器与航空插头产品体系覆盖电源、信号、数据三类负载，可作为工控设备、PLC柜、机器人、储能与户外一体机的选型参照。",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-11-02T02:23:19.148Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-gongkong",
-      "ext_id": "454343",
-      "title": "汽车减震气囊壳体拉伸成型液压机模具调试要点",
-      "url": "https://www.gongkong.com/news/202611/454343.html",
-      "summary": "汽车减震气囊壳体属于典型的薄板深拉伸件，大多采用冷轧钢板、镀锌板或者铝合金板材加工，工件壁厚薄、拉伸深度大，成型过程极易出现板材起皱、侧壁拉裂、壁厚不均、回弹变形等问题。模具是决定气囊壳体成型品质的核心，而规范细致的模具调试，是稳定批量生产的前提。很多汽配加工厂在投产初期，废品率居高不下，大多和模具装配、参数匹配、间隙校验不到位有关，下面结合拉伸成型液压机的使用场景，梳理整套模具调试流程和管控重点。",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-11-02T02:23:19.148Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-gongkong",
-      "ext_id": "454346",
-      "title": "应用分享丨线光谱共焦传感器助力消费电子点胶工艺质量提升",
-      "url": "https://www.gongkong.com/news/202611/454346.html",
-      "summary": "在消费电子制造中，UV胶是摄像头模组、显示屏模组、FPC柔性电路、连接器封装等环节的核心工艺材料，承担粘接固定、防水防尘等关键功能，对产品可靠性与使用寿命至关重要。",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-11-02T02:23:19.148Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-gongkong",
-      "ext_id": "454347",
-      "title": "双双入选！格创东智两项工业AI成果获选湖北省人工智能典型应用场景",
-      "url": "https://www.gongkong.com/news/202611/454347.html",
-      "summary": "10 月 16 日，湖北省经济和信息化厅发布的《2026年湖北省第二批人工智能典型应用场景拟入选名单》公示期结束。格创东智“模数融合驱动的制造场景智能体集群”及与湖北中碳资管联合打造的“AI碳管 ”能碳金智联平台双双入选。两项成果分别聚焦工业生产决策与能碳管理，体现了格创东智将工业AI技术转化为实际业务价值的应用能力。",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-11-02T02:23:19.148Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-gongkong",
-      "ext_id": "454345",
-      "title": "当算力基础设施加速演进，能源结构转型纵深推进，工业用电的底层逻辑正在被重新书写。时代需求与场景变革，正在考验每一位聚力笃行的前进者。",
-      "url": "https://www.gongkong.com/news/202611/454345.html",
-      "summary": "当算力基础设施加速演进，能源结构转型纵深推进，工业用电的底层逻辑正在被重新书写。时代需求与场景变革，正在考验每一位聚力笃行的前进者。",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-11-02T02:23:19.148Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "zhihu-search",
-      "ext_id": "2100527853439866211",
-      "title": "和中国科学院联手,具身智能企业怎么把亚毫米级“精密操作”做成绝活? - 知乎",
-      "url": "https://zhuanlan.zhihu.com/p/2100527853439866211",
-      "summary": "",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-11-02T02:23:01.911Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "zhihu-search",
-      "ext_id": "2100193919292158978",
-      "title": "石家庄制造业数字化转型,给中小企业最重要的启示:小步快跑,别一口吃成胖子 - 知乎",
-      "url": "https://zhuanlan.zhihu.com/p/2100193919292158978",
-      "summary": "",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-11-01T04:01:06.461Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30706938",
-      "title": "博世力士乐亮相2026工博会，以开放自动化与AI探索智造新未来",
-      "url": "https://www.ofweek.com/im/2026-10/ART-201900-8460-30706938.html",
-      "summary": "2026年10月12日，上海 —— 10月12日至16日，全球领先的传动与控制技术供应商之一博世力士乐亮相第二十六届中国国际工业博览会。今年，博世力士乐以 “自主无界，智拓未来” 为主题，集中展示人工",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-31T02:04:26.664Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "zhihu-search",
-      "ext_id": "2094317362757506083",
-      "title": "从“手工作坊”到流水线:解锁浪潮人工智能工厂量产密码|山东人工智能垂域大模型系列报道 - 知乎",
-      "url": "https://zhuanlan.zhihu.com/p/2094317362757506083",
-      "summary": "",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-30T23:03:50.181Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-ofweek-im",
-      "ext_id": "30709496",
-      "title": "具身业务增长翻倍！信捷电气：年产300万套的新产线投产！",
-      "url": "https://www.ofweek.com/im/2026-10/ART-201900-8400-30709496.html",
-      "summary": "维科网智能制造10月29日消息，信捷电气的无框力矩电机全自动生产线近日正式建成投产，年产能可达300万套。 产线详情 无框力矩电机是一种去掉外壳、轴承与编码器、只保留定子和转子的永磁伺服电机，可以直接",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-10-30T13:21:30.186Z",
-      "relevance": "ok",
-      "used": 1
     }
   ],
   "articles": [
+    {
+      "slug": "20261231-e2a9d4",
+      "kind": "deep",
+      "title": "就业行丨天津大学电气自动化与信息工程学院师生首次参访和利时",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202612/455302.html)\n\n## 核心观点\n1. 就业行丨天津大学电气自动化与信息工程学院师生首次参访和利时\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 相关案例（站内）\n- [和利时与国家工业信息安全发展研究中心深化交流合作](article-442.html)\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：就业行丨天津大学电气自动化与信息工程学院师生首次参访和利时](https://www.gongkong.com/news/202612/455302.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202612/455302.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-31T06:49:15.973Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202612/455302.html\"]",
+      "source_ids": "[1000]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-31T06:49:15.972Z",
+      "published_at": "2026-12-31T06:49:16.064Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261231-d9b573",
+      "kind": "deep",
+      "title": "划重点！汽车行业“十五五”技术标准体系建设方案发布",
+      "dek": "【政策风向】",
+      "body_md": "> 栏目：政策风向 ｜ 来源：智能制造网 · 智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/199359.html)\n\n## 核心观点\n1. 划重点！汽车行业“十五五”技术标准体系建设方案发布\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 对照申报条件逐条自查：政策条目里「支持对象」「支持方式」「申报门槛」三段通常就是资格线，缺一项就不必投入准备成本。\n- 把资金/补贴条款换算成自己项目的投资回收期改善幅度，再决定值不值得走流程。\n\n## 为什么制造业读者要关注\n政策类信息往往决定未来 3—5 年的资金流向和改造优先级。对制造企业而言，早一步读懂导向，就早一步在项目立项和预算申报上占位。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：划重点！汽车行业“十五五”技术标准体系建设方案发布](https://www.gkzhan.com/news/detail/199359.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/199359.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-31T06:49:15.970Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/199359.html\"]",
+      "source_ids": "[2156]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-31T06:49:15.968Z",
+      "published_at": "2026-12-31T06:49:16.064Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20261231-ea0efc",
+      "kind": "deep",
+      "title": "2026年11月中国各地汽车产量数据统计",
+      "dek": "【展会动态】作为机床重要的下游市场，汽车行业的发展情况备受机床行业人士关注。小编根据国家统计局数据整理了部分地区2026年11月汽车产量情况，一起来看看吧。(备注：以下数据",
+      "body_md": "> 栏目：展会动态 ｜ 来源：机床商务网 · 机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96974.html)\n\n## 核心观点\n1. 作为机床重要的下游市场，汽车行业的发展情况备受机床行业人士关注。\n2. 小编根据国家统计局数据整理了部分地区2026年11月汽车产量情况，一起来看看吧。\n3. (备注：以下数据仅供参考，具体以各地发布数据为准。\n\n## 内容概要\n作为机床重要的下游市场，汽车行业的发展情况备受机床行业人士关注。小编根据国家统计局数据整理了部分地区2026年11月汽车产量情况，一起来看看吧。(备注：以下数据仅供参考，具体以各地发布数据为准。)北京市2026年\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 把发布信息转成采购清单线索：厂商集中发布的功能点，往往对应下一轮选型的必答项。\n- 对感兴趣型号记录公开参数与适配条件；展会热度不等于成熟度，要求厂商提供同工况案例。\n\n## 相关案例（站内）\n- [【数据统计】2026年1-9月造纸行业运行情况](article-432.html)\n- [宏观数据｜2026年9月我国汽车整车进口情况简析](article-471.html)\n- [宏观数据｜2026年9月汽车零部件进口金额情况简析](article-464.html)\n\n## 为什么制造业读者要关注\n展会和大会是行业风向的集中释放点。厂商集中发布什么，往往预示着下一轮采购清单里会出现什么。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：2026年11月中国各地汽车产量数据统计](https://www.jc35.com/news/detail/96974.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96974.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2026-12-31T06:49:15.966Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96974.html\"]",
+      "source_ids": "[2176]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-31T06:49:15.962Z",
+      "published_at": "2026-12-31T06:49:16.064Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20261231",
+      "kind": "daily",
+      "title": "智能制造日报 | 2026-12-31：技术前沿、落地说、产业观察等 8 条动态",
+      "dek": "过去 48 小时 8 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 技术前沿\n\n**1. 200+任务零样本泛化、89倍效率硬刚GPT-Ada!具身模型“支楞”起来了**\n\n- 200+任务零样本泛化、89倍效率硬刚GPT-Ada!具身模型“支楞”起来了\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2121933205888685835)\n\n**2. 通用模型逼近物理 AI，具身圈各自选路**\n\n- 通用模型逼近物理 AI，具身圈各自选路\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199343.html)\n\n## 落地说\n\n**1. 应用案例 | 深圳意普【人货分离应用】赋能物流仓库效率提升**\n\n- 深圳意普安全方案应用于各类智能工厂，赋能智造企业数字化转型升级。\n- 近日，某知名电子烟厂应用了深圳意普为其定制的安全解决方案，实现了企业更智能、更安全、更高效的人货分离运作，进一步提升了工厂物料取送效率。\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456208.html)\n\n**2. 660亿美元之外，中国装备出海寻找新增量｜链变全球「四」**\n\n- 作者 | 孙宁郁 编辑 | 王以沫 工业智能重塑装备产业价值链 2026年，中国企业出海从产业链全球化迈向价值链重构。\n- 技术输出、品牌溢价与全球资源配置，正在改变产业分工、商业模式和利润结构。\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201930-12003-30719322.html)\n\n**3. 挂牌前两天，精实测控为什么停了下来？**\n\n- 93倍的公开认购，没能把精实测控送上港交所。\n- 按照原来的日程，12月30日，精实测控应该在港交所挂牌。\n\n*关键数字：「（见原文）93倍」*\n\n*来源：OFweek智能制造* ｜ [🔗 原文](https://www.ofweek.com/im/2026-12/ART-201930-12003-30719326.html)\n\n## 产业观察\n\n**1. 意普新品 | LSA70S5 AI多目防护仪，立体防护，人/车/物精准分离**\n\n- 意普新品 | LSA70S5 AI多目防护仪，立体防护，人/车/物精准分离\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456205.html)\n\n**2. 意普新品 | ESC20系列安全PLC模块化灵活可扩展，适配多元工业场景**\n\n- 意普新品 | ESC20系列安全PLC模块化灵活可扩展，适配多元工业场景\n\n*来源：工控网* ｜ [🔗 原文](https://www.gongkong.com/news/202612/456202.html)\n\n**3. 亿航智能在斯里兰卡获颁海外首张eVTOL航空运营合格证**\n\n- 亿航智能在斯里兰卡获颁海外首张eVTOL航空运营合格证\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199367.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2026-12-31T06:49:15.951Z*\n",
+      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2121933205888685835\",\"https://www.gongkong.com/news/202612/456208.html\",\"https://www.gongkong.com/news/202612/456205.html\",\"https://www.gongkong.com/news/202612/456202.html\",\"https://www.ofweek.com/im/2026-12/ART-201930-12003-30719322.html\",\"https://www.ofweek.com/im/2026-12/ART-201930-12003-30719326.html\",\"https://www.gkzhan.com/news/detail/199367.html\",\"https://www.gkzhan.com/news/detail/199343.html\"]",
+      "source_ids": "[2062,34,33,32,2107,2106,2169,2158]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2026-12-31T06:49:15.951Z",
+      "published_at": "2026-12-31T06:49:16.064Z",
+      "relevance": "ok"
+    },
     {
       "slug": "20261230-b7db63",
       "kind": "deep",
@@ -33936,12 +33996,12 @@
   ],
   "stats": {
     "intel": 2000,
-    "articles": 662,
+    "articles": 666,
     "prevIntel": 2000,
-    "prevArticles": 659,
-    "dbIntelOk": 2000,
-    "dbArticlesOk": 662,
-    "trimmedIntel": 0
+    "prevArticles": 662,
+    "dbIntelOk": 2014,
+    "dbArticlesOk": 666,
+    "trimmedIntel": 14
   },
-  "updated_at": "2026-12-30T23:46:23.394Z"
+  "updated_at": "2026-12-31T06:49:16.230Z"
 }
