@@ -2,6 +2,30 @@
   "version": 1,
   "intel": [
     {
+      "source": "zhihu-search",
+      "ext_id": "2122596036233400565",
+      "title": "中国人工智能产业观察周报 #007|产线上的季度账 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2122596036233400565",
+      "summary": "",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2027-01-02T01:16:55.621Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
+      "source": "zhihu-hot",
+      "ext_id": "2122382423480722915",
+      "title": "本科高薪专业从传统IT向芯片、集成电路和智能制造转移，反映了怎样的变化？硬科技专业为何越来越香？",
+      "url": "https://www.zhihu.com/question/2122382423480722915",
+      "summary": "随着产业领域的变化和新兴产业的发展，中国的本科高薪专业也在发生变化。 2027年1月1日，高等教育管理数据研究机构麦可思发布《中国-世界高等教育趋势报告（2027）》。报告显示，受人才供需结构变化的直接影响，近年来芯片、集成电路等“硬科技”领域相关专业薪资持续走高。 麦可思《2026年中国本科生就业报告》显示，2025届本科毕业生中，微电子科学与工程以7814元平均月收入首次位居薪资榜首，电子科学与技术、自动化分列二三…",
+      "points": 0,
+      "published_at": null,
+      "fetched_at": "2027-01-02T01:16:54.631Z",
+      "relevance": "ok",
+      "used": 1
+    },
+    {
       "source": "media-jc35",
       "ext_id": "96989",
       "title": "80门课程免费学！工信部发布新一批中小企业人才培训优质课程",
@@ -35,7 +59,7 @@
       "published_at": null,
       "fetched_at": "2027-01-01T02:52:07.365Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -107,7 +131,7 @@
       "published_at": null,
       "fetched_at": "2026-12-31T15:28:12.290Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-eworks",
@@ -6371,7 +6395,7 @@
       "published_at": null,
       "fetched_at": "2026-12-16T12:33:47.086Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-jc35",
@@ -12167,7 +12191,7 @@
       "published_at": null,
       "fetched_at": "2026-12-02T04:41:01.266Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gkzhan",
@@ -12371,7 +12395,7 @@
       "published_at": null,
       "fetched_at": "2026-12-02T04:40:23.068Z",
       "relevance": "ok",
-      "used": 0
+      "used": 1
     },
     {
       "source": "media-gongkong",
@@ -23976,33 +24000,69 @@
       "fetched_at": "2026-11-02T14:29:05.002Z",
       "relevance": "ok",
       "used": 1
-    },
-    {
-      "source": "media-gkzhan",
-      "ext_id": "196513",
-      "title": "“人工智能＋”激活新动能 投资与出口双向上扬",
-      "url": "https://www.gkzhan.com/news/detail/196513.html",
-      "summary": "10月19日，国家统计局新闻发言人、国民经济综合统计司负责人王冠华在国新办新闻发布会上披露的一组数据，直观展现出“人工智能+”行动正在持续转化为实实在在的经济增长动力。从产业链上游扩产投资火热，到智能终端",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-11-02T14:29:05.002Z",
-      "relevance": "ok",
-      "used": 1
-    },
-    {
-      "source": "media-gkzhan",
-      "ext_id": "196571",
-      "title": "都快2027了，自研电池还值得争论？",
-      "url": "https://www.gkzhan.com/news/detail/196571.html",
-      "summary": "“主机厂自研电池，到底是真需求还是伪命题？”这个问题，在汽车行业已经争论多年。9月时，宁德时代首席制造官倪军谈及车企自研电池时说：“会造车，不一定会造电池。还是要专业的人，做专业的事。”同期，宁德时代",
-      "points": 0,
-      "published_at": null,
-      "fetched_at": "2026-11-02T14:29:05.002Z",
-      "relevance": "ok",
-      "used": 1
     }
   ],
   "articles": [
+    {
+      "slug": "20270102-af8e28",
+      "kind": "deep",
+      "title": "《汽车技术与装备协同创新发展共识2026》发布",
+      "dek": "【展会动态】",
+      "body_md": "> 栏目：展会动态 ｜ 来源：机床商务网 ｜ [打开原文](https://www.jc35.com/news/detail/96843.html)\n\n## 核心观点\n1. 《汽车技术与装备协同创新发展共识2026》发布\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 把发布信息转成采购清单线索：厂商集中发布的功能点，往往对应下一轮选型的必答项。\n- 对感兴趣型号记录公开参数与适配条件；展会热度不等于成熟度，要求厂商提供同工况案例。\n\n## 相关案例（站内）\n- [一文读懂|《2026具身智能产业创新报告》发布](article-532.html)\n- [智能制造日报 | 2026-11-03：落地说、技术前沿等 5 条动态](article-549.html)\n- [2026工博会 | 具脑磐石携手智动力发布工业重载人形解决方案](article-548.html)\n\n## 为什么制造业读者要关注\n展会和大会是行业风向的集中释放点。厂商集中发布什么，往往预示着下一轮采购清单里会出现什么。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：《汽车技术与装备协同创新发展共识2026》发布](https://www.jc35.com/news/detail/96843.html)\n\n原始地址（可复制/可点击）：https://www.jc35.com/news/detail/96843.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2027-01-02T01:18:16.369Z*",
+      "source_urls": "[\"https://www.jc35.com/news/detail/96843.html\"]",
+      "source_ids": "[531]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2027-01-02T01:18:16.367Z",
+      "published_at": "2027-01-02T01:18:16.508Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20270102-fba846",
+      "kind": "deep",
+      "title": "多地加快新能源船舶建造应用 助推内河航运绿色低碳发展",
+      "dek": "【落地说】",
+      "body_md": "> 栏目：落地说 ｜ 来源：智能制造网 ｜ [打开原文](https://www.gkzhan.com/news/detail/198047.html)\n\n## 核心观点\n1. 多地加快新能源船舶建造应用 助推内河航运绿色低碳发展\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 还原对方的决策链：谁立项、谁出钱、谁验收，判断这个案例和自己的组织结构是否可比。\n- 重点找「投入产出」字段：停机时间、改造周期、验收标准——这些通常比宣传结果更有参考价值。\n\n## 相关案例（站内）\n- [专家解读之五：建立健全工业领域碳排放双控工作体系 推动石化化工行业绿色低碳转型迈上新台阶](article-575.html)\n\n## 为什么制造业读者要关注\n同行已经跑通的路径，是最低成本的参考。落地案例的价值不在于「别人做了什么」，而在于它暴露了哪些坑、哪些环节真的省下了钱。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：多地加快新能源船舶建造应用 助推内河航运绿色低碳发展](https://www.gkzhan.com/news/detail/198047.html)\n\n原始地址（可复制/可点击）：https://www.gkzhan.com/news/detail/198047.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2027-01-02T01:18:16.365Z*",
+      "source_urls": "[\"https://www.gkzhan.com/news/detail/198047.html\"]",
+      "source_ids": "[1014]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2027-01-02T01:18:16.363Z",
+      "published_at": "2027-01-02T01:18:16.508Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "20270102-33ad49",
+      "kind": "deep",
+      "title": "PCBA检测为什么需要X-Ray检测设备？",
+      "dek": "【产业观察】",
+      "body_md": "> 栏目：产业观察 ｜ 来源：工控网 ｜ [打开原文](https://www.gongkong.com/news/202612/455296.html)\n\n## 核心观点\n1. PCBA检测为什么需要X-Ray检测设备？\n\n## 内容概要\n该条目暂无公开摘要，建议直接点开原文获取一手信息。\n\n## 实例分析\n**落到自己场景，可以这样做**\n- 识别分歧点：趋势讨论的价值在于「谁不认同、为什么」，分歧处往往藏着风险或机会。\n- 把趋势转成自己的观察指标：设定 2—3 个可量化的跟踪信号（招标数量、人才岗位、专利数），按季度回看。\n\n## 为什么制造业读者要关注\n趋势类讨论反映的是行业共识的形成过程。看清分歧在哪里，比记住结论更有用。\n\n本条在社区中的信号强度：**值得留意**。\n\n## 原文入口\n[打开原文：PCBA检测为什么需要X-Ray检测设备？](https://www.gongkong.com/news/202612/455296.html)\n\n原始地址（可复制/可点击）：https://www.gongkong.com/news/202612/455296.html\n\n---\n*本条由 ops-intel 自动化系统基于公开数据生成：核心观点为原文摘要的机器摘句（未改写），实例分析为通用方法论，不构成投资/采购建议。生成时间：2027-01-02T01:18:16.361Z*",
+      "source_urls": "[\"https://www.gongkong.com/news/202612/455296.html\"]",
+      "source_ids": "[1031]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2027-01-02T01:18:16.357Z",
+      "published_at": "2027-01-02T01:18:16.508Z",
+      "relevance": "ok"
+    },
+    {
+      "slug": "manufacturing-daily-20270102",
+      "kind": "daily",
+      "title": "智能制造日报 | 2027-01-02：落地说、展会动态、产业观察等 4 条动态",
+      "dek": "过去 48 小时 4 条智能制造相关动态",
+      "body_md": "> 本期覆盖过去 48 小时，按行业栏目归类。每条均可点原文核验，不做二手转述。\n\n## 落地说\n\n**1. 中国人工智能产业观察周报 #007|产线上的季度账**\n\n- 中国人工智能产业观察周报 #007|产线上的季度账\n\n*来源：知乎* ｜ [🔗 原文](https://zhuanlan.zhihu.com/p/2122596036233400565)\n\n**2. 减重成人形机器人新战场！轻量化2028年前后见分晓**\n\n- 人形机器人开始拼轻量化了！\n- 目前，优必选、智元机器人、宇树科技、小鹏等企业已相继发布新品或披露材料\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199391.html)\n\n## 展会动态\n\n**1. 本科高薪专业从传统IT向芯片、集成电路和智能制造转移，反映了怎样的变化？硬科技专业为何越来越香？**\n\n- 随着产业领域的变化和新兴产业的发展，中国的本科高薪专业也在发生变化。\n- 2027年1月1日，高等教育管理数据研究机构麦可思发布《中国-世界高等教育趋势报告（2027）》。\n\n*来源：知乎热榜* ｜ [🔗 原文](https://www.zhihu.com/question/2122382423480722915)\n\n## 产业观察\n\n**1. 华为云Stack联合云鼎科技推出矿山作业管理智能体**\n\n- 华为云Stack联合云鼎科技推出矿山作业管理智能体\n\n*来源：智能制造网* ｜ [🔗 原文](https://www.gkzhan.com/news/detail/199396.html)\n\n---\n\n**编者按**：以上为自动化系统按公开数据聚合的行业动态，供快速建立信息面。涉及具体选型与投资决策，请以厂商实测和正式文档为准。\n\n*ops-intel 自动生成（template-v2-manufacturing），全部字段来自原始 API。生成时间：2027-01-02T01:18:16.347Z*\n",
+      "source_urls": "[\"https://zhuanlan.zhihu.com/p/2122596036233400565\",\"https://www.zhihu.com/question/2122382423480722915\",\"https://www.gkzhan.com/news/detail/199391.html\",\"https://www.gkzhan.com/news/detail/199396.html\"]",
+      "source_ids": "[2028,2009,9,3]",
+      "generator": "template-v2-manufacturing",
+      "score": 0,
+      "status": "published",
+      "created_at": "2027-01-02T01:18:16.347Z",
+      "published_at": "2027-01-02T01:18:16.508Z",
+      "relevance": "ok"
+    },
     {
       "slug": "20261214-47d52a",
       "kind": "deep",
@@ -34221,12 +34281,12 @@
   ],
   "stats": {
     "intel": 2000,
-    "articles": 681,
+    "articles": 685,
     "prevIntel": 2000,
-    "prevArticles": 679,
-    "dbIntelOk": 2000,
-    "dbArticlesOk": 681,
-    "trimmedIntel": 0
+    "prevArticles": 681,
+    "dbIntelOk": 2002,
+    "dbArticlesOk": 685,
+    "trimmedIntel": 2
   },
-  "updated_at": "2027-01-01T20:02:41.087Z"
+  "updated_at": "2027-01-02T01:18:16.686Z"
 }
